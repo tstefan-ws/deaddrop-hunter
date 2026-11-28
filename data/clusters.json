@@ -2001,14 +2001,16 @@
       "0x3302d8624209749637e5e109decee00b2991d511",
       "0x4e9a285e419e846fb05d784573642517f941a12d",
       "0x5daa867b2aa8330d9f97bce0584ed940533382d5",
-      "0xb756d2c96ddb9fb76978429e692a018c577d2861"
+      "0xad4012ff9dac534e5e7178774a686839fa6e09e9",
+      "0xb756d2c96ddb9fb76978429e692a018c577d2861",
+      "0xdea3e8ef3155e96d0551b0a4a367963ae7ac91c9"
     ],
     "wallets": [
       "0xb9cbef341ac5088223473e03b4d668c6b4d1d6b8"
     ],
-    "ioc_count": 7,
+    "ioc_count": 9,
     "first_seen": "2026-11-16T23:46:53Z",
-    "last_seen": "2026-11-26T16:17:42Z",
+    "last_seen": "2026-11-28T22:05:23Z",
     "discovered_at": "2026-11-16T23:51:07Z",
     "new": false
   },
