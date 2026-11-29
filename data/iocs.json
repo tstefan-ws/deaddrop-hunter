@@ -11167,6 +11167,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0x53eba37e49255b848353fb5013531ed40e1be2c6",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-28ecab20",
+    "chain": "bsc",
+    "contracts": [
+      "0x53eba37e49255b848353fb5013531ed40e1be2c6"
+    ],
+    "first_seen": "2026-11-29T22:03:02Z",
+    "last_seen": "2026-11-29T22:03:02Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T22:01:36Z",
+    "new": true,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0x54256264e1dd5733acd5987c84f837181ff340a0",
     "port": null,
     "family": "unknown",
@@ -12147,6 +12167,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0x692308da8460d4d1d9f3e7abce29602ff509b6f5",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-28ecab20",
+    "chain": "bsc",
+    "contracts": [
+      "0x692308da8460d4d1d9f3e7abce29602ff509b6f5"
+    ],
+    "first_seen": "2026-11-29T21:58:42Z",
+    "last_seen": "2026-11-29T21:58:42Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T22:01:36Z",
+    "new": true,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0x6a75688fc052bc24a41520c1d8b0d66fa4e2eb68",
     "port": null,
     "family": "unknown",
@@ -12401,6 +12441,26 @@
     "current": false,
     "discovered_at": "2026-10-24T12:06:24Z",
     "new": false,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0x6e7176d85a57cd77b477556aedd17e80a50a6543",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-28ecab20",
+    "chain": "bsc",
+    "contracts": [
+      "0x6e7176d85a57cd77b477556aedd17e80a50a6543"
+    ],
+    "first_seen": "2026-11-29T22:01:37Z",
+    "last_seen": "2026-11-29T22:01:37Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T22:01:36Z",
+    "new": true,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -18466,6 +18526,9 @@
       "0x33ca9bae079fecf32a69b0c34ffadcfc3d2845f3",
       "0x395676904b10a5da6123420c15d02f57647f04e2",
       "0x44e95472b16bb6b77c99974b5baa1ce313fbbad0",
+      "0x53eba37e49255b848353fb5013531ed40e1be2c6",
+      "0x692308da8460d4d1d9f3e7abce29602ff509b6f5",
+      "0x6e7176d85a57cd77b477556aedd17e80a50a6543",
       "0x86616dcc885555bdbcb12fa6c70806df61ac3bcc",
       "0x94f54188566625c3a6b1dc0499d21e5be67c0378",
       "0xab2b2eda2924eccacaac1b2be7dfc6df285e1d2f",
@@ -18481,8 +18544,8 @@
       "0xf9f3a3ac97db5880d8e72bdb1a85e76ef97897f2"
     ],
     "first_seen": "2026-11-25T22:46:53Z",
-    "last_seen": "2026-11-28T03:02:57Z",
-    "times_seen": 20,
+    "last_seen": "2026-11-29T22:03:02Z",
+    "times_seen": 23,
     "current": true,
     "discovered_at": "2026-11-25T22:51:51Z",
     "new": false,
