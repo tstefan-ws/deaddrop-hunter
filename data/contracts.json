@@ -14619,7 +14619,7 @@
     "update_count": 1,
     "first_seen": "2026-10-30T11:42:24Z",
     "last_seen": "2026-10-30T11:42:24Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-10-30T11:49:17Z",
     "new": false,
