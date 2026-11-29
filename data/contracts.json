@@ -12103,6 +12103,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x87bb1e6dd72ecb1f18a769481fa83513370f6fd2",
+    "cluster_id": "c-ae156f96",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xae156f961a2969f0a5029dce7833f44a2df1c919"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-11-28T23:52:09Z",
+    "last_seen": "2026-11-28T23:52:09Z",
+    "status": "active",
+    "code_hash": "2a6e4947833910aa",
+    "discovered_at": "2026-11-28T23:55:07Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "http://209.99.185.178/resources/qwenapi.json",
+    "latest_value_decoded": "http://209.99.185.178/resources/qwenapi.json",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x87db000f084f4a91f1aa6e00823f350e81316ef4",
     "cluster_id": "c-19532c0f",
     "family": "xmrig-stealth",
@@ -13377,6 +13406,35 @@
     "latest_value_raw": "0x888888888888ec68a58ab8094cc1ad20ba3d24020000000000000000000000000000b578000000000000000000000000000000010000006b031dee000000000000cbd40b0a8fe67c863f57f3219906a6a4261f0f5892177698d93b7f1b9f78ea4e57d1e3e337e18ee97d20800ee9b71239f14a6c55c976a4a4979331f57439d5c41c",
     "latest_value_decoded": null,
     "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xb8ebdf1329b83d9be9b1142f0063c83c0928e624",
+    "cluster_id": "c-ae156f96",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xae156f961a2969f0a5029dce7833f44a2df1c919"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-11-28T23:53:29Z",
+    "last_seen": "2026-11-28T23:53:29Z",
+    "status": "active",
+    "code_hash": "2a6e4947833910aa",
+    "discovered_at": "2026-11-28T23:55:07Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "http://209.99.185.178/resources/qwenapi.json",
+    "latest_value_decoded": "http://209.99.185.178/resources/qwenapi.json",
+    "tags": [
+      "c2",
+      "url-rotation",
       "config-on-chain"
     ]
   },

@@ -1933,6 +1933,26 @@
     "new": false
   },
   {
+    "id": "c-ae156f96",
+    "name": "C2 URL rotation cluster (c-ae156f96)",
+    "family": "c2-url",
+    "chains": [
+      "polygon"
+    ],
+    "contracts": [
+      "0x87bb1e6dd72ecb1f18a769481fa83513370f6fd2",
+      "0xb8ebdf1329b83d9be9b1142f0063c83c0928e624"
+    ],
+    "wallets": [
+      "0xae156f961a2969f0a5029dce7833f44a2df1c919"
+    ],
+    "ioc_count": 5,
+    "first_seen": "2026-11-28T23:52:09Z",
+    "last_seen": "2026-11-28T23:53:29Z",
+    "discovered_at": "2026-11-28T23:55:07Z",
+    "new": true
+  },
+  {
     "id": "c-af279836",
     "name": "Unclassified dead-drop cluster (c-af279836)",
     "family": "unknown",
