@@ -14078,7 +14078,7 @@
     "first_seen": "2026-10-30T21:31:10Z",
     "last_seen": "2026-10-30T21:31:10Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-10-30T21:38:25Z",
     "new": false,
     "confidence": 90,
