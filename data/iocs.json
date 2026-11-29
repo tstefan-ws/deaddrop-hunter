@@ -7639,7 +7639,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-26T08:48:33Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -14539,7 +14539,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-26T08:48:33Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -16417,7 +16417,7 @@
     "first_seen": "2026-10-30T08:44:34Z",
     "last_seen": "2026-10-30T08:44:34Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-10-30T08:53:45Z",
     "new": false,
     "confidence": 90,
