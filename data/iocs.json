@@ -9057,7 +9057,7 @@
     "first_seen": "2026-10-30T19:16:55Z",
     "last_seen": "2026-10-30T19:16:55Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-10-30T19:22:41Z",
     "new": false,
     "confidence": 90,
