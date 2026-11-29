@@ -9467,6 +9467,37 @@
   },
   {
     "chain": "polygon",
+    "address": "0x1da22face112db9cb0f85ad6c73b1ebbe574ed8b",
+    "cluster_id": "c-1a71eb79",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x1a71eb79a6dcbdc2d493f88916ce4573ca8f32c7"
+    ],
+    "selectors": [
+      "0xb68d1809"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-11-29T21:05:38Z",
+    "last_seen": "2026-11-29T21:05:38Z",
+    "status": "active",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-11-29T21:07:50Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://workbrfr.com",
+    "latest_value_decoded": "https://workbrfr.com",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x1e43afeba785a809268e56cd8d54badf7532edc0",
     "cluster_id": "c-97b19fd8",
     "family": "xmrig-stealth",
@@ -13868,6 +13899,37 @@
     "evidence": "decoded",
     "latest_value_raw": "http://217.60.21.43:8080/api/miners/submit",
     "latest_value_decoded": "http://217.60.21.43:8080/api/miners/submit",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xc702772e7ab0019f00f0184e76538d577de44317",
+    "cluster_id": "c-1a71eb79",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x1a71eb79a6dcbdc2d493f88916ce4573ca8f32c7"
+    ],
+    "selectors": [
+      "0xb68d1809"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-11-29T21:04:28Z",
+    "last_seen": "2026-11-29T21:04:28Z",
+    "status": "active",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-11-29T21:07:50Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://workbrfr.com/",
+    "latest_value_decoded": "https://workbrfr.com/",
     "tags": [
       "c2",
       "url-rotation",

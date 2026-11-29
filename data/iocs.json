@@ -7165,6 +7165,27 @@
   },
   {
     "type": "domain",
+    "value": "workbrfr.com",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-1a71eb79",
+    "chain": "polygon",
+    "contracts": [
+      "0x1da22face112db9cb0f85ad6c73b1ebbe574ed8b",
+      "0xc702772e7ab0019f00f0184e76538d577de44317"
+    ],
+    "first_seen": "2026-11-29T21:04:28Z",
+    "last_seen": "2026-11-29T21:05:38Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-11-29T21:07:50Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "ws-hotjar.org",
     "port": null,
     "family": "c2-url",
@@ -8800,6 +8821,26 @@
     "current": true,
     "discovered_at": "2026-10-29T05:29:55Z",
     "new": false,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0x1da22face112db9cb0f85ad6c73b1ebbe574ed8b",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-1a71eb79",
+    "chain": "polygon",
+    "contracts": [
+      "0x1da22face112db9cb0f85ad6c73b1ebbe574ed8b"
+    ],
+    "first_seen": "2026-11-29T21:05:38Z",
+    "last_seen": "2026-11-29T21:05:38Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T21:07:50Z",
+    "new": true,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -15786,6 +15827,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xc702772e7ab0019f00f0184e76538d577de44317",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-1a71eb79",
+    "chain": "polygon",
+    "contracts": [
+      "0xc702772e7ab0019f00f0184e76538d577de44317"
+    ],
+    "first_seen": "2026-11-29T21:04:28Z",
+    "last_seen": "2026-11-29T21:04:28Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T21:07:50Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xc73c3dca13325376b3b8a247af0dc2ff32b3015e",
     "port": null,
     "family": "unknown",
@@ -18199,6 +18260,27 @@
     "current": false,
     "discovered_at": "2026-03-13T19:09:35Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-wallet",
+    "value": "0x1a71eb79a6dcbdc2d493f88916ce4573ca8f32c7",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-1a71eb79",
+    "chain": "polygon",
+    "contracts": [
+      "0x1da22face112db9cb0f85ad6c73b1ebbe574ed8b",
+      "0xc702772e7ab0019f00f0184e76538d577de44317"
+    ],
+    "first_seen": "2026-11-29T21:04:28Z",
+    "last_seen": "2026-11-29T21:05:38Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-11-29T21:07:50Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -30002,6 +30084,46 @@
     "current": false,
     "discovered_at": "2026-11-12T22:46:34Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://workbrfr.com",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-1a71eb79",
+    "chain": "polygon",
+    "contracts": [
+      "0x1da22face112db9cb0f85ad6c73b1ebbe574ed8b"
+    ],
+    "first_seen": "2026-11-29T21:05:38Z",
+    "last_seen": "2026-11-29T21:05:38Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T21:07:50Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://workbrfr.com/",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-1a71eb79",
+    "chain": "polygon",
+    "contracts": [
+      "0xc702772e7ab0019f00f0184e76538d577de44317"
+    ],
+    "first_seen": "2026-11-29T21:04:28Z",
+    "last_seen": "2026-11-29T21:04:28Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T21:07:50Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
