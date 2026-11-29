@@ -2149,7 +2149,7 @@
     "update_count": 1,
     "first_seen": "2026-10-30T02:59:52Z",
     "last_seen": "2026-10-30T02:59:52Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "c2a10863c9fa6c25",
     "discovered_at": "2026-10-30T03:03:03Z",
     "new": false,
