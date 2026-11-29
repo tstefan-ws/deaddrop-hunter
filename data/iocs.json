@@ -17577,7 +17577,7 @@
     "first_seen": "2026-10-30T20:11:51Z",
     "last_seen": "2026-10-30T20:11:51Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-10-30T20:14:25Z",
     "new": false,
     "confidence": 90,
