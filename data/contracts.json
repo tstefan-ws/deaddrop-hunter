@@ -8046,7 +8046,7 @@
     "update_count": 1,
     "first_seen": "2026-10-30T02:38:50Z",
     "last_seen": "2026-10-30T02:38:50Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "c2a10863c9fa6c25",
     "discovered_at": "2026-10-30T02:39:14Z",
     "new": false,
