@@ -413,7 +413,7 @@
     "first_seen": "2026-11-24T08:21:35Z",
     "last_seen": "2026-11-24T08:21:35Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-24T08:40:48Z",
     "new": false,
     "confidence": 85,
@@ -5257,6 +5257,26 @@
     "discovered_at": "2026-10-20T10:03:38Z",
     "new": false,
     "confidence": 50,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
+    "value": "newhurodl.org",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-e3a29d16",
+    "chain": "polygon",
+    "contracts": [
+      "0xa22ab39d7362dbb1aaacc4e597094704dabdbfac"
+    ],
+    "first_seen": "2026-11-29T04:48:08Z",
+    "last_seen": "2026-11-29T04:48:08Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T04:56:14Z",
+    "new": true,
+    "confidence": 85,
     "dual_use": false,
     "enrichment": {}
   },
@@ -14095,8 +14115,8 @@
       "0xa22ab39d7362dbb1aaacc4e597094704dabdbfac"
     ],
     "first_seen": "2026-10-22T08:41:39Z",
-    "last_seen": "2026-11-24T08:21:35Z",
-    "times_seen": 19,
+    "last_seen": "2026-11-29T04:48:08Z",
+    "times_seen": 20,
     "current": true,
     "discovered_at": "2026-10-22T08:49:42Z",
     "new": false,
@@ -20365,8 +20385,8 @@
       "0xa22ab39d7362dbb1aaacc4e597094704dabdbfac"
     ],
     "first_seen": "2026-10-22T08:41:39Z",
-    "last_seen": "2026-11-24T08:21:35Z",
-    "times_seen": 19,
+    "last_seen": "2026-11-29T04:48:08Z",
+    "times_seen": 20,
     "current": true,
     "discovered_at": "2026-10-22T08:49:42Z",
     "new": false,
@@ -26711,7 +26731,7 @@
     "first_seen": "2026-11-24T08:21:35Z",
     "last_seen": "2026-11-24T08:21:35Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-24T08:40:48Z",
     "new": false,
     "confidence": 85,
@@ -28949,6 +28969,26 @@
     "current": false,
     "discovered_at": "2026-10-29T05:29:55Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://newhurodl.org",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-e3a29d16",
+    "chain": "polygon",
+    "contracts": [
+      "0xa22ab39d7362dbb1aaacc4e597094704dabdbfac"
+    ],
+    "first_seen": "2026-11-29T04:48:08Z",
+    "last_seen": "2026-11-29T04:48:08Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T04:56:14Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
