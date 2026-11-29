@@ -14443,7 +14443,7 @@
     "update_count": 1,
     "first_seen": "2026-10-30T11:20:00Z",
     "last_seen": "2026-10-30T11:20:00Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-10-30T11:21:33Z",
     "new": false,
