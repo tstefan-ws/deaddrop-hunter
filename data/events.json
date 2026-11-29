@@ -1,5 +1,20 @@
 [
   {
+    "chain": "polygon",
+    "block": 98184031,
+    "timestamp": "2026-11-29T19:45:28Z",
+    "tx_hash": "0x1b3cc91cd7745dfb301fe8c581ea33744922a5c0a1ef35d10ea3ba6497b972cb",
+    "contract": "0x799519cd8aa734ce858a5e68cd18176540f9d947",
+    "from": "0x88d88b1b4c77fb8bceaab76d3ffc473e9102241b",
+    "selector": "0xb249cd2d",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "https://ws-hotjar.org",
+    "old_decoded": null,
+    "new_decoded": "https://ws-hotjar.org",
+    "decoder": "plain"
+  },
+  {
     "chain": "bsc",
     "block": 136468637,
     "timestamp": "2026-11-29T18:14:45Z",

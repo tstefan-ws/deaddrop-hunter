@@ -7165,6 +7165,26 @@
   },
   {
     "type": "domain",
+    "value": "ws-hotjar.org",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-88d88b1b",
+    "chain": "polygon",
+    "contracts": [
+      "0x799519cd8aa734ce858a5e68cd18176540f9d947"
+    ],
+    "first_seen": "2026-11-29T19:45:28Z",
+    "last_seen": "2026-11-29T19:45:28Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T19:52:58Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "x.co",
     "port": null,
     "family": "c2-url",
@@ -12766,6 +12786,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0x799519cd8aa734ce858a5e68cd18176540f9d947",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-88d88b1b",
+    "chain": "polygon",
+    "contracts": [
+      "0x799519cd8aa734ce858a5e68cd18176540f9d947"
+    ],
+    "first_seen": "2026-11-29T19:45:28Z",
+    "last_seen": "2026-11-29T19:45:28Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T19:52:58Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0x7a6a4e824de5aeac20d3c0ae4fb070205bf3b65a",
     "port": null,
     "family": "unknown",
@@ -13057,7 +13097,7 @@
     "first_seen": "2026-10-30T19:51:52Z",
     "last_seen": "2026-10-30T19:51:52Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-10-30T19:51:59Z",
     "new": false,
     "confidence": 90,
@@ -14517,7 +14557,7 @@
     "first_seen": "2026-10-30T19:44:30Z",
     "last_seen": "2026-10-30T19:44:30Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-10-30T19:44:43Z",
     "new": false,
     "confidence": 90,
@@ -19210,7 +19250,7 @@
     "first_seen": "2026-10-29T15:17:11Z",
     "last_seen": "2026-10-30T19:51:52Z",
     "times_seen": 11,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-10-29T15:17:09Z",
     "new": false,
     "confidence": 85,
@@ -19404,6 +19444,26 @@
     "discovered_at": "2026-11-08T20:49:22Z",
     "new": false,
     "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-wallet",
+    "value": "0x88d88b1b4c77fb8bceaab76d3ffc473e9102241b",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-88d88b1b",
+    "chain": "polygon",
+    "contracts": [
+      "0x799519cd8aa734ce858a5e68cd18176540f9d947"
+    ],
+    "first_seen": "2026-11-29T19:45:28Z",
+    "last_seen": "2026-11-29T19:45:28Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T19:52:58Z",
+    "new": true,
+    "confidence": 85,
     "dual_use": false,
     "enrichment": {}
   },
@@ -29942,6 +30002,26 @@
     "current": false,
     "discovered_at": "2026-11-12T22:46:34Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://ws-hotjar.org",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-88d88b1b",
+    "chain": "polygon",
+    "contracts": [
+      "0x799519cd8aa734ce858a5e68cd18176540f9d947"
+    ],
+    "first_seen": "2026-11-29T19:45:28Z",
+    "last_seen": "2026-11-29T19:45:28Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-29T19:52:58Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}

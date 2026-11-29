@@ -11890,6 +11890,37 @@
   },
   {
     "chain": "polygon",
+    "address": "0x799519cd8aa734ce858a5e68cd18176540f9d947",
+    "cluster_id": "c-88d88b1b",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x88d88b1b4c77fb8bceaab76d3ffc473e9102241b"
+    ],
+    "selectors": [
+      "0xb249cd2d"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-11-29T19:45:28Z",
+    "last_seen": "2026-11-29T19:45:28Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-11-29T19:52:58Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://ws-hotjar.org",
+    "latest_value_decoded": "https://ws-hotjar.org",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x7aa394053686e598271fc1987f837e52d43e1d02",
     "cluster_id": "c-e284e47c",
     "family": "c2-url",
@@ -12109,7 +12140,7 @@
     "update_count": 1,
     "first_seen": "2026-10-30T19:51:52Z",
     "last_seen": "2026-10-30T19:51:52Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "20a0696fa16cc1ba",
     "discovered_at": "2026-10-30T19:51:59Z",
     "new": false,
@@ -13057,7 +13088,7 @@
     "update_count": 1,
     "first_seen": "2026-10-30T19:44:30Z",
     "last_seen": "2026-10-30T19:44:30Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-10-30T19:44:43Z",
     "new": false,
