@@ -1,6 +1,21 @@
 [
   {
     "chain": "polygon",
+    "block": 98224826,
+    "timestamp": "2026-11-30T12:45:21Z",
+    "tx_hash": "0x9e5e799373d12467138d31044b0e171de4b9ca60e6adcbfd52a60103dd36a376",
+    "contract": "0xb0a98fa5ed4afe805be9c48cc83208df9449124a",
+    "from": "0x2acec9b983662a44a28cfe225e178dacc2b3e42d",
+    "selector": "0x5d3a1f9d",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "https://panel.cloudmetrics.cc/api/miners/submit,https://edge.cloudmetrics.cc/api/miners/submit",
+    "old_decoded": null,
+    "new_decoded": "https://panel.cloudmetrics.cc/api/miners/submit,https://edge.cloudmetrics.cc/api/miners/submit",
+    "decoder": "plain"
+  },
+  {
+    "chain": "polygon",
     "block": 98216916,
     "timestamp": "2026-11-30T09:27:36Z",
     "tx_hash": "0x68379d8c58b356c48a6bdf7ac8205bbad9bb8dfdf621f08f2654a8c8f49abd9e",

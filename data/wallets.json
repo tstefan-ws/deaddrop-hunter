@@ -1622,6 +1622,21 @@
   },
   {
     "chain": "polygon",
+    "address": "0x2acec9b983662a44a28cfe225e178dacc2b3e42d",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-2acec9b9",
+    "contracts": [
+      "0xb0a98fa5ed4afe805be9c48cc83208df9449124a"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-11-30T12:45:21Z",
+    "last_seen": "2026-11-30T12:45:21Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "polygon",
     "address": "0x34c15320d6e8f59f1b66f6c191aaa7f87b894b66",
     "role": "operator",
     "label": "Operator: URL resolver (ClearFake-style TDS rotation, 190+ domain updates)",
