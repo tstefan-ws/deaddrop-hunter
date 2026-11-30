@@ -4778,6 +4778,33 @@
   },
   {
     "chain": "bsc",
+    "address": "0x82b9de5beeda32f650bd478b5d759a18b424e581",
+    "cluster_id": "c-6ecef2e7",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x6ecef2e7b255a25feb92c9254c73e6c370e949a7"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-11-30T07:54:10Z",
+    "last_seen": "2026-11-30T07:54:10Z",
+    "status": "active",
+    "code_hash": "0c59f79665986378",
+    "discovered_at": "2026-11-30T07:59:15Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "bsc",
     "address": "0x84fd5cb77970e7f6dad832513c6b717fcc9eccd5",
     "cluster_id": "c-3bfc05a8",
     "family": "unknown",
@@ -10158,7 +10185,7 @@
     "update_count": 1,
     "first_seen": "2026-10-31T07:08:27Z",
     "last_seen": "2026-10-31T07:08:27Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-10-31T07:11:17Z",
     "new": false,
@@ -11504,7 +11531,7 @@
     "update_count": 1,
     "first_seen": "2026-10-31T06:54:13Z",
     "last_seen": "2026-10-31T06:54:13Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-10-31T07:01:45Z",
     "new": false,
