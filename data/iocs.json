@@ -4095,7 +4095,7 @@
     "times_seen": 2,
     "current": true,
     "discovered_at": "2026-11-27T09:38:30Z",
-    "new": true,
+    "new": false,
     "confidence": 50,
     "dual_use": false,
     "enrichment": {}
