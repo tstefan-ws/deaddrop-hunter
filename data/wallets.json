@@ -661,11 +661,12 @@
     "label": "Deployer (auto-detected)",
     "cluster_id": "c-6ecef2e7",
     "contracts": [
-      "0x162a16a288dd007af848435782daf4987532bd1f"
+      "0x162a16a288dd007af848435782daf4987532bd1f",
+      "0xbf99ad5ac5bee7aead1fa7143e21f117e8838c94"
     ],
-    "tx_count": 1,
+    "tx_count": 2,
     "first_seen": "2026-11-30T03:35:10Z",
-    "last_seen": "2026-11-30T03:35:10Z",
+    "last_seen": "2026-11-30T04:36:21Z",
     "watched": false,
     "funded_by": []
   },
