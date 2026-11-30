@@ -1841,7 +1841,7 @@
     "update_count": 1,
     "first_seen": "2026-10-31T00:00:59Z",
     "last_seen": "2026-10-31T00:00:59Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "e8c0b064d7b328d3",
     "discovered_at": "2026-10-31T00:03:52Z",
     "new": false,
@@ -9150,6 +9150,37 @@
   },
   {
     "chain": "polygon",
+    "address": "0x0d1dfbb4d1f53b2d56b2aef8cad370b400c43041",
+    "cluster_id": "c-1a71eb79",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x1a71eb79a6dcbdc2d493f88916ce4573ca8f32c7"
+    ],
+    "selectors": [
+      "0xb68d1809"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-11-30T00:10:40Z",
+    "last_seen": "2026-11-30T00:10:40Z",
+    "status": "active",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-11-30T00:13:05Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://workbrfr.com",
+    "latest_value_decoded": "https://workbrfr.com",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x0ec87a514e5ff0659d330674f35a35612ca2164a",
     "cluster_id": "c-504efa63",
     "family": "c2-url",
@@ -14817,6 +14848,37 @@
     "evidence": "decoded",
     "latest_value_raw": "https://fathers-computers-later-centuries.trycloudflare.com/",
     "latest_value_decoded": "https://fathers-computers-later-centuries.trycloudflare.com/",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xf6299a7b116f9ded5dd5082332bd544762238e68",
+    "cluster_id": "c-1a71eb79",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x1a71eb79a6dcbdc2d493f88916ce4573ca8f32c7"
+    ],
+    "selectors": [
+      "0xb68d1809"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-11-30T00:09:28Z",
+    "last_seen": "2026-11-30T00:09:28Z",
+    "status": "active",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-11-30T00:13:05Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://brusfr.com",
+    "latest_value_decoded": "https://brusfr.com",
     "tags": [
       "c2",
       "url-rotation",

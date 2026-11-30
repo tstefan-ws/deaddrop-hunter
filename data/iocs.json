@@ -1963,6 +1963,26 @@
   },
   {
     "type": "domain",
+    "value": "brusfr.com",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-1a71eb79",
+    "chain": "polygon",
+    "contracts": [
+      "0xf6299a7b116f9ded5dd5082332bd544762238e68"
+    ],
+    "first_seen": "2026-11-30T00:09:28Z",
+    "last_seen": "2026-11-30T00:09:28Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-30T00:13:05Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "brusketaa.lol",
     "port": null,
     "family": "c2-url",
@@ -7171,12 +7191,13 @@
     "cluster_id": "c-1a71eb79",
     "chain": "polygon",
     "contracts": [
+      "0x0d1dfbb4d1f53b2d56b2aef8cad370b400c43041",
       "0x1da22face112db9cb0f85ad6c73b1ebbe574ed8b",
       "0xc702772e7ab0019f00f0184e76538d577de44317"
     ],
     "first_seen": "2026-11-29T21:04:28Z",
-    "last_seen": "2026-11-29T21:05:38Z",
-    "times_seen": 2,
+    "last_seen": "2026-11-30T00:10:40Z",
+    "times_seen": 3,
     "current": true,
     "discovered_at": "2026-11-29T21:07:50Z",
     "new": true,
@@ -8081,6 +8102,26 @@
     "current": false,
     "discovered_at": "2026-10-23T12:58:09Z",
     "new": false,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0x0d1dfbb4d1f53b2d56b2aef8cad370b400c43041",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-1a71eb79",
+    "chain": "polygon",
+    "contracts": [
+      "0x0d1dfbb4d1f53b2d56b2aef8cad370b400c43041"
+    ],
+    "first_seen": "2026-11-30T00:10:40Z",
+    "last_seen": "2026-11-30T00:10:40Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-30T00:13:05Z",
+    "new": true,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -9698,7 +9739,7 @@
     "first_seen": "2026-10-31T00:00:59Z",
     "last_seen": "2026-10-31T00:00:59Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-10-31T00:03:52Z",
     "new": false,
     "confidence": 55,
@@ -17747,6 +17788,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xf6299a7b116f9ded5dd5082332bd544762238e68",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-1a71eb79",
+    "chain": "polygon",
+    "contracts": [
+      "0xf6299a7b116f9ded5dd5082332bd544762238e68"
+    ],
+    "first_seen": "2026-11-30T00:09:28Z",
+    "last_seen": "2026-11-30T00:09:28Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-30T00:13:05Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xf662664ca94e914b81c7abec8eec0ddae80f4941",
     "port": null,
     "family": "unknown",
@@ -18372,12 +18433,14 @@
     "cluster_id": "c-1a71eb79",
     "chain": "polygon",
     "contracts": [
+      "0x0d1dfbb4d1f53b2d56b2aef8cad370b400c43041",
       "0x1da22face112db9cb0f85ad6c73b1ebbe574ed8b",
-      "0xc702772e7ab0019f00f0184e76538d577de44317"
+      "0xc702772e7ab0019f00f0184e76538d577de44317",
+      "0xf6299a7b116f9ded5dd5082332bd544762238e68"
     ],
     "first_seen": "2026-11-29T21:04:28Z",
-    "last_seen": "2026-11-29T21:05:38Z",
-    "times_seen": 2,
+    "last_seen": "2026-11-30T00:10:40Z",
+    "times_seen": 4,
     "current": true,
     "discovered_at": "2026-11-29T21:07:50Z",
     "new": true,
@@ -28129,6 +28192,26 @@
   },
   {
     "type": "url",
+    "value": "https://brusfr.com",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-1a71eb79",
+    "chain": "polygon",
+    "contracts": [
+      "0xf6299a7b116f9ded5dd5082332bd544762238e68"
+    ],
+    "first_seen": "2026-11-30T00:09:28Z",
+    "last_seen": "2026-11-30T00:09:28Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-11-30T00:13:05Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
     "value": "https://bsc-rpc.publicnode.com;https://bsc-dataseed.bnbchain.org;https://bsc-dataseed1.defibit.io;https://bsc-dataseed1.ninicoin.io;https://bsc-dataseed2.bnbchain.org;https://bsc-dataseed2.defibit.io;https://bsc-dataseed2.ninicoin.io",
     "port": null,
     "family": "c2-url",
@@ -30201,11 +30284,12 @@
     "cluster_id": "c-1a71eb79",
     "chain": "polygon",
     "contracts": [
+      "0x0d1dfbb4d1f53b2d56b2aef8cad370b400c43041",
       "0x1da22face112db9cb0f85ad6c73b1ebbe574ed8b"
     ],
     "first_seen": "2026-11-29T21:05:38Z",
-    "last_seen": "2026-11-29T21:05:38Z",
-    "times_seen": 1,
+    "last_seen": "2026-11-30T00:10:40Z",
+    "times_seen": 2,
     "current": true,
     "discovered_at": "2026-11-29T21:07:50Z",
     "new": true,
