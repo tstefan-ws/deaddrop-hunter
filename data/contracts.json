@@ -14248,7 +14248,7 @@
     "status": "active",
     "code_hash": "82983514d298af48",
     "discovered_at": "2026-11-28T02:42:39Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "latest_value_raw": "0xe8a52e2c62c71667849575586a8e42867f",
     "latest_value_decoded": null,
