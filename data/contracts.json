@@ -6701,7 +6701,7 @@
     "status": "active",
     "code_hash": "8b846626af9b5a2f",
     "discovered_at": "2026-11-28T11:51:49Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "latest_value_raw": "0xe8a52e2c62c71667849575586a8e42867f",
     "latest_value_decoded": null,
