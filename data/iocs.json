@@ -1976,7 +1976,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T00:13:05Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -7241,7 +7241,7 @@
     "times_seen": 3,
     "current": true,
     "discovered_at": "2026-11-29T21:07:50Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -7261,7 +7261,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T19:52:58Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -8162,7 +8162,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T00:13:05Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -8242,7 +8242,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T05:23:05Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -8542,7 +8542,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T03:35:13Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -8802,7 +8802,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T18:16:38Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -8982,7 +8982,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T21:07:50Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -9040,7 +9040,7 @@
     "first_seen": "2026-11-03T00:57:00Z",
     "last_seen": "2026-11-03T00:57:00Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-03T01:00:16Z",
     "new": false,
     "confidence": 55,
@@ -9080,7 +9080,7 @@
     "first_seen": "2026-11-02T18:28:03Z",
     "last_seen": "2026-11-02T18:28:03Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-02T18:32:17Z",
     "new": false,
     "confidence": 55,
@@ -9422,7 +9422,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T00:00:12Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -11342,7 +11342,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T22:01:36Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -12362,7 +12362,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T22:01:36Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -12422,7 +12422,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T18:16:38Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -12642,7 +12642,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T22:01:36Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -12742,7 +12742,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T09:36:39Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -12980,7 +12980,7 @@
     "first_seen": "2026-11-03T02:24:24Z",
     "last_seen": "2026-11-03T02:24:24Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-03T02:25:30Z",
     "new": false,
     "confidence": 55,
@@ -13102,7 +13102,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T19:52:58Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -13302,7 +13302,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T18:16:38Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -13502,7 +13502,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T07:59:15Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -15522,7 +15522,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T04:47:27Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -15662,7 +15662,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T04:59:20Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -15842,7 +15842,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T04:35:30Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -16202,7 +16202,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T21:07:50Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -16242,7 +16242,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T22:12:30Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -16422,7 +16422,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T04:47:27Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -16900,7 +16900,7 @@
     "first_seen": "2026-11-03T02:24:22Z",
     "last_seen": "2026-11-03T02:24:22Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-03T02:25:30Z",
     "new": false,
     "confidence": 55,
@@ -17160,7 +17160,7 @@
     "first_seen": "2026-11-03T00:00:59Z",
     "last_seen": "2026-11-03T00:00:59Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-03T00:05:53Z",
     "new": false,
     "confidence": 55,
@@ -17480,7 +17480,7 @@
     "first_seen": "2026-11-02T18:27:55Z",
     "last_seen": "2026-11-02T18:27:55Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-02T18:32:17Z",
     "new": false,
     "confidence": 55,
@@ -18082,7 +18082,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T00:13:05Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -18483,7 +18483,7 @@
     "first_seen": "2026-11-02T13:23:06Z",
     "last_seen": "2026-11-03T02:24:24Z",
     "times_seen": 3,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-02T13:27:35Z",
     "new": false,
     "confidence": 55,
@@ -18724,7 +18724,7 @@
     "times_seen": 4,
     "current": true,
     "discovered_at": "2026-11-29T21:07:50Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -18995,7 +18995,7 @@
     "times_seen": 3,
     "current": true,
     "discovered_at": "2026-11-29T18:16:38Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -19461,7 +19461,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T04:47:27Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -19824,7 +19824,7 @@
     "times_seen": 6,
     "current": true,
     "discovered_at": "2026-11-30T03:35:13Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -20078,7 +20078,7 @@
     "times_seen": 2,
     "current": true,
     "discovered_at": "2026-11-29T19:52:58Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -20873,7 +20873,7 @@
     "first_seen": "2026-11-03T00:57:00Z",
     "last_seen": "2026-11-03T00:57:00Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-03T01:00:16Z",
     "new": false,
     "confidence": 55,
@@ -22986,7 +22986,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T09:36:39Z",
-    "new": true,
+    "new": false,
     "confidence": 60,
     "dual_use": false,
     "enrichment": {}
@@ -28594,7 +28594,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-30T00:13:05Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -30721,7 +30721,7 @@
     "times_seen": 2,
     "current": true,
     "discovered_at": "2026-11-29T21:07:50Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -30741,7 +30741,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T21:07:50Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -30761,7 +30761,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-11-29T19:52:58Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}

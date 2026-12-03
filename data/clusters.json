@@ -304,7 +304,7 @@
     "first_seen": "2026-11-29T21:04:28Z",
     "last_seen": "2026-11-30T00:10:40Z",
     "discovered_at": "2026-11-29T21:07:50Z",
-    "new": true
+    "new": false
   },
   {
     "id": "c-1d2d4cf5",
@@ -590,7 +590,7 @@
     "first_seen": "2026-11-29T18:10:49Z",
     "last_seen": "2026-11-29T18:14:45Z",
     "discovered_at": "2026-11-29T18:16:38Z",
-    "new": true
+    "new": false
   },
   {
     "id": "c-2d923a1c",
@@ -1076,7 +1076,7 @@
     "first_seen": "2026-11-30T04:39:54Z",
     "last_seen": "2026-11-30T04:39:54Z",
     "discovered_at": "2026-11-30T04:47:27Z",
-    "new": true
+    "new": false
   },
   {
     "id": "c-48198352",
@@ -1424,7 +1424,7 @@
     "first_seen": "2026-11-30T03:35:10Z",
     "last_seen": "2026-11-30T07:54:10Z",
     "discovered_at": "2026-11-30T03:35:13Z",
-    "new": true
+    "new": false
   },
   {
     "id": "c-6fd3a8ae",
@@ -1667,7 +1667,7 @@
     "first_seen": "2026-11-29T19:45:28Z",
     "last_seen": "2026-11-30T09:27:36Z",
     "discovered_at": "2026-11-29T19:52:58Z",
-    "new": true
+    "new": false
   },
   {
     "id": "c-8c633725",
