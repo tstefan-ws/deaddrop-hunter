@@ -13804,7 +13804,7 @@
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-11-30T12:51:08Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "latest_value_raw": "https://panel.cloudmetrics.cc/api/miners/submit,https://edge.cloudmetrics.cc/api/miners/submit",
     "latest_value_decoded": "https://panel.cloudmetrics.cc/api/miners/submit,https://edge.cloudmetrics.cc/api/miners/submit",
