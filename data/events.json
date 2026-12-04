@@ -1,6 +1,36 @@
 [
   {
     "chain": "polygon",
+    "block": 98444133,
+    "timestamp": "2026-12-04T08:08:09Z",
+    "tx_hash": "0xca892a92877938d78cde12383efad513b567dba3162e25d5a8e264cb5a923224",
+    "contract": "0x585a35b8373d61fe2c395133cf344b79d9a865c7",
+    "from": "0x114ea31b544a3590b8ee70096dd6cb172ecbc668",
+    "selector": "0xb249cd2d",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "twilight-pond-7be6.aaahhh444.workers.dev",
+    "old_decoded": null,
+    "new_decoded": "twilight-pond-7be6.aaahhh444.workers.dev",
+    "decoder": "plain"
+  },
+  {
+    "chain": "polygon",
+    "block": 98444089,
+    "timestamp": "2026-12-04T08:07:03Z",
+    "tx_hash": "0x68009d286bf72eb0c82403ffade5185b31434bb32437add8fde72cdcf18d932e",
+    "contract": "0x585a35b8373d61fe2c395133cf344b79d9a865c7",
+    "from": "0x114ea31b544a3590b8ee70096dd6cb172ecbc668",
+    "selector": "0xb249cd2d",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "twilight-pond-7be6.aaahhh444.workers.de",
+    "old_decoded": null,
+    "new_decoded": "twilight-pond-7be6.aaahhh444.workers.de",
+    "decoder": "plain"
+  },
+  {
+    "chain": "polygon",
     "block": 98285778,
     "timestamp": "2026-12-01T14:09:11Z",
     "tx_hash": "0x1cbacab476b53da8bb49bf123aa3a19ffeb360f28ac8dae8373c5ff4f115a804",

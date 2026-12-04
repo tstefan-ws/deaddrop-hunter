@@ -6970,6 +6970,46 @@
   },
   {
     "type": "domain",
+    "value": "twilight-pond-7be6.aaahhh444.workers.de",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-114ea31b",
+    "chain": "polygon",
+    "contracts": [
+      "0x585a35b8373d61fe2c395133cf344b79d9a865c7"
+    ],
+    "first_seen": "2026-12-04T08:07:03Z",
+    "last_seen": "2026-12-04T08:07:03Z",
+    "times_seen": 1,
+    "current": false,
+    "discovered_at": "2026-12-04T08:16:53Z",
+    "new": true,
+    "confidence": 50,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
+    "value": "twilight-pond-7be6.aaahhh444.workers.dev",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-114ea31b",
+    "chain": "polygon",
+    "contracts": [
+      "0x585a35b8373d61fe2c395133cf344b79d9a865c7"
+    ],
+    "first_seen": "2026-12-04T08:08:09Z",
+    "last_seen": "2026-12-04T08:08:09Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-04T08:16:53Z",
+    "new": true,
+    "confidence": 50,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "ugumatzinago.com",
     "port": null,
     "family": "unknown",
@@ -11498,8 +11538,8 @@
       "0x585a35b8373d61fe2c395133cf344b79d9a865c7"
     ],
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-11-27T09:28:13Z",
-    "times_seen": 4,
+    "last_seen": "2026-12-04T08:08:09Z",
+    "times_seen": 6,
     "current": true,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
@@ -18602,8 +18642,8 @@
       "0x9fa10303a3cc14105f0d55870a8ab7cec6b3cbed"
     ],
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-11-27T09:28:13Z",
-    "times_seen": 7,
+    "last_seen": "2026-12-04T08:08:09Z",
+    "times_seen": 9,
     "current": true,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,

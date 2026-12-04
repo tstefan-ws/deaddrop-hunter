@@ -11323,16 +11323,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 4,
+    "update_count": 6,
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-11-27T09:28:13Z",
+    "last_seen": "2026-12-04T08:08:09Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "little-hill-b7c4.dudionerittot.workers.dev",
-    "latest_value_decoded": "little-hill-b7c4.dudionerittot.workers.dev",
+    "latest_value_raw": "twilight-pond-7be6.aaahhh444.workers.dev",
+    "latest_value_decoded": "twilight-pond-7be6.aaahhh444.workers.dev",
     "tags": [
       "config-on-chain"
     ]
