@@ -14889,7 +14889,7 @@
     "update_count": 1,
     "first_seen": "2026-11-04T21:11:57Z",
     "last_seen": "2026-11-04T21:11:57Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "08988aa7b12a7620",
     "discovered_at": "2026-11-04T21:15:48Z",
     "new": false,
