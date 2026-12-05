@@ -2882,7 +2882,7 @@
     "update_count": 1,
     "first_seen": "2026-11-05T12:03:08Z",
     "last_seen": "2026-11-05T12:03:08Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "4db48e3af442fc86",
     "discovered_at": "2026-11-05T12:02:47Z",
     "new": false,
