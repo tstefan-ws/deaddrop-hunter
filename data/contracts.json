@@ -12130,7 +12130,7 @@
     "update_count": 1,
     "first_seen": "2026-11-05T23:46:55Z",
     "last_seen": "2026-11-05T23:46:55Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "5bd10b773c6d46c9",
     "discovered_at": "2026-11-05T23:53:29Z",
     "new": false,
