@@ -663,14 +663,15 @@
     "contracts": [
       "0x0ee0c1f7a32183a0e160bf1357ca74bd366214a3",
       "0x162a16a288dd007af848435782daf4987532bd1f",
+      "0x542751cec3321c882f3893ada5ae4bbd14811271",
       "0x82b9de5beeda32f650bd478b5d759a18b424e581",
       "0xba1a06f35743d00b6f8f0247e9c3f81e2db96c68",
       "0xbf99ad5ac5bee7aead1fa7143e21f117e8838c94",
       "0xcb4cab228c7d82624b93d44818f12b14b10e8dcd"
     ],
-    "tx_count": 6,
+    "tx_count": 7,
     "first_seen": "2026-11-30T03:35:10Z",
-    "last_seen": "2026-11-30T07:54:10Z",
+    "last_seen": "2026-12-05T03:48:51Z",
     "watched": false,
     "funded_by": []
   },
