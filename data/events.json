@@ -1,5 +1,21 @@
 [
   {
+    "chain": "bsc",
+    "block": 137471398,
+    "timestamp": "2026-12-05T00:00:59Z",
+    "tx_hash": "0x38695cafb85a779a05352b2621de8d36ba6fb8c893b1f0d0ed7bbea79a359221",
+    "contract": "0xe5b6b7658802d3394f23f804ff868248fdf2bc61",
+    "from": "0xa07f7cab3d79c52fb317b3f1d4918e2e9720c053",
+    "selector": null,
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": null,
+    "old_decoded": null,
+    "new_decoded": null,
+    "decoder": "undecoded",
+    "code_hash": "e8c0b064d7b328d3"
+  },
+  {
     "chain": "polygon",
     "block": 98444133,
     "timestamp": "2026-12-04T08:08:09Z",
