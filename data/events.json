@@ -1,6 +1,21 @@
 [
   {
     "chain": "polygon",
+    "block": 98538105,
+    "timestamp": "2026-12-05T23:17:31Z",
+    "tx_hash": "0xa6c4df8bfcb6c43619578615585a71490931b361d986e743768b13fe86881cf2",
+    "contract": "0xe96bcaaee821ab2541633420a257a01ea1d0fae5",
+    "from": "0x3ed163a00bf1cb82c5bd2ff00ad7b1ac115bf11c",
+    "selector": "0xb249cd2d",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "https://ptlegion.duckdns.org/api/endpoint.php",
+    "old_decoded": null,
+    "new_decoded": "https://ptlegion.duckdns.org/api/endpoint.php",
+    "decoder": "plain"
+  },
+  {
+    "chain": "polygon",
     "block": 98536934,
     "timestamp": "2026-12-05T22:48:15Z",
     "tx_hash": "0x6d9a6057d8411de5c971fccacbdabf16d1afa42bad74a90e7e55171047ffaac5",

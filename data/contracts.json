@@ -15122,6 +15122,37 @@
   },
   {
     "chain": "polygon",
+    "address": "0xe96bcaaee821ab2541633420a257a01ea1d0fae5",
+    "cluster_id": "c-3ed163a0",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x3ed163a00bf1cb82c5bd2ff00ad7b1ac115bf11c"
+    ],
+    "selectors": [
+      "0xb249cd2d"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-05T23:17:31Z",
+    "last_seen": "2026-12-05T23:17:31Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-05T23:24:15Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://ptlegion.duckdns.org/api/endpoint.php",
+    "latest_value_decoded": "https://ptlegion.duckdns.org/api/endpoint.php",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xebb297d2e5907bf70c2b1bf6aaf1e0ed37503af9",
     "cluster_id": "c-504efa63",
     "family": "c2-url",

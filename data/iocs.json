@@ -6044,6 +6044,26 @@
   },
   {
     "type": "domain",
+    "value": "ptlegion.duckdns.org",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-3ed163a0",
+    "chain": "polygon",
+    "contracts": [
+      "0xe96bcaaee821ab2541633420a257a01ea1d0fae5"
+    ],
+    "first_seen": "2026-12-05T23:17:31Z",
+    "last_seen": "2026-12-05T23:17:31Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-05T23:24:15Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "pusanik.shop",
     "port": null,
     "family": "c2-url",
@@ -17670,6 +17690,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xe96bcaaee821ab2541633420a257a01ea1d0fae5",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-3ed163a0",
+    "chain": "polygon",
+    "contracts": [
+      "0xe96bcaaee821ab2541633420a257a01ea1d0fae5"
+    ],
+    "first_seen": "2026-12-05T23:17:31Z",
+    "last_seen": "2026-12-05T23:17:31Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-05T23:24:15Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xea3fc5b35a23d88643c61875e26e7f39edd8ccf9",
     "port": null,
     "family": "unknown",
@@ -19554,11 +19594,12 @@
     "cluster_id": "c-3ed163a0",
     "chain": "polygon",
     "contracts": [
-      "0x05a754c6532ff4cb05585ef0f8e17ebbb9f0f429"
+      "0x05a754c6532ff4cb05585ef0f8e17ebbb9f0f429",
+      "0xe96bcaaee821ab2541633420a257a01ea1d0fae5"
     ],
     "first_seen": "2026-11-18T13:54:25Z",
-    "last_seen": "2026-11-18T13:54:25Z",
-    "times_seen": 1,
+    "last_seen": "2026-12-05T23:17:31Z",
+    "times_seen": 2,
     "current": true,
     "discovered_at": "2026-11-18T14:05:58Z",
     "new": false,
@@ -30336,6 +30377,26 @@
     "current": true,
     "discovered_at": "2026-10-30T18:45:48Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://ptlegion.duckdns.org/api/endpoint.php",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-3ed163a0",
+    "chain": "polygon",
+    "contracts": [
+      "0xe96bcaaee821ab2541633420a257a01ea1d0fae5"
+    ],
+    "first_seen": "2026-12-05T23:17:31Z",
+    "last_seen": "2026-12-05T23:17:31Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-05T23:24:15Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
