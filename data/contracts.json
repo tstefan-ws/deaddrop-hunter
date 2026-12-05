@@ -3919,7 +3919,7 @@
     "update_count": 1,
     "first_seen": "2026-11-05T19:35:18Z",
     "last_seen": "2026-11-05T19:35:18Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "e516f86766856a98",
     "discovered_at": "2026-11-05T19:40:33Z",
     "new": false,
