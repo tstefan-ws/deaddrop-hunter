@@ -1256,15 +1256,16 @@
       "bsc"
     ],
     "contracts": [
+      "0xaeaa7e944b655dee859825f69b2a35067a996d71",
       "0xdce68ccc3b3b06aab189544488ccd7aa07034c10",
       "0xfa88eed1ba5aae49434dbdbdf67be98bbd8a4f07"
     ],
     "wallets": [
       "0x610719e2571cbe58263c6d09b89e3d5b3efba45a"
     ],
-    "ioc_count": 3,
+    "ioc_count": 4,
     "first_seen": "2026-12-06T11:06:13Z",
-    "last_seen": "2026-12-06T11:10:57Z",
+    "last_seen": "2026-12-06T17:53:57Z",
     "discovered_at": "2026-12-06T11:09:20Z",
     "new": true
   },
@@ -1487,7 +1488,7 @@
     ],
     "ioc_count": 12,
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T17:39:32Z",
+    "last_seen": "2026-12-06T17:47:35Z",
     "discovered_at": "2026-10-29T15:17:09Z",
     "new": false
   },

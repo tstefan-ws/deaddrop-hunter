@@ -586,12 +586,13 @@
     "label": "Deployer (auto-detected)",
     "cluster_id": "c-610719e2",
     "contracts": [
+      "0xaeaa7e944b655dee859825f69b2a35067a996d71",
       "0xdce68ccc3b3b06aab189544488ccd7aa07034c10",
       "0xfa88eed1ba5aae49434dbdbdf67be98bbd8a4f07"
     ],
-    "tx_count": 2,
+    "tx_count": 3,
     "first_seen": "2026-12-06T11:06:13Z",
-    "last_seen": "2026-12-06T11:10:57Z",
+    "last_seen": "2026-12-06T17:53:57Z",
     "watched": false,
     "funded_by": []
   },
@@ -2011,9 +2012,9 @@
       "0x80a2aa2de59c08820136b3cda43088368d726f06",
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
-    "tx_count": 15,
+    "tx_count": 16,
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T17:39:32Z",
+    "last_seen": "2026-12-06T17:47:35Z",
     "watched": false,
     "funded_by": []
   },

@@ -4032,8 +4032,8 @@
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
     "first_seen": "2026-10-30T14:23:13Z",
-    "last_seen": "2026-12-06T17:39:32Z",
-    "times_seen": 6,
+    "last_seen": "2026-12-06T17:47:35Z",
+    "times_seen": 7,
     "current": true,
     "discovered_at": "2026-10-30T14:32:37Z",
     "new": false,
@@ -14839,8 +14839,8 @@
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T17:39:32Z",
-    "times_seen": 13,
+    "last_seen": "2026-12-06T17:47:35Z",
+    "times_seen": 14,
     "current": true,
     "discovered_at": "2026-10-29T15:17:09Z",
     "new": false,
@@ -15285,6 +15285,26 @@
     "discovered_at": "2026-10-30T15:02:16Z",
     "new": false,
     "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0xaeaa7e944b655dee859825f69b2a35067a996d71",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-610719e2",
+    "chain": "bsc",
+    "contracts": [
+      "0xaeaa7e944b655dee859825f69b2a35067a996d71"
+    ],
+    "first_seen": "2026-12-06T17:53:57Z",
+    "last_seen": "2026-12-06T17:53:57Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-06T17:54:03Z",
+    "new": true,
+    "confidence": 55,
     "dual_use": false,
     "enrichment": {}
   },
@@ -19952,12 +19972,13 @@
     "cluster_id": "c-610719e2",
     "chain": "bsc",
     "contracts": [
+      "0xaeaa7e944b655dee859825f69b2a35067a996d71",
       "0xdce68ccc3b3b06aab189544488ccd7aa07034c10",
       "0xfa88eed1ba5aae49434dbdbdf67be98bbd8a4f07"
     ],
     "first_seen": "2026-12-06T11:06:13Z",
-    "last_seen": "2026-12-06T11:10:57Z",
-    "times_seen": 2,
+    "last_seen": "2026-12-06T17:53:57Z",
+    "times_seen": 3,
     "current": true,
     "discovered_at": "2026-12-06T11:09:20Z",
     "new": true,
@@ -20189,8 +20210,8 @@
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T17:39:32Z",
-    "times_seen": 15,
+    "last_seen": "2026-12-06T17:47:35Z",
+    "times_seen": 16,
     "current": true,
     "discovered_at": "2026-10-29T15:17:09Z",
     "new": false,
@@ -29893,8 +29914,8 @@
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
     "first_seen": "2026-10-30T14:23:13Z",
-    "last_seen": "2026-12-06T17:39:32Z",
-    "times_seen": 5,
+    "last_seen": "2026-12-06T17:47:35Z",
+    "times_seen": 6,
     "current": true,
     "discovered_at": "2026-10-30T14:32:37Z",
     "new": false,
