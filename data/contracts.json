@@ -2650,6 +2650,33 @@
   },
   {
     "chain": "bsc",
+    "address": "0x455a3a9bcb9cad89931f332f4d2d120f7cac0bf7",
+    "cluster_id": "c-9b84c904",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x9b84c90492fd481c47f6853bd163c1d8e751de14"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-06T08:51:06Z",
+    "last_seen": "2026-12-06T08:51:06Z",
+    "status": "active",
+    "code_hash": "e786f64e0eda7b24",
+    "discovered_at": "2026-12-06T08:55:08Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "bsc",
     "address": "0x45c62335967fdf60b276180e82e3a7816dc7f58a",
     "cluster_id": "c-9f863d8f",
     "family": "unknown",

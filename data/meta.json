@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:30:59Z",
+  "generated_at": "2026-12-06T08:55:08Z",
   "new_window_hours": 72,
   "scan_interval_minutes": 10,
   "tool_version": "0.1.0",
@@ -8,7 +8,7 @@
     {
       "chain": "aptos",
       "hunt_id": "nonevm",
-      "updated_at": "2026-12-06T08:31:01Z",
+      "updated_at": "2026-12-06T08:55:10Z",
       "accounts": {
         "0xbe037400670fbf1c32364f762975908dc43eeb38759263e7dfcdabc76380811e": {
           "next_seq": 22,
@@ -36,153 +36,153 @@
       "chain": "arbitrum",
       "hunt_id": "dataupdated-string-string",
       "from_block": 485166416,
-      "to_block": 530723253,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 530723253
+      "to_block": 530728775,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 530728775
     },
     {
       "chain": "arbitrum",
       "hunt_id": "urlupdated-string-string",
       "from_block": 515373027,
-      "to_block": 530723253,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 530723253
+      "to_block": 530728775,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 530728775
     },
     {
       "chain": "avalanche",
       "hunt_id": "dataupdated-string-string",
       "from_block": 94076725,
-      "to_block": 102367605,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 102367605
+      "to_block": 102369112,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 102369112
     },
     {
       "chain": "avalanche",
       "hunt_id": "urlupdated-string-string",
       "from_block": 97874719,
-      "to_block": 102367605,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 102367605
+      "to_block": 102369112,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 102369112
     },
     {
       "chain": "base",
       "hunt_id": "dataupdated-string-string",
       "from_block": 48921842,
-      "to_block": 66777465,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 66777465
+      "to_block": 66784708,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 66784708
     },
     {
       "chain": "base",
       "hunt_id": "urlupdated-string-string",
       "from_block": 52699273,
-      "to_block": 66777465,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 66777465
+      "to_block": 66784708,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 66784708
     },
     {
       "chain": "bsc",
       "hunt_id": "block-watch",
-      "from_block": 137729996,
-      "to_block": 137731585,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 137731585
+      "from_block": 137733202,
+      "to_block": 137734862,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 137734862
     },
     {
       "chain": "bsc",
       "hunt_id": "selector-77343408",
       "from_block": 128285009,
-      "to_block": 137731585,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 137731585
+      "to_block": 137734862,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 137734862
     },
     {
       "chain": "bsc_testnet",
       "hunt_id": "selector-77343408",
       "from_block": 137688454,
-      "to_block": 146863580,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 146863580
+      "to_block": 146866832,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 146866832
     },
     {
       "chain": "ethereum",
       "hunt_id": "dataupdated-string-string",
       "from_block": 25578292,
-      "to_block": 26569969,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 26569969
+      "to_block": 26570089,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 26570089
     },
     {
       "chain": "ethereum",
       "hunt_id": "urlupdated-string-string",
       "from_block": 26207853,
-      "to_block": 26569969,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 26569969
+      "to_block": 26570089,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 26570089
     },
     {
       "chain": "optimism",
       "hunt_id": "dataupdated-string-string",
       "from_block": 154517125,
-      "to_block": 160473541,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 160473541
+      "to_block": 160474265,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 160474265
     },
     {
       "chain": "optimism",
       "hunt_id": "urlupdated-string-string",
       "from_block": 158294557,
-      "to_block": 160473541,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 160473541
+      "to_block": 160474265,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 160474265
     },
     {
       "chain": "polygon",
       "hunt_id": "block-watch",
-      "from_block": 98559767,
-      "to_block": 98560244,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 98560244
+      "from_block": 98560730,
+      "to_block": 98561209,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 98561209
     },
     {
       "chain": "polygon",
       "hunt_id": "dataupdated-string-string",
       "from_block": 90884549,
-      "to_block": 98560244,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 98560244
+      "to_block": 98561209,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 98561209
     },
     {
       "chain": "polygon",
       "hunt_id": "selector-68446ead",
       "from_block": 90884549,
-      "to_block": 98560244,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 98560244
+      "to_block": 98561209,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 98561209
     },
     {
       "chain": "polygon",
       "hunt_id": "selector-77343408",
       "from_block": 90884549,
-      "to_block": 98560244,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 98560244
+      "to_block": 98561209,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 98561209
     },
     {
       "chain": "polygon",
       "hunt_id": "urlupdated-string-string",
       "from_block": 90884549,
-      "to_block": 98560244,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 98560244
+      "to_block": 98561209,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 98561209
     },
     {
       "chain": "polygon",
       "hunt_id": "watch-wallet",
       "from_block": 67021967,
-      "to_block": 98560244,
-      "updated_at": "2026-12-06T08:30:59Z",
-      "head_block": 98560244,
+      "to_block": 98561209,
+      "updated_at": "2026-12-06T08:55:08Z",
+      "head_block": 98561209,
       "wallets": {
         "0x34c15320d6e8f59f1b66f6c191aaa7f87b894b66": 0,
         "0x6fcaca5958193e48da350f568c28f034a9632454": 0,
@@ -194,7 +194,7 @@
     {
       "chain": "solana",
       "hunt_id": "nonevm",
-      "updated_at": "2026-12-06T08:31:03Z",
+      "updated_at": "2026-12-06T08:55:12Z",
       "accounts": {
         "28PKnu7RzizxBzFPoLp69HLXp9bJL3JFtT2s5QzHsEA2": {
           "last_signature": "3css4USgxvV2v1sHsSbkmUcaxHbva8hSsYXVvzaHRBVkYL9DsHYBB89Q8yVFgKWWeyXjuHoKSYHtjdAgmtmRgyiA",
@@ -217,7 +217,7 @@
     {
       "chain": "tron",
       "hunt_id": "nonevm",
-      "updated_at": "2026-12-06T08:31:08Z",
+      "updated_at": "2026-12-06T08:55:16Z",
       "accounts": {
         "TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP": {
           "last_timestamp": 1782182145000,
@@ -253,10 +253,10 @@
     }
   ],
   "counts": {
-    "contracts": 562,
-    "wallets": 158,
-    "events": 1698,
-    "iocs": 1555,
-    "clusters": 140
+    "contracts": 563,
+    "wallets": 159,
+    "events": 1699,
+    "iocs": 1557,
+    "clusters": 141
   }
 }
