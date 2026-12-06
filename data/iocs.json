@@ -4032,8 +4032,8 @@
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
     "first_seen": "2026-10-30T14:23:13Z",
-    "last_seen": "2026-12-06T17:47:35Z",
-    "times_seen": 7,
+    "last_seen": "2026-12-06T18:02:29Z",
+    "times_seen": 8,
     "current": true,
     "discovered_at": "2026-10-30T14:32:37Z",
     "new": false,
@@ -5613,9 +5613,9 @@
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T17:35:19Z",
-    "times_seen": 7,
-    "current": false,
+    "last_seen": "2026-12-06T18:04:19Z",
+    "times_seen": 9,
+    "current": true,
     "discovered_at": "2026-10-29T15:17:09Z",
     "new": false,
     "confidence": 85,
@@ -9825,6 +9825,26 @@
     "discovered_at": "2026-10-29T08:32:09Z",
     "new": false,
     "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0x2f262102869fc2417090acd417843b13ceb581ec",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-7cb614f5",
+    "chain": "polygon",
+    "contracts": [
+      "0x2f262102869fc2417090acd417843b13ceb581ec"
+    ],
+    "first_seen": "2026-12-06T17:55:19Z",
+    "last_seen": "2026-12-06T17:55:19Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-06T18:06:47Z",
+    "new": true,
+    "confidence": 90,
     "dual_use": false,
     "enrichment": {}
   },
@@ -14839,8 +14859,8 @@
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T17:47:35Z",
-    "times_seen": 14,
+    "last_seen": "2026-12-06T18:04:19Z",
+    "times_seen": 17,
     "current": true,
     "discovered_at": "2026-10-29T15:17:09Z",
     "new": false,
@@ -20210,8 +20230,8 @@
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T17:47:35Z",
-    "times_seen": 16,
+    "last_seen": "2026-12-06T18:04:19Z",
+    "times_seen": 19,
     "current": true,
     "discovered_at": "2026-10-29T15:17:09Z",
     "new": false,
@@ -20321,6 +20341,26 @@
     "current": true,
     "discovered_at": "2026-11-20T22:42:46Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-wallet",
+    "value": "0x7cb614f5eee8a5f2704b72386777d3c6be3b250c",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-7cb614f5",
+    "chain": "polygon",
+    "contracts": [
+      "0x2f262102869fc2417090acd417843b13ceb581ec"
+    ],
+    "first_seen": "2026-12-06T17:55:19Z",
+    "last_seen": "2026-12-06T17:55:19Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-06T18:06:47Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -29914,8 +29954,8 @@
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
     "first_seen": "2026-10-30T14:23:13Z",
-    "last_seen": "2026-12-06T17:47:35Z",
-    "times_seen": 6,
+    "last_seen": "2026-12-06T18:02:29Z",
+    "times_seen": 7,
     "current": true,
     "discovered_at": "2026-10-30T14:32:37Z",
     "new": false,
@@ -30395,9 +30435,9 @@
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T17:35:19Z",
-    "times_seen": 6,
-    "current": false,
+    "last_seen": "2026-12-06T18:04:19Z",
+    "times_seen": 8,
+    "current": true,
     "discovered_at": "2026-10-29T15:17:09Z",
     "new": false,
     "confidence": 85,
@@ -30625,6 +30665,26 @@
     "current": true,
     "discovered_at": "2026-11-25T05:28:37Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://recrent.beer",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-7cb614f5",
+    "chain": "polygon",
+    "contracts": [
+      "0x2f262102869fc2417090acd417843b13ceb581ec"
+    ],
+    "first_seen": "2026-12-06T17:55:19Z",
+    "last_seen": "2026-12-06T17:55:19Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-06T18:06:47Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}

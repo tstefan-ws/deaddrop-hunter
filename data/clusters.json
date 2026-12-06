@@ -1488,7 +1488,7 @@
     ],
     "ioc_count": 12,
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T17:47:35Z",
+    "last_seen": "2026-12-06T18:04:19Z",
     "discovered_at": "2026-10-29T15:17:09Z",
     "new": false
   },
@@ -1593,6 +1593,25 @@
     "last_seen": "2026-11-20T22:59:47Z",
     "discovered_at": "2026-11-20T22:42:46Z",
     "new": false
+  },
+  {
+    "id": "c-7cb614f5",
+    "name": "C2 URL rotation cluster (c-7cb614f5)",
+    "family": "c2-url",
+    "chains": [
+      "polygon"
+    ],
+    "contracts": [
+      "0x2f262102869fc2417090acd417843b13ceb581ec"
+    ],
+    "wallets": [
+      "0x7cb614f5eee8a5f2704b72386777d3c6be3b250c"
+    ],
+    "ioc_count": 3,
+    "first_seen": "2026-12-06T17:55:19Z",
+    "last_seen": "2026-12-06T17:55:19Z",
+    "discovered_at": "2026-12-06T18:06:47Z",
+    "new": true
   },
   {
     "id": "c-7f699875",

@@ -10584,6 +10584,37 @@
   },
   {
     "chain": "polygon",
+    "address": "0x2f262102869fc2417090acd417843b13ceb581ec",
+    "cluster_id": "c-7cb614f5",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x7cb614f5eee8a5f2704b72386777d3c6be3b250c"
+    ],
+    "selectors": [
+      "0xb249cd2d"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-06T17:55:19Z",
+    "last_seen": "2026-12-06T17:55:19Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-06T18:06:47Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://recrent.beer",
+    "latest_value_decoded": "https://recrent.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x2fbd66fe245052d265ca0eda7d01d35b2d8b9feb",
     "cluster_id": "c-19532c0f",
     "family": "xmrig-stealth",
@@ -13680,16 +13711,16 @@
       "0xb68d1809"
     ],
     "decoder": "plain",
-    "update_count": 14,
+    "update_count": 17,
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T17:47:35Z",
+    "last_seen": "2026-12-06T18:04:19Z",
     "status": "active",
     "code_hash": "20a0696fa16cc1ba",
     "discovered_at": "2026-10-29T15:17:09Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "https://lcej-jd.cfd\n",
-    "latest_value_decoded": "https://lcej-jd.cfd\n",
+    "latest_value_raw": "https://pill-panel.sbs",
+    "latest_value_decoded": "https://pill-panel.sbs",
     "tags": [
       "c2",
       "url-rotation",
