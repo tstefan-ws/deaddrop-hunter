@@ -2012,9 +2012,9 @@
       "0x80a2aa2de59c08820136b3cda43088368d726f06",
       "0xa4a981c20bd6312d0fad9cd563aa2cf6fa5a24ff"
     ],
-    "tx_count": 24,
+    "tx_count": 25,
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T19:29:52Z",
+    "last_seen": "2026-12-06T21:35:26Z",
     "watched": false,
     "funded_by": []
   },
