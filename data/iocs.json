@@ -5384,6 +5384,27 @@
   },
   {
     "type": "domain",
+    "value": "nullpaste.org",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-3ed163a0",
+    "chain": "polygon",
+    "contracts": [
+      "0x05a754c6532ff4cb05585ef0f8e17ebbb9f0f429",
+      "0xea71f170ce96b134719f93f52101c8d1133ce2c1"
+    ],
+    "first_seen": "2026-12-06T22:16:23Z",
+    "last_seen": "2026-12-06T22:23:35Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-12-06T22:28:10Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "occasions-yield-overall-criticism.trycloudflare.com",
     "port": null,
     "family": "c2-url",
@@ -5515,7 +5536,7 @@
     "first_seen": "2026-11-18T13:54:25Z",
     "last_seen": "2026-11-18T13:54:25Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-18T14:05:58Z",
     "new": false,
     "confidence": 85,
@@ -8039,8 +8060,8 @@
       "0x05a754c6532ff4cb05585ef0f8e17ebbb9f0f429"
     ],
     "first_seen": "2026-11-18T13:54:25Z",
-    "last_seen": "2026-11-18T13:54:25Z",
-    "times_seen": 1,
+    "last_seen": "2026-12-06T22:23:35Z",
+    "times_seen": 2,
     "current": true,
     "discovered_at": "2026-11-18T14:05:58Z",
     "new": false,
@@ -17910,6 +17931,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xea71f170ce96b134719f93f52101c8d1133ce2c1",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-3ed163a0",
+    "chain": "polygon",
+    "contracts": [
+      "0xea71f170ce96b134719f93f52101c8d1133ce2c1"
+    ],
+    "first_seen": "2026-12-06T22:16:23Z",
+    "last_seen": "2026-12-06T22:16:23Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-06T22:28:10Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xea7ff391324e8f1aed065a2e0d804214f36c162d",
     "port": null,
     "family": "unknown",
@@ -19795,11 +19836,12 @@
     "chain": "polygon",
     "contracts": [
       "0x05a754c6532ff4cb05585ef0f8e17ebbb9f0f429",
-      "0xe96bcaaee821ab2541633420a257a01ea1d0fae5"
+      "0xe96bcaaee821ab2541633420a257a01ea1d0fae5",
+      "0xea71f170ce96b134719f93f52101c8d1133ce2c1"
     ],
     "first_seen": "2026-11-18T13:54:25Z",
-    "last_seen": "2026-12-05T23:17:31Z",
-    "times_seen": 2,
+    "last_seen": "2026-12-06T22:23:35Z",
+    "times_seen": 4,
     "current": true,
     "discovered_at": "2026-11-18T14:05:58Z",
     "new": false,
@@ -30349,6 +30391,46 @@
   },
   {
     "type": "url",
+    "value": "https://nullpaste.org/raw/h-R7fhfH0BTG",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-3ed163a0",
+    "chain": "polygon",
+    "contracts": [
+      "0x05a754c6532ff4cb05585ef0f8e17ebbb9f0f429"
+    ],
+    "first_seen": "2026-12-06T22:23:35Z",
+    "last_seen": "2026-12-06T22:23:35Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-06T22:28:10Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://nullpaste.org/raw/tMA_TzSL6Lwx",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-3ed163a0",
+    "chain": "polygon",
+    "contracts": [
+      "0xea71f170ce96b134719f93f52101c8d1133ce2c1"
+    ],
+    "first_seen": "2026-12-06T22:16:23Z",
+    "last_seen": "2026-12-06T22:16:23Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-06T22:28:10Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
     "value": "https://occasions-yield-overall-criticism.trycloudflare.com/",
     "port": null,
     "family": "c2-url",
@@ -30480,7 +30562,7 @@
     "first_seen": "2026-11-18T13:54:25Z",
     "last_seen": "2026-11-18T13:54:25Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-18T14:05:58Z",
     "new": false,
     "confidence": 85,

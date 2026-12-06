@@ -1792,11 +1792,12 @@
     "cluster_id": "c-3ed163a0",
     "contracts": [
       "0x05a754c6532ff4cb05585ef0f8e17ebbb9f0f429",
-      "0xe96bcaaee821ab2541633420a257a01ea1d0fae5"
+      "0xe96bcaaee821ab2541633420a257a01ea1d0fae5",
+      "0xea71f170ce96b134719f93f52101c8d1133ce2c1"
     ],
-    "tx_count": 2,
+    "tx_count": 4,
     "first_seen": "2026-11-18T13:54:25Z",
-    "last_seen": "2026-12-05T23:17:31Z",
+    "last_seen": "2026-12-06T22:23:35Z",
     "watched": false,
     "funded_by": []
   },
