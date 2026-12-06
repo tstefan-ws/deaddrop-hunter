@@ -5116,7 +5116,7 @@
     "update_count": 1,
     "first_seen": "2026-11-06T07:25:31Z",
     "last_seen": "2026-11-06T07:25:31Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "3916d877de039f6c",
     "discovered_at": "2026-11-06T07:25:25Z",
     "new": false,
