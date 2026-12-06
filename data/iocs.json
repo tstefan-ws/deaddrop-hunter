@@ -17270,6 +17270,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xdce68ccc3b3b06aab189544488ccd7aa07034c10",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-610719e2",
+    "chain": "bsc",
+    "contracts": [
+      "0xdce68ccc3b3b06aab189544488ccd7aa07034c10"
+    ],
+    "first_seen": "2026-12-06T11:10:57Z",
+    "last_seen": "2026-12-06T11:10:57Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-06T11:09:20Z",
+    "new": true,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xde247f6cfc60b5d9783074318bb15b8920fba36c",
     "port": null,
     "family": "unknown",
@@ -18524,6 +18544,26 @@
     "current": true,
     "discovered_at": "2026-11-18T00:03:16Z",
     "new": false,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0xfa88eed1ba5aae49434dbdbdf67be98bbd8a4f07",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-610719e2",
+    "chain": "bsc",
+    "contracts": [
+      "0xfa88eed1ba5aae49434dbdbdf67be98bbd8a4f07"
+    ],
+    "first_seen": "2026-12-06T11:06:13Z",
+    "last_seen": "2026-12-06T11:06:13Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-06T11:09:20Z",
+    "new": true,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -19901,6 +19941,27 @@
     "discovered_at": "2026-11-07T15:23:53Z",
     "new": false,
     "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-wallet",
+    "value": "0x610719e2571cbe58263c6d09b89e3d5b3efba45a",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-610719e2",
+    "chain": "bsc",
+    "contracts": [
+      "0xdce68ccc3b3b06aab189544488ccd7aa07034c10",
+      "0xfa88eed1ba5aae49434dbdbdf67be98bbd8a4f07"
+    ],
+    "first_seen": "2026-12-06T11:06:13Z",
+    "last_seen": "2026-12-06T11:10:57Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-12-06T11:09:20Z",
+    "new": true,
+    "confidence": 55,
     "dual_use": false,
     "enrichment": {}
   },
