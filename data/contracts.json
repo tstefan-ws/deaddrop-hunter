@@ -6042,7 +6042,7 @@
     "update_count": 1,
     "first_seen": "2026-11-06T18:16:47Z",
     "last_seen": "2026-11-06T18:16:47Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "e516f86766856a98",
     "discovered_at": "2026-11-06T18:23:13Z",
     "new": false,
@@ -9484,6 +9484,37 @@
   },
   {
     "chain": "polygon",
+    "address": "0x04e62d42aafee98377ede070be73ab09f952f126",
+    "cluster_id": "c-7cb614f5",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x7cb614f5eee8a5f2704b72386777d3c6be3b250c"
+    ],
+    "selectors": [
+      "0xb249cd2d"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-06T18:14:47Z",
+    "last_seen": "2026-12-06T18:14:47Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-06T18:20:23Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://recrent.beer",
+    "latest_value_decoded": "https://recrent.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x05a754c6532ff4cb05585ef0f8e17ebbb9f0f429",
     "cluster_id": "c-3ed163a0",
     "family": "c2-url",
@@ -12900,6 +12931,37 @@
   },
   {
     "chain": "polygon",
+    "address": "0x7f9dc5e5dbcbf29af34f821da937f4bffe155607",
+    "cluster_id": "c-7cb614f5",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x7cb614f5eee8a5f2704b72386777d3c6be3b250c"
+    ],
+    "selectors": [
+      "0xb249cd2d"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-06T18:15:02Z",
+    "last_seen": "2026-12-06T18:15:02Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-06T18:20:23Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://recrent.beer",
+    "latest_value_decoded": "https://recrent.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x80a2aa2de59c08820136b3cda43088368d726f06",
     "cluster_id": "c-720a9e69",
     "family": "c2-url",
@@ -13711,9 +13773,9 @@
       "0xb68d1809"
     ],
     "decoder": "plain",
-    "update_count": 17,
+    "update_count": 19,
     "first_seen": "2026-10-29T15:17:11Z",
-    "last_seen": "2026-12-06T18:04:19Z",
+    "last_seen": "2026-12-06T18:17:58Z",
     "status": "active",
     "code_hash": "20a0696fa16cc1ba",
     "discovered_at": "2026-10-29T15:17:09Z",
@@ -13924,7 +13986,7 @@
     "update_count": 1,
     "first_seen": "2026-11-06T18:19:18Z",
     "last_seen": "2026-11-06T18:19:18Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "e516f86766856a98",
     "discovered_at": "2026-11-06T18:23:13Z",
     "new": false,
@@ -14437,6 +14499,37 @@
     "evidence": "decoded",
     "latest_value_raw": "https://umttlsche01.cc;https://reptllsch01.cc",
     "latest_value_decoded": "https://umttlsche01.cc;https://reptllsch01.cc",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xba19ac581b7960b46462660eb3444092d22e5926",
+    "cluster_id": "c-7cb614f5",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x7cb614f5eee8a5f2704b72386777d3c6be3b250c"
+    ],
+    "selectors": [
+      "0xb249cd2d"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-06T18:15:11Z",
+    "last_seen": "2026-12-06T18:15:11Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-06T18:20:23Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://recrent.beer",
+    "latest_value_decoded": "https://recrent.beer",
     "tags": [
       "c2",
       "url-rotation",
