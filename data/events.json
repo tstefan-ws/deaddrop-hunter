@@ -1,6 +1,22 @@
 [
   {
     "chain": "polygon",
+    "block": 98652400,
+    "timestamp": "2026-12-07T22:55:02Z",
+    "tx_hash": "0x3fd9ac133f5f07eb40951120dac6f24ec073a9ad171073956dafb5bfac82e2b1",
+    "contract": "0xdeb8aa0c266cc286afce9ead0de5e090f44fe658",
+    "from": "0xc5c4850093e0f54bb94853a114e352678016cae7",
+    "selector": "0x5d7c83f1",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "0x000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000a00000000000000000000000000000000000000000000000000000000000000000",
+    "old_decoded": null,
+    "new_decoded": null,
+    "decoder": "undecoded",
+    "code_hash": "7de1d966d21edbc1"
+  },
+  {
+    "chain": "polygon",
     "block": 98651463,
     "timestamp": "2026-12-07T22:31:36Z",
     "tx_hash": "0x98ffddd7d7ef39941f553f49c6441a57bfa3f2487b8f7ceb0f004d2a5016caaf",
