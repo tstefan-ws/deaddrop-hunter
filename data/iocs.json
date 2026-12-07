@@ -14531,6 +14531,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0x98dedefbe6ce458ae6a5ee8e1abe353cdc0d3be7",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-f8cfd034",
+    "chain": "bsc",
+    "contracts": [
+      "0x98dedefbe6ce458ae6a5ee8e1abe353cdc0d3be7"
+    ],
+    "first_seen": "2026-12-07T11:40:53Z",
+    "last_seen": "2026-12-07T11:40:53Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-07T11:39:14Z",
+    "new": true,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0x999fa557647cc3a75d611735fab42a2badec04e5",
     "port": null,
     "family": "unknown",
@@ -21977,11 +21997,12 @@
     "cluster_id": "c-f8cfd034",
     "chain": "bsc",
     "contracts": [
+      "0x98dedefbe6ce458ae6a5ee8e1abe353cdc0d3be7",
       "0xd553de1fb8507a0a940bb51e4da324ff98f775be"
     ],
     "first_seen": "2026-12-05T19:46:16Z",
-    "last_seen": "2026-12-05T19:46:16Z",
-    "times_seen": 1,
+    "last_seen": "2026-12-07T11:40:53Z",
+    "times_seen": 2,
     "current": true,
     "discovered_at": "2026-12-05T19:50:43Z",
     "new": true,
