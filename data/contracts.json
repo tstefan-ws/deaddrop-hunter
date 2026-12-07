@@ -11929,16 +11929,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 6,
+    "update_count": 7,
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-12-04T08:08:09Z",
+    "last_seen": "2026-12-07T13:15:22Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "twilight-pond-7be6.aaahhh444.workers.dev",
-    "latest_value_decoded": "twilight-pond-7be6.aaahhh444.workers.dev",
+    "latest_value_raw": "sparkling-recipe-0536.fidelionigovan.workers.dev",
+    "latest_value_decoded": "sparkling-recipe-0536.fidelionigovan.workers.dev",
     "tags": [
       "config-on-chain"
     ]
@@ -13895,16 +13895,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 3,
+    "update_count": 4,
     "first_seen": "2026-10-29T07:35:47Z",
-    "last_seen": "2026-11-27T09:27:25Z",
+    "last_seen": "2026-12-07T13:14:49Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "little-hill-b7c4.dudionerittot.workers.dev",
-    "latest_value_decoded": "little-hill-b7c4.dudionerittot.workers.dev",
+    "latest_value_raw": "sparkling-recipe-0536.fidelionigovan.workers.dev",
+    "latest_value_decoded": "sparkling-recipe-0536.fidelionigovan.workers.dev",
     "tags": [
       "config-on-chain"
     ]
