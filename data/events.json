@@ -1,6 +1,38 @@
 [
   {
     "chain": "polygon",
+    "block": 98651463,
+    "timestamp": "2026-12-07T22:31:36Z",
+    "tx_hash": "0x98ffddd7d7ef39941f553f49c6441a57bfa3f2487b8f7ceb0f004d2a5016caaf",
+    "contract": "0x1d69f9d9c15f9c2e97c24435152359f792be4b5b",
+    "from": "0xb9cbef341ac5088223473e03b4d668c6b4d1d6b8",
+    "selector": "0x721672d8",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "gm onchain — ChainGreets.xyz",
+    "old_decoded": null,
+    "new_decoded": "gm onchain — ChainGreets.xyz",
+    "decoder": "plain",
+    "code_hash": "16b486dbf7fd2d3f"
+  },
+  {
+    "chain": "polygon",
+    "block": 98651455,
+    "timestamp": "2026-12-07T22:31:24Z",
+    "tx_hash": "0x4d5d8bef4e540098917c67990689e59193b76ac03881424e8e53a3f93a72cd0a",
+    "contract": "0xfae2b37919687e9662bf32a0e3f7cde7935c0225",
+    "from": "0xb9cbef341ac5088223473e03b4d668c6b4d1d6b8",
+    "selector": "0x721672d8",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "gm onchain — ChainGreets.xyz",
+    "old_decoded": null,
+    "new_decoded": "gm onchain — ChainGreets.xyz",
+    "decoder": "plain",
+    "code_hash": "07666c2adfa85c29"
+  },
+  {
+    "chain": "polygon",
     "block": 98629217,
     "timestamp": "2026-12-07T13:15:22Z",
     "tx_hash": "0x5c388de32e1cf269414554221582045959c1ee2a99a27af7aead9621ce1e24a9",

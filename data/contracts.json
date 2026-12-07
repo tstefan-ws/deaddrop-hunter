@@ -10366,6 +10366,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x1d69f9d9c15f9c2e97c24435152359f792be4b5b",
+    "cluster_id": "c-b9cbef34",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xb9cbef341ac5088223473e03b4d668c6b4d1d6b8"
+    ],
+    "selectors": [
+      "0x721672d8"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-07T22:31:36Z",
+    "last_seen": "2026-12-07T22:31:36Z",
+    "status": "active",
+    "code_hash": "16b486dbf7fd2d3f",
+    "discovered_at": "2026-12-07T22:38:55Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gm onchain — ChainGreets.xyz",
+    "latest_value_decoded": "gm onchain — ChainGreets.xyz",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x1d7f164a74cec1042a9b3117794e6b93752adc1c",
     "cluster_id": "c-caf2c54e",
     "family": "c2-url",
@@ -16061,6 +16090,35 @@
     "evidence": "candidate",
     "latest_value_raw": "0x888888888888ec68a58ab8094cc1ad20ba3d24020000000000000000000000000000b578000000000000000000000000000000010000006b031df5000000000000882f52787543573e72ec47d5065c21837fad259fb305c28faf902c4cbdd44c396f780498d7908956718de4039d2865184c3b2ddf29acce54e89e43560371126a1c",
     "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xfae2b37919687e9662bf32a0e3f7cde7935c0225",
+    "cluster_id": "c-b9cbef34",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xb9cbef341ac5088223473e03b4d668c6b4d1d6b8"
+    ],
+    "selectors": [
+      "0x721672d8"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-07T22:31:24Z",
+    "last_seen": "2026-12-07T22:31:24Z",
+    "status": "active",
+    "code_hash": "07666c2adfa85c29",
+    "discovered_at": "2026-12-07T22:38:55Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gm onchain — ChainGreets.xyz",
+    "latest_value_decoded": "gm onchain — ChainGreets.xyz",
     "tags": [
       "config-on-chain"
     ]
