@@ -14556,7 +14556,7 @@
     "update_count": 5,
     "first_seen": "2026-10-20T05:17:32Z",
     "last_seen": "2026-11-08T12:15:00Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-10-20T05:24:20Z",
     "new": false,
