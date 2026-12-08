@@ -15788,7 +15788,7 @@
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-12-05T23:24:15Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "latest_value_raw": "https://ptlegion.duckdns.org/api/endpoint.php",
     "latest_value_decoded": "https://ptlegion.duckdns.org/api/endpoint.php",
