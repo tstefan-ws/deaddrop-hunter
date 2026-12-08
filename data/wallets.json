@@ -1546,12 +1546,13 @@
     "label": "Operator (auto-detected)",
     "cluster_id": "c-114ea31b",
     "contracts": [
+      "0x394213e6386c4d9697f8489da9f34e997a98804b",
       "0x585a35b8373d61fe2c395133cf344b79d9a865c7",
       "0x9fa10303a3cc14105f0d55870a8ab7cec6b3cbed"
     ],
-    "tx_count": 11,
+    "tx_count": 16,
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-12-07T13:15:22Z",
+    "last_seen": "2026-12-08T08:15:22Z",
     "watched": false,
     "funded_by": []
   },

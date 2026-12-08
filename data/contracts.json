@@ -11293,6 +11293,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x394213e6386c4d9697f8489da9f34e997a98804b",
+    "cluster_id": "c-114ea31b",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x114ea31b544a3590b8ee70096dd6cb172ecbc668"
+    ],
+    "selectors": [
+      "0xb249cd2d"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-08T08:15:22Z",
+    "last_seen": "2026-12-08T08:15:22Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-08T08:20:52Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "red-wildflower-3dac.hermosojames.workers.dev",
+    "latest_value_decoded": "red-wildflower-3dac.hermosojames.workers.dev",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x3d1a30c28ca4522a1d075022d0748ebb6f467e9a",
     "cluster_id": "c-abbc4bcd",
     "family": "unknown",
@@ -11958,16 +11987,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 7,
+    "update_count": 9,
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-12-07T13:15:22Z",
+    "last_seen": "2026-12-08T08:14:44Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "sparkling-recipe-0536.fidelionigovan.workers.dev",
-    "latest_value_decoded": "sparkling-recipe-0536.fidelionigovan.workers.dev",
+    "latest_value_raw": "delicate-limit-22d2.marfiberriotto.workers.dev",
+    "latest_value_decoded": "delicate-limit-22d2.marfiberriotto.workers.dev",
     "tags": [
       "config-on-chain"
     ]
@@ -13924,16 +13953,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 4,
+    "update_count": 6,
     "first_seen": "2026-10-29T07:35:47Z",
-    "last_seen": "2026-12-07T13:14:49Z",
+    "last_seen": "2026-12-08T08:14:14Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "sparkling-recipe-0536.fidelionigovan.workers.dev",
-    "latest_value_decoded": "sparkling-recipe-0536.fidelionigovan.workers.dev",
+    "latest_value_raw": "delicate-limit-22d2.marfiberriotto.workers.dev",
+    "latest_value_decoded": "delicate-limit-22d2.marfiberriotto.workers.dev",
     "tags": [
       "config-on-chain"
     ]
