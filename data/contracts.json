@@ -4652,7 +4652,7 @@
     "update_count": 1,
     "first_seen": "2026-11-08T10:20:56Z",
     "last_seen": "2026-11-08T10:20:56Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "e0d696bb86326208",
     "discovered_at": "2026-11-08T10:27:15Z",
     "new": false,
