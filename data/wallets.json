@@ -1781,6 +1781,21 @@
   },
   {
     "chain": "polygon",
+    "address": "0x37d92914dc50363b203ef4fbbd2e5787d381aba2",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-37d92914",
+    "contracts": [
+      "0x133191aa5b970bbd0647b6af4bb16e5ea239e69b"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-09T05:23:57Z",
+    "last_seen": "2026-12-09T05:23:57Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "polygon",
     "address": "0x39241f8e1bfcd65dd88b6fb14d3d890f2f492829",
     "role": "operator",
     "label": "Operator (auto-detected)",

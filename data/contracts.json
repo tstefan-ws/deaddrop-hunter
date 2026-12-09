@@ -2365,7 +2365,7 @@
     "update_count": 1,
     "first_seen": "2026-11-09T04:46:42Z",
     "last_seen": "2026-11-09T04:46:42Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "e090991b2c2f1bb9",
     "discovered_at": "2026-11-09T04:46:53Z",
     "new": false,
@@ -2664,7 +2664,7 @@
     "update_count": 1,
     "first_seen": "2026-11-09T04:42:14Z",
     "last_seen": "2026-11-09T04:42:14Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "aade7201c5a490e5",
     "discovered_at": "2026-11-09T04:46:53Z",
     "new": false,
@@ -3179,7 +3179,7 @@
     "update_count": 1,
     "first_seen": "2026-11-09T04:41:20Z",
     "last_seen": "2026-11-09T04:41:20Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "552edc59ae04ff72",
     "discovered_at": "2026-11-09T04:46:53Z",
     "new": false,
@@ -6071,7 +6071,7 @@
     "update_count": 1,
     "first_seen": "2026-11-09T04:52:07Z",
     "last_seen": "2026-11-09T04:52:07Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "79c159a6904d6549",
     "discovered_at": "2026-11-09T04:56:37Z",
     "new": false,
@@ -10028,6 +10028,35 @@
     "evidence": "candidate",
     "latest_value_raw": "0x777777777777aec03fd955926dbf81597e66834c0000000000000000000000000000b578000000000000000000000000000000010000006b031dc20000000000004af878da7efe3661bd413a4faa1fc390bd9c385eedaae02c1516e3e157b366414983eda1f4985f04a94fa672992929dbe44720c289eaee3eb6967243cc0461ad1b",
     "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x133191aa5b970bbd0647b6af4bb16e5ea239e69b",
+    "cluster_id": "c-37d92914",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x37d92914dc50363b203ef4fbbd2e5787d381aba2"
+    ],
+    "selectors": [
+      "0x721672d8"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-09T05:23:57Z",
+    "last_seen": "2026-12-09T05:23:57Z",
+    "status": "active",
+    "code_hash": "bee24fcd7f60e1e4",
+    "discovered_at": "2026-12-09T05:35:55Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gm onchain — ChainGreets.xyz",
+    "latest_value_decoded": "gm onchain — ChainGreets.xyz",
     "tags": [
       "config-on-chain"
     ]
