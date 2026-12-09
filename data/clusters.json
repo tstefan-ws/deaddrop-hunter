@@ -1312,7 +1312,7 @@
     "first_seen": "2026-12-06T11:06:13Z",
     "last_seen": "2026-12-07T11:55:27Z",
     "discovered_at": "2026-12-06T11:09:20Z",
-    "new": true
+    "new": false
   },
   {
     "id": "c-62b1b209",
@@ -1662,7 +1662,7 @@
     "first_seen": "2026-12-06T17:55:19Z",
     "last_seen": "2026-12-06T18:15:11Z",
     "discovered_at": "2026-12-06T18:06:47Z",
-    "new": true
+    "new": false
   },
   {
     "id": "c-7f699875",
