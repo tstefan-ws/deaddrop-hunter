@@ -1,6 +1,36 @@
 [
   {
     "chain": "polygon",
+    "block": 98731006,
+    "timestamp": "2026-12-09T07:40:13Z",
+    "tx_hash": "0x6646039da3500cde6edc75675b648cf2169fd3add19ec5b518dd6a05563363a7",
+    "contract": "0x585a35b8373d61fe2c395133cf344b79d9a865c7",
+    "from": "0x114ea31b544a3590b8ee70096dd6cb172ecbc668",
+    "selector": "0xb249cd2d",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "falling-term-008e.riccobagioli.workers.dev",
+    "old_decoded": null,
+    "new_decoded": "falling-term-008e.riccobagioli.workers.dev",
+    "decoder": "plain"
+  },
+  {
+    "chain": "polygon",
+    "block": 98730986,
+    "timestamp": "2026-12-09T07:39:43Z",
+    "tx_hash": "0x5bbfa75ad27abaad138110503f3c7fbec11ff14bd6b063763ca15fdf9750e71f",
+    "contract": "0x9fa10303a3cc14105f0d55870a8ab7cec6b3cbed",
+    "from": "0x114ea31b544a3590b8ee70096dd6cb172ecbc668",
+    "selector": "0xb249cd2d",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "falling-term-008e.riccobagioli.workers.dev",
+    "old_decoded": null,
+    "new_decoded": "falling-term-008e.riccobagioli.workers.dev",
+    "decoder": "plain"
+  },
+  {
+    "chain": "polygon",
     "block": 98729784,
     "timestamp": "2026-12-09T07:09:40Z",
     "tx_hash": "0x24068e5cd779e0b29e4f4d2b0deea82f9957cc9736dbb831b06a0d5657540cd7",
