@@ -2177,6 +2177,7 @@
       "0x133191aa5b970bbd0647b6af4bb16e5ea239e69b",
       "0x164152a21d49aa418984a1f85b07d88a2fea4e38",
       "0x1d69f9d9c15f9c2e97c24435152359f792be4b5b",
+      "0x1ea21e0ae0169098642b61701d6e5bdb0d2c5d26",
       "0x3302d8624209749637e5e109decee00b2991d511",
       "0x37033c98b792a2df24d25d42f4be19750d6f84aa",
       "0x470fb2ef2184f120946c03d7f976a0fb6bf7e73a",
@@ -2193,8 +2194,8 @@
       "0xfae2b37919687e9662bf32a0e3f7cde7935c0225"
     ],
     "first_seen": "2026-10-28T07:53:43Z",
-    "last_seen": "2026-12-09T06:46:37Z",
-    "times_seen": 17,
+    "last_seen": "2026-12-09T22:56:19Z",
+    "times_seen": 18,
     "current": true,
     "discovered_at": "2026-10-28T07:55:44Z",
     "new": false,
@@ -9355,6 +9356,26 @@
     "current": true,
     "discovered_at": "2026-11-24T06:07:08Z",
     "new": false,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0x1ea21e0ae0169098642b61701d6e5bdb0d2c5d26",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-b9cbef34",
+    "chain": "polygon",
+    "contracts": [
+      "0x1ea21e0ae0169098642b61701d6e5bdb0d2c5d26"
+    ],
+    "first_seen": "2026-12-09T22:56:19Z",
+    "last_seen": "2026-12-09T22:56:19Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-09T23:00:21Z",
+    "new": true,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -21641,6 +21662,7 @@
     "contracts": [
       "0x164152a21d49aa418984a1f85b07d88a2fea4e38",
       "0x1d69f9d9c15f9c2e97c24435152359f792be4b5b",
+      "0x1ea21e0ae0169098642b61701d6e5bdb0d2c5d26",
       "0x3302d8624209749637e5e109decee00b2991d511",
       "0x4e9a285e419e846fb05d784573642517f941a12d",
       "0x55e54e246ee90baeeabe8b414288acada8c48060",
@@ -21653,8 +21675,8 @@
       "0xfae2b37919687e9662bf32a0e3f7cde7935c0225"
     ],
     "first_seen": "2026-11-16T23:46:53Z",
-    "last_seen": "2026-12-08T19:56:13Z",
-    "times_seen": 12,
+    "last_seen": "2026-12-09T22:56:19Z",
+    "times_seen": 13,
     "current": true,
     "discovered_at": "2026-11-16T23:51:07Z",
     "new": false,
