@@ -15904,7 +15904,7 @@
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-12-06T22:28:10Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "latest_value_raw": "https://nullpaste.org/raw/tMA_TzSL6Lwx",
     "latest_value_decoded": "https://nullpaste.org/raw/tMA_TzSL6Lwx",
