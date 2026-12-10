@@ -9012,8 +9012,8 @@
       "0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc"
     ],
     "first_seen": "2025-11-15T22:00:51Z",
-    "last_seen": "2026-11-13T02:07:36Z",
-    "times_seen": 26,
+    "last_seen": "2026-12-10T09:55:37Z",
+    "times_seen": 27,
     "current": true,
     "discovered_at": "2025-11-15T22:00:51Z",
     "new": false,
@@ -22118,8 +22118,8 @@
       "0xc224c02cc0c5b5bf83538b3db0b6f5b10a2bf6d2"
     ],
     "first_seen": "2025-11-15T21:29:25Z",
-    "last_seen": "2026-11-13T02:07:36Z",
-    "times_seen": 27,
+    "last_seen": "2026-12-10T09:55:37Z",
+    "times_seen": 28,
     "current": true,
     "discovered_at": "2025-11-15T21:29:25Z",
     "new": false,
@@ -23125,6 +23125,26 @@
   },
   {
     "type": "ipv4",
+    "value": "2.26.124.108",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-de275ad3",
+    "chain": "polygon",
+    "contracts": [
+      "0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc"
+    ],
+    "first_seen": "2026-12-10T09:55:37Z",
+    "last_seen": "2026-12-10T09:55:37Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-10T10:01:58Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "ipv4",
     "value": "209.99.185.178",
     "port": null,
     "family": "c2-url",
@@ -23236,9 +23256,9 @@
       "0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc"
     ],
     "first_seen": "2026-11-13T02:07:36Z",
-    "last_seen": "2026-11-13T02:07:36Z",
-    "times_seen": 1,
-    "current": true,
+    "last_seen": "2026-12-10T09:55:37Z",
+    "times_seen": 2,
+    "current": false,
     "discovered_at": "2026-11-13T02:18:07Z",
     "new": false,
     "confidence": 85,
@@ -25614,6 +25634,26 @@
   },
   {
     "type": "url",
+    "value": "http://2.26.124.108",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-de275ad3",
+    "chain": "polygon",
+    "contracts": [
+      "0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc"
+    ],
+    "first_seen": "2026-12-10T09:55:37Z",
+    "last_seen": "2026-12-10T09:55:37Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-10T10:01:58Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
     "value": "http://209.99.185.178/resources/qwenapi.json",
     "port": null,
     "family": "c2-url",
@@ -25664,9 +25704,9 @@
       "0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc"
     ],
     "first_seen": "2026-11-13T02:07:36Z",
-    "last_seen": "2026-11-13T02:07:36Z",
-    "times_seen": 1,
-    "current": true,
+    "last_seen": "2026-12-10T09:55:37Z",
+    "times_seen": 2,
+    "current": false,
     "discovered_at": "2026-11-13T02:18:07Z",
     "new": false,
     "confidence": 85,
