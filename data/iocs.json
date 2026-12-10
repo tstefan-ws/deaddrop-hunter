@@ -6897,7 +6897,7 @@
     "times_seen": 2,
     "current": false,
     "discovered_at": "2026-12-07T13:18:31Z",
-    "new": true,
+    "new": false,
     "confidence": 50,
     "dual_use": false,
     "enrichment": {}
