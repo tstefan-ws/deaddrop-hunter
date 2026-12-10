@@ -921,6 +921,7 @@
       "0xc8276c456df8f4fb792b9ea37674079b9a2be255",
       "0xcd91dd1fc9ff6d5df7d76e26b88b2a35b541a4ec",
       "0xcf5026ae703f41321e2d91d32a756ea022d7aabc",
+      "0xd01e1d364788d34c3760b465a72317548de35e13",
       "0xd77091aef94710721c2ea59716c743e7b1b374d7",
       "0xdfc2754b45e07c43f187914c5b4cbb7fd07c4399",
       "0xe5b6b7658802d3394f23f804ff868248fdf2bc61",
@@ -931,9 +932,9 @@
       "0xfa008d29a11c24d6f1ac3d98442618df6310dc42",
       "0xfd95090c60abfae5f0d76f16e0ca284585c79dde"
     ],
-    "tx_count": 40,
+    "tx_count": 41,
     "first_seen": "2026-10-20T00:08:39Z",
-    "last_seen": "2026-12-07T00:00:59Z",
+    "last_seen": "2026-12-10T00:00:59Z",
     "watched": false,
     "funded_by": []
   },
