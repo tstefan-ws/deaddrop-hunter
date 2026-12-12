@@ -15181,6 +15181,38 @@
   },
   {
     "chain": "polygon",
+    "address": "0xc0a520d3c05c626fe3cd785b7cf9ffefaad14c30",
+    "cluster_id": "c-c5c48500",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xc5c4850093e0f54bb94853a114e352678016cae7"
+    ],
+    "selectors": [
+      "0x48427d64",
+      "0x6f3f7f90"
+    ],
+    "decoder": "plain",
+    "update_count": 2,
+    "first_seen": "2026-12-12T15:30:19Z",
+    "last_seen": "2026-12-12T15:31:10Z",
+    "status": "active",
+    "code_hash": "8ba401160efb44e4",
+    "discovered_at": "2026-12-12T15:39:43Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://aretont.com/KsxmmKiN5N0j/update1psz",
+    "latest_value_decoded": "https://aretont.com/KsxmmKiN5N0j/update1psz",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xc0befe6b2e4bf56ee3f01ec9513f0863fb1aea7f",
     "cluster_id": "c-bc26ba38",
     "family": "c2-url",

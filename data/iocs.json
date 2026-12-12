@@ -262,6 +262,26 @@
   },
   {
     "type": "domain",
+    "value": "aretont.com",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-c5c48500",
+    "chain": "polygon",
+    "contracts": [
+      "0xc0a520d3c05c626fe3cd785b7cf9ffefaad14c30"
+    ],
+    "first_seen": "2026-12-12T15:31:10Z",
+    "last_seen": "2026-12-12T15:31:10Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-12T15:39:43Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "arigatodomen.sbs",
     "port": null,
     "family": "c2-url",
@@ -16644,6 +16664,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xc0a520d3c05c626fe3cd785b7cf9ffefaad14c30",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-c5c48500",
+    "chain": "polygon",
+    "contracts": [
+      "0xc0a520d3c05c626fe3cd785b7cf9ffefaad14c30"
+    ],
+    "first_seen": "2026-12-12T15:30:19Z",
+    "last_seen": "2026-12-12T15:31:10Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-12-12T15:39:43Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xc0befe6b2e4bf56ee3f01ec9513f0863fb1aea7f",
     "port": null,
     "family": "c2-url",
@@ -21919,20 +21959,21 @@
     "type": "evm-wallet",
     "value": "0xc5c4850093e0f54bb94853a114e352678016cae7",
     "port": null,
-    "family": "unknown",
+    "family": "c2-url",
     "cluster_id": "c-c5c48500",
     "chain": "polygon",
     "contracts": [
+      "0xc0a520d3c05c626fe3cd785b7cf9ffefaad14c30",
       "0xdeb8aa0c266cc286afce9ead0de5e090f44fe658",
       "0xfebca9bc67442d4f141b4a0869a6aac7ba6f99a0"
     ],
     "first_seen": "2026-12-07T22:55:02Z",
-    "last_seen": "2026-12-11T23:43:25Z",
-    "times_seen": 2,
+    "last_seen": "2026-12-12T15:31:10Z",
+    "times_seen": 4,
     "current": true,
     "discovered_at": "2026-12-07T23:04:17Z",
     "new": false,
-    "confidence": 55,
+    "confidence": 85,
     "dual_use": false,
     "enrichment": {}
   },
@@ -28802,6 +28843,26 @@
     "current": false,
     "discovered_at": "2026-11-25T13:06:34Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://aretont.com/KsxmmKiN5N0j/update1psz",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-c5c48500",
+    "chain": "polygon",
+    "contracts": [
+      "0xc0a520d3c05c626fe3cd785b7cf9ffefaad14c30"
+    ],
+    "first_seen": "2026-12-12T15:31:10Z",
+    "last_seen": "2026-12-12T15:31:10Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-12T15:39:43Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
