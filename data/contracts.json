@@ -12736,7 +12736,7 @@
     "update_count": 1,
     "first_seen": "2026-11-12T15:46:52Z",
     "last_seen": "2026-11-12T15:46:52Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-11-12T15:52:39Z",
     "new": false,
