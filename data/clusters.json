@@ -830,7 +830,7 @@
     "first_seen": "2026-12-09T05:23:57Z",
     "last_seen": "2026-12-09T05:23:57Z",
     "discovered_at": "2026-12-09T05:35:55Z",
-    "new": true
+    "new": false
   },
   {
     "id": "c-381a689b",
@@ -1178,7 +1178,7 @@
     "first_seen": "2026-12-09T06:46:37Z",
     "last_seen": "2026-12-09T06:46:37Z",
     "discovered_at": "2026-12-09T06:56:46Z",
-    "new": true
+    "new": false
   },
   {
     "id": "c-4e08d8fa",
