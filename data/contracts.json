@@ -2138,7 +2138,7 @@
     "update_count": 1,
     "first_seen": "2026-11-12T13:13:47Z",
     "last_seen": "2026-11-12T13:13:47Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "f6fb71cda47318db",
     "discovered_at": "2026-11-12T13:14:03Z",
     "new": false,
