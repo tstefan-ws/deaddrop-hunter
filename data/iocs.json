@@ -6035,6 +6035,26 @@
   },
   {
     "type": "domain",
+    "value": "prl-ru.kryptex.network",
+    "port": 8048,
+    "family": "unknown",
+    "cluster_id": "c-4e2949e9",
+    "chain": "polygon",
+    "contracts": [
+      "0xdd24b48bf6e9ab39043e4c2078040d4281bcca96"
+    ],
+    "first_seen": "2026-12-13T18:07:38Z",
+    "last_seen": "2026-12-13T18:07:38Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-13T18:11:13Z",
+    "new": true,
+    "confidence": 50,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "problems-restrictions-magazine-agent.trycloudflare.com",
     "port": null,
     "family": "c2-url",
@@ -17984,6 +18004,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xdd24b48bf6e9ab39043e4c2078040d4281bcca96",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-4e2949e9",
+    "chain": "polygon",
+    "contracts": [
+      "0xdd24b48bf6e9ab39043e4c2078040d4281bcca96"
+    ],
+    "first_seen": "2026-12-13T18:07:38Z",
+    "last_seen": "2026-12-13T18:07:38Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-13T18:11:13Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xde247f6cfc60b5d9783074318bb15b8920fba36c",
     "port": null,
     "family": "unknown",
@@ -20724,6 +20764,26 @@
     "current": false,
     "discovered_at": "2026-11-08T10:27:15Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-wallet",
+    "value": "0x4e2949e92ee483dbdffee365917703b3c89a3f3d",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-4e2949e9",
+    "chain": "polygon",
+    "contracts": [
+      "0xdd24b48bf6e9ab39043e4c2078040d4281bcca96"
+    ],
+    "first_seen": "2026-12-13T18:07:38Z",
+    "last_seen": "2026-12-13T18:07:38Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-13T18:11:13Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
