@@ -1552,9 +1552,9 @@
     "contracts": [
       "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
     ],
-    "tx_count": 31,
+    "tx_count": 32,
     "first_seen": "2026-10-23T08:09:47Z",
-    "last_seen": "2026-12-13T18:42:53Z",
+    "last_seen": "2026-12-13T19:27:38Z",
     "watched": false,
     "funded_by": []
   },
