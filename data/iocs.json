@@ -3650,6 +3650,26 @@
   },
   {
     "type": "domain",
+    "value": "httpbin.org",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-098c19b1",
+    "chain": "polygon",
+    "contracts": [
+      "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
+    ],
+    "first_seen": "2026-12-13T18:42:52Z",
+    "last_seen": "2026-12-13T18:42:52Z",
+    "times_seen": 1,
+    "current": false,
+    "discovered_at": "2026-12-13T18:54:38Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "hulywali.space",
     "port": null,
     "family": "c2-url",
@@ -16293,8 +16313,8 @@
       "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
     ],
     "first_seen": "2026-10-23T08:09:47Z",
-    "last_seen": "2026-12-09T07:09:40Z",
-    "times_seen": 29,
+    "last_seen": "2026-12-13T18:42:53Z",
+    "times_seen": 31,
     "current": true,
     "discovered_at": "2026-10-23T08:14:21Z",
     "new": false,
@@ -19716,8 +19736,8 @@
       "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
     ],
     "first_seen": "2026-10-23T08:09:47Z",
-    "last_seen": "2026-12-09T07:09:40Z",
-    "times_seen": 29,
+    "last_seen": "2026-12-13T18:42:53Z",
+    "times_seen": 31,
     "current": true,
     "discovered_at": "2026-10-23T08:14:21Z",
     "new": false,
@@ -24969,7 +24989,7 @@
     "first_seen": "2026-12-09T07:09:40Z",
     "last_seen": "2026-12-09T07:09:40Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-12-09T07:10:04Z",
     "new": false,
     "confidence": 85,
@@ -28707,6 +28727,26 @@
   },
   {
     "type": "url",
+    "value": "http://httpbin.org/delay/3",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-098c19b1",
+    "chain": "polygon",
+    "contracts": [
+      "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
+    ],
+    "first_seen": "2026-12-13T18:42:52Z",
+    "last_seen": "2026-12-13T18:42:52Z",
+    "times_seen": 1,
+    "current": false,
+    "discovered_at": "2026-12-13T18:54:38Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
     "value": "http://minecraftserver.servegame.com:8080/api/miners/submit",
     "port": null,
     "family": "c2-url",
@@ -28844,6 +28884,26 @@
     "current": false,
     "discovered_at": "2026-11-02T15:59:00Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://169.254.169.254/latest/meta-data/",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-098c19b1",
+    "chain": "polygon",
+    "contracts": [
+      "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
+    ],
+    "first_seen": "2026-12-13T18:42:53Z",
+    "last_seen": "2026-12-13T18:42:53Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-13T18:54:38Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
