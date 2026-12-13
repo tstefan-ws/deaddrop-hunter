@@ -1804,6 +1804,25 @@
     "new": false
   },
   {
+    "id": "c-8a15339b",
+    "name": "Unclassified dead-drop cluster (c-8a15339b)",
+    "family": "unknown",
+    "chains": [
+      "polygon"
+    ],
+    "contracts": [
+      "0x3a35858fc67b0e1e89978e9852f310008c2133f4"
+    ],
+    "wallets": [
+      "0x8a15339b832fb2296b79390510afba9bc9470fd9"
+    ],
+    "ioc_count": 2,
+    "first_seen": "2026-12-13T21:16:38Z",
+    "last_seen": "2026-12-13T21:16:38Z",
+    "discovered_at": "2026-12-13T21:19:18Z",
+    "new": true
+  },
+  {
     "id": "c-8c633725",
     "name": "Unclassified dead-drop cluster (c-8c633725)",
     "family": "unknown",
