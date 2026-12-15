@@ -12261,16 +12261,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 12,
+    "update_count": 13,
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-12-10T09:19:43Z",
+    "last_seen": "2026-12-15T09:40:45Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "shrill-hill-49cf.victoriahyden.workers.dev",
-    "latest_value_decoded": "shrill-hill-49cf.victoriahyden.workers.dev",
+    "latest_value_raw": "rapid-glitter-47e4.fatutubosin.workers.dev",
+    "latest_value_decoded": "rapid-glitter-47e4.fatutubosin.workers.dev",
     "tags": [
       "config-on-chain"
     ]
@@ -14227,16 +14227,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 8,
+    "update_count": 9,
     "first_seen": "2026-10-29T07:35:47Z",
-    "last_seen": "2026-12-10T09:19:49Z",
+    "last_seen": "2026-12-15T09:40:18Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "falling-term-008e.riccobagioli.workers.dev",
-    "latest_value_decoded": "falling-term-008e.riccobagioli.workers.dev",
+    "latest_value_raw": "rapid-glitter-47e4.fatutubosin.workers.dev",
+    "latest_value_decoded": "rapid-glitter-47e4.fatutubosin.workers.dev",
     "tags": [
       "config-on-chain"
     ]

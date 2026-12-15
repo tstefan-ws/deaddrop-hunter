@@ -1585,9 +1585,9 @@
       "0x585a35b8373d61fe2c395133cf344b79d9a865c7",
       "0x9fa10303a3cc14105f0d55870a8ab7cec6b3cbed"
     ],
-    "tx_count": 22,
+    "tx_count": 24,
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-12-10T09:19:49Z",
+    "last_seen": "2026-12-15T09:40:45Z",
     "watched": false,
     "funded_by": []
   },
