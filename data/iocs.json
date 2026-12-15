@@ -12097,7 +12097,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-12-12T00:00:22Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -15815,7 +15815,7 @@
     "first_seen": "2026-11-15T00:00:58Z",
     "last_seen": "2026-11-15T00:00:58Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-14T23:52:24Z",
     "new": false,
     "confidence": 55,
@@ -19597,7 +19597,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-12-11T23:49:17Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
