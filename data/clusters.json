@@ -1907,14 +1907,15 @@
       "bsc"
     ],
     "contracts": [
-      "0x9b745290934422d846a3728bcea79270a428121b"
+      "0x9b745290934422d846a3728bcea79270a428121b",
+      "0xc90572e62f2d8ab0a5e5728f42cc3eb74072133c"
     ],
     "wallets": [
       "0x9716022a298b90f50099d0d3ea03b70f9d832058"
     ],
-    "ioc_count": 2,
+    "ioc_count": 3,
     "first_seen": "2026-12-15T08:21:29Z",
-    "last_seen": "2026-12-15T08:21:29Z",
+    "last_seen": "2026-12-15T09:24:08Z",
     "discovered_at": "2026-12-15T08:20:50Z",
     "new": true
   },

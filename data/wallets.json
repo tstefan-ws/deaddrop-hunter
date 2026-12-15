@@ -831,11 +831,12 @@
     "label": "Deployer (auto-detected)",
     "cluster_id": "c-9716022a",
     "contracts": [
-      "0x9b745290934422d846a3728bcea79270a428121b"
+      "0x9b745290934422d846a3728bcea79270a428121b",
+      "0xc90572e62f2d8ab0a5e5728f42cc3eb74072133c"
     ],
-    "tx_count": 1,
+    "tx_count": 2,
     "first_seen": "2026-12-15T08:21:29Z",
-    "last_seen": "2026-12-15T08:21:29Z",
+    "last_seen": "2026-12-15T09:24:08Z",
     "watched": false,
     "funded_by": []
   },
