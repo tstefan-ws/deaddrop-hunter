@@ -581,6 +581,21 @@
   },
   {
     "chain": "bsc",
+    "address": "0x55e30c4b704c13a34eb35fb3c2a33a8a32d5b817",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-55e30c4b",
+    "contracts": [
+      "0x74e1a556f8436d3f8d5a3b59f962207e8af508c4"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-15T09:57:58Z",
+    "last_seen": "2026-12-15T09:57:58Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "bsc",
     "address": "0x610719e2571cbe58263c6d09b89e3d5b3efba45a",
     "role": "deployer",
     "label": "Deployer (auto-detected)",
