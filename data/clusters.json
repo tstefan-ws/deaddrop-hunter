@@ -1900,6 +1900,25 @@
     "new": false
   },
   {
+    "id": "c-9716022a",
+    "name": "Unclassified dead-drop cluster (c-9716022a)",
+    "family": "unknown",
+    "chains": [
+      "bsc"
+    ],
+    "contracts": [
+      "0x9b745290934422d846a3728bcea79270a428121b"
+    ],
+    "wallets": [
+      "0x9716022a298b90f50099d0d3ea03b70f9d832058"
+    ],
+    "ioc_count": 2,
+    "first_seen": "2026-12-15T08:21:29Z",
+    "last_seen": "2026-12-15T08:21:29Z",
+    "discovered_at": "2026-12-15T08:20:50Z",
+    "new": true
+  },
+  {
     "id": "c-97b19fd8",
     "name": "Stealth XMRig config cluster (c-97b19fd8)",
     "family": "xmrig-stealth",
