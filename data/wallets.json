@@ -587,13 +587,17 @@
     "cluster_id": "c-55e30c4b",
     "contracts": [
       "0x09f28c31ee551e26102d8b678fd368ee6355f699",
+      "0x0cf764852508a2d60e1b0d8490e983fdf6911746",
+      "0x321e3399934737c2eeeea0319efdb464cf370da2",
+      "0x4c1b14d4cef47f6bf906841f712a86e2ca6c96cf",
       "0x74e1a556f8436d3f8d5a3b59f962207e8af508c4",
       "0x8c1d127fc6ae15f8571e7376831d4cd55ff08d8a",
-      "0xa34e9273210bc3379430f23295118a5205e9e827"
+      "0xa34e9273210bc3379430f23295118a5205e9e827",
+      "0xc8e030ca29d2935d4285fb9133233f3f6dd99a6e"
     ],
-    "tx_count": 4,
+    "tx_count": 8,
     "first_seen": "2026-12-15T09:57:58Z",
-    "last_seen": "2026-12-16T01:51:58Z",
+    "last_seen": "2026-12-16T12:20:13Z",
     "watched": false,
     "funded_by": []
   },
