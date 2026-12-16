@@ -11366,6 +11366,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0x44dfe9dcffde8a0ec432f1e31a2a73713bd721a3",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-55e30c4b",
+    "chain": "bsc",
+    "contracts": [
+      "0x44dfe9dcffde8a0ec432f1e31a2a73713bd721a3"
+    ],
+    "first_seen": "2026-12-16T22:23:58Z",
+    "last_seen": "2026-12-16T22:23:58Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-16T22:25:03Z",
+    "new": true,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0x44e95472b16bb6b77c99974b5baa1ce313fbbad0",
     "port": null,
     "family": "unknown",
@@ -12900,6 +12920,26 @@
     "current": false,
     "discovered_at": "2026-10-29T12:28:08Z",
     "new": false,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0x66514065a2df876199204c5a559bf0f39f9a4061",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-55e30c4b",
+    "chain": "bsc",
+    "contracts": [
+      "0x66514065a2df876199204c5a559bf0f39f9a4061"
+    ],
+    "first_seen": "2026-12-16T22:25:07Z",
+    "last_seen": "2026-12-16T22:25:07Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-16T22:25:03Z",
+    "new": true,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -21174,15 +21214,17 @@
       "0x09f28c31ee551e26102d8b678fd368ee6355f699",
       "0x0cf764852508a2d60e1b0d8490e983fdf6911746",
       "0x321e3399934737c2eeeea0319efdb464cf370da2",
+      "0x44dfe9dcffde8a0ec432f1e31a2a73713bd721a3",
       "0x4c1b14d4cef47f6bf906841f712a86e2ca6c96cf",
+      "0x66514065a2df876199204c5a559bf0f39f9a4061",
       "0x74e1a556f8436d3f8d5a3b59f962207e8af508c4",
       "0x8c1d127fc6ae15f8571e7376831d4cd55ff08d8a",
       "0xa34e9273210bc3379430f23295118a5205e9e827",
       "0xc8e030ca29d2935d4285fb9133233f3f6dd99a6e"
     ],
     "first_seen": "2026-12-15T09:57:58Z",
-    "last_seen": "2026-12-16T12:20:13Z",
-    "times_seen": 8,
+    "last_seen": "2026-12-16T22:25:07Z",
+    "times_seen": 10,
     "current": true,
     "discovered_at": "2026-12-15T10:03:33Z",
     "new": true,
