@@ -2482,6 +2482,7 @@
       "0x55e54e246ee90baeeabe8b414288acada8c48060",
       "0x5daa867b2aa8330d9f97bce0584ed940533382d5",
       "0x76b1f2c8a88934d9e4a05c2f65b068decbadb32c",
+      "0x838fb67aaf304f15367af8f4c1140fd6318654df",
       "0xad4012ff9dac534e5e7178774a686839fa6e09e9",
       "0xb606aa825231e752901cabc8804efcf37eeb145b",
       "0xb756d2c96ddb9fb76978429e692a018c577d2861",
@@ -2489,9 +2490,9 @@
       "0xdea3e8ef3155e96d0551b0a4a367963ae7ac91c9",
       "0xfae2b37919687e9662bf32a0e3f7cde7935c0225"
     ],
-    "tx_count": 14,
+    "tx_count": 15,
     "first_seen": "2026-11-16T23:46:53Z",
-    "last_seen": "2026-12-12T15:05:13Z",
+    "last_seen": "2026-12-16T12:28:22Z",
     "watched": false,
     "funded_by": []
   },
