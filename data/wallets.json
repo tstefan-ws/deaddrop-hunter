@@ -1954,11 +1954,12 @@
     "label": "Operator (auto-detected)",
     "cluster_id": "c-4c807fb3",
     "contracts": [
+      "0x32e848c7ba52aaefdde81d37d13089010fa1ad34",
       "0xe6dd7e7999df3ec0f48461ef196e5a7c2b8da5cf"
     ],
-    "tx_count": 1,
+    "tx_count": 2,
     "first_seen": "2026-12-09T06:46:37Z",
-    "last_seen": "2026-12-09T06:46:37Z",
+    "last_seen": "2026-12-16T17:11:12Z",
     "watched": false,
     "funded_by": []
   },
