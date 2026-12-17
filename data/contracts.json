@@ -12613,7 +12613,7 @@
     "update_count": 1,
     "first_seen": "2026-11-17T15:55:08Z",
     "last_seen": "2026-11-17T15:55:08Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "e39b60f4c5893a3b",
     "discovered_at": "2026-11-17T15:55:27Z",
     "new": false,
@@ -13403,6 +13403,35 @@
     "evidence": "decoded",
     "latest_value_raw": "51.38.90.138:3001",
     "latest_value_decoded": "51.38.90.138:3001",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x72b700519fee36ef019477b69a27bff010627446",
+    "cluster_id": "c-e04dca32",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xe04dca323eea7a0c98be36092554450c67d43ed0"
+    ],
+    "selectors": [
+      "0x721672d8"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-17T16:09:01Z",
+    "last_seen": "2026-12-17T16:09:01Z",
+    "status": "active",
+    "code_hash": "37a06f5c52f264ab",
+    "discovered_at": "2026-12-17T16:28:23Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gm onchain — ChainGreets.xyz",
+    "latest_value_decoded": "gm onchain — ChainGreets.xyz",
     "tags": [
       "config-on-chain"
     ]
