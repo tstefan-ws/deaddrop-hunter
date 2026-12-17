@@ -595,11 +595,12 @@
       "0x74e1a556f8436d3f8d5a3b59f962207e8af508c4",
       "0x8c1d127fc6ae15f8571e7376831d4cd55ff08d8a",
       "0xa34e9273210bc3379430f23295118a5205e9e827",
-      "0xc8e030ca29d2935d4285fb9133233f3f6dd99a6e"
+      "0xc8e030ca29d2935d4285fb9133233f3f6dd99a6e",
+      "0xfcdb27b20e4625726fded2823c9c3cf296bae8b7"
     ],
-    "tx_count": 10,
+    "tx_count": 11,
     "first_seen": "2026-12-15T09:57:58Z",
-    "last_seen": "2026-12-16T22:25:07Z",
+    "last_seen": "2026-12-17T03:45:25Z",
     "watched": false,
     "funded_by": []
   },
