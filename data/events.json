@@ -1,6 +1,38 @@
 [
   {
     "chain": "bsc",
+    "block": 139801961,
+    "timestamp": "2026-12-17T03:33:30Z",
+    "tx_hash": "0xe976aead3e74e54c7d716554dc2bafadb3fc92185251b79a94aaf09027fe97c4",
+    "contract": "0xdb28e92fac542d9a485015dc5145a92e54434f91",
+    "from": "0xe5836359c041acdec0ec11afaec57270c743b862",
+    "selector": null,
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": null,
+    "old_decoded": null,
+    "new_decoded": null,
+    "decoder": "undecoded",
+    "code_hash": "320f6ac41f3c4252"
+  },
+  {
+    "chain": "bsc",
+    "block": 139801786,
+    "timestamp": "2026-12-17T03:32:11Z",
+    "tx_hash": "0x53a538f1c39890511ab7f21f114d2f804b3b18817c5d252b82c847114cc289e7",
+    "contract": "0xfb4338d38df073fb144c3cc5bac37b017abbdeb1",
+    "from": "0xe5836359c041acdec0ec11afaec57270c743b862",
+    "selector": null,
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": null,
+    "old_decoded": null,
+    "new_decoded": null,
+    "decoder": "undecoded",
+    "code_hash": "320f6ac41f3c4252"
+  },
+  {
+    "chain": "bsc",
     "block": 139760855,
     "timestamp": "2026-12-16T22:25:07Z",
     "tx_hash": "0x02715d975cbd8593bc1d3c01cee282e7651d2c184c56ffcb177b416c5d4a3166",

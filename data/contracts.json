@@ -8702,6 +8702,33 @@
   },
   {
     "chain": "bsc",
+    "address": "0xdb28e92fac542d9a485015dc5145a92e54434f91",
+    "cluster_id": "c-e5836359",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xe5836359c041acdec0ec11afaec57270c743b862"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-17T03:33:30Z",
+    "last_seen": "2026-12-17T03:33:30Z",
+    "status": "active",
+    "code_hash": "320f6ac41f3c4252",
+    "discovered_at": "2026-12-17T03:33:54Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "bsc",
     "address": "0xdce68ccc3b3b06aab189544488ccd7aa07034c10",
     "cluster_id": "c-610719e2",
     "family": "unknown",
@@ -10038,6 +10065,33 @@
     "new": false,
     "evidence": "candidate",
     "latest_value_raw": "0x00000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100",
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "bsc",
+    "address": "0xfb4338d38df073fb144c3cc5bac37b017abbdeb1",
+    "cluster_id": "c-e5836359",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xe5836359c041acdec0ec11afaec57270c743b862"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-17T03:32:11Z",
+    "last_seen": "2026-12-17T03:32:11Z",
+    "status": "active",
+    "code_hash": "320f6ac41f3c4252",
+    "discovered_at": "2026-12-17T03:33:54Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
     "latest_value_decoded": null,
     "tags": [
       "config-on-chain"
