@@ -10795,7 +10795,7 @@
     "update_count": 1,
     "first_seen": "2026-11-18T21:50:40Z",
     "last_seen": "2026-11-18T21:50:40Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "fc17c6e533fab462",
     "discovered_at": "2026-11-18T21:51:00Z",
     "new": false,
@@ -16476,6 +16476,35 @@
     "evidence": "candidate",
     "latest_value_raw": "0x1d412c15394c6d6a1d0816420f455c2c10477606251b6d26031140084f06007f1100695529447374535d",
     "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xdad90a5c7eb5a6a08e9445307570ba8b826f30a7",
+    "cluster_id": "c-b9cbef34",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xb9cbef341ac5088223473e03b4d668c6b4d1d6b8"
+    ],
+    "selectors": [
+      "0x721672d8"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-18T21:59:58Z",
+    "last_seen": "2026-12-18T21:59:58Z",
+    "status": "active",
+    "code_hash": "d92c1f070511d6fb",
+    "discovered_at": "2026-12-18T22:03:31Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gm onchain — ChainGreets.xyz",
+    "latest_value_decoded": "gm onchain — ChainGreets.xyz",
     "tags": [
       "config-on-chain"
     ]
