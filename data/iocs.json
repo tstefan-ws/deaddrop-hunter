@@ -2163,6 +2163,26 @@
   },
   {
     "type": "domain",
+    "value": "cdn-js-01.cfd",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-d9052821",
+    "chain": "bsc",
+    "contracts": [
+      "0x648790ff0a8096e2998b5779590d52b36fb96cd7"
+    ],
+    "first_seen": "2026-12-18T13:45:17Z",
+    "last_seen": "2026-12-18T13:45:17Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-18T13:44:01Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "cdn-wpstatss.info",
     "port": null,
     "family": "c2-url",
@@ -12868,6 +12888,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0x648790ff0a8096e2998b5779590d52b36fb96cd7",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-d9052821",
+    "chain": "bsc",
+    "contracts": [
+      "0x648790ff0a8096e2998b5779590d52b36fb96cd7"
+    ],
+    "first_seen": "2026-12-18T13:45:17Z",
+    "last_seen": "2026-12-18T13:45:17Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-18T13:44:01Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0x649253015ac702aeca10629b56fc4e67c09ebc9f",
     "port": null,
     "family": "unknown",
@@ -22888,6 +22928,26 @@
   },
   {
     "type": "evm-wallet",
+    "value": "0xd90528214bf4a6d08219b52fd1e555ab5a772eb6",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-d9052821",
+    "chain": "bsc",
+    "contracts": [
+      "0x648790ff0a8096e2998b5779590d52b36fb96cd7"
+    ],
+    "first_seen": "2026-12-18T13:45:17Z",
+    "last_seen": "2026-12-18T13:45:17Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-18T13:44:01Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-wallet",
     "value": "0xd9976a9b447334c2c63af1bf34db87dc9a2d5bc4",
     "port": null,
     "family": "unknown",
@@ -30882,6 +30942,26 @@
     "current": true,
     "discovered_at": "2026-10-30T23:41:09Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://cdn-js-01.cfd",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-d9052821",
+    "chain": "bsc",
+    "contracts": [
+      "0x648790ff0a8096e2998b5779590d52b36fb96cd7"
+    ],
+    "first_seen": "2026-12-18T13:45:17Z",
+    "last_seen": "2026-12-18T13:45:17Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-18T13:44:01Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
