@@ -188,9 +188,9 @@
     "wallets": [
       "0x114ea31b544a3590b8ee70096dd6cb172ecbc668"
     ],
-    "ioc_count": 16,
+    "ioc_count": 18,
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-12-15T09:40:45Z",
+    "last_seen": "2026-12-18T08:11:01Z",
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false
   },
@@ -1383,6 +1383,25 @@
     "new": false
   },
   {
+    "id": "c-652973d3",
+    "name": "C2 URL rotation cluster (c-652973d3)",
+    "family": "c2-url",
+    "chains": [
+      "polygon"
+    ],
+    "contracts": [
+      "0x77cee01fc01a4772d00939610062df420044fbab"
+    ],
+    "wallets": [
+      "0x652973d3def147f36a3a8be61689e7d35f2940e5"
+    ],
+    "ioc_count": 3,
+    "first_seen": "2026-12-18T08:18:40Z",
+    "last_seen": "2026-12-18T08:18:40Z",
+    "discovered_at": "2026-12-18T08:28:33Z",
+    "new": true
+  },
+  {
     "id": "c-65b990f9",
     "name": "Unclassified dead-drop cluster (c-65b990f9)",
     "family": "unknown",
@@ -1947,7 +1966,7 @@
     "first_seen": "2026-12-15T08:21:29Z",
     "last_seen": "2026-12-15T09:24:08Z",
     "discovered_at": "2026-12-15T08:20:50Z",
-    "new": true
+    "new": false
   },
   {
     "id": "c-97b19fd8",

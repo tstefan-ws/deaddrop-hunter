@@ -6016,7 +6016,7 @@
     "status": "active",
     "code_hash": "7eba81ce1ab81fe4",
     "discovered_at": "2026-12-15T08:20:50Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
@@ -11931,16 +11931,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 2,
+    "update_count": 3,
     "first_seen": "2026-12-08T08:15:22Z",
-    "last_seen": "2026-12-10T09:19:10Z",
+    "last_seen": "2026-12-18T08:03:31Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-12-08T08:20:52Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "lucky-voice-5ae5.terryoptimana.workers.dev",
-    "latest_value_decoded": "lucky-voice-5ae5.terryoptimana.workers.dev",
+    "latest_value_raw": "billowing-smoke-80be.ravinaizourt92.workers.dev",
+    "latest_value_decoded": "billowing-smoke-80be.ravinaizourt92.workers.dev",
     "tags": [
       "config-on-chain"
     ]
@@ -12639,16 +12639,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 13,
+    "update_count": 14,
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-12-15T09:40:45Z",
+    "last_seen": "2026-12-18T08:11:01Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "rapid-glitter-47e4.fatutubosin.workers.dev",
-    "latest_value_decoded": "rapid-glitter-47e4.fatutubosin.workers.dev",
+    "latest_value_raw": "shy-queen-2bc7.poplofogcolag41.workers.dev",
+    "latest_value_decoded": "shy-queen-2bc7.poplofogcolag41.workers.dev",
     "tags": [
       "config-on-chain"
     ]
@@ -13582,6 +13582,37 @@
     "latest_value_raw": "gm onchain — ChainGreets.xyz",
     "latest_value_decoded": "gm onchain — ChainGreets.xyz",
     "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x77cee01fc01a4772d00939610062df420044fbab",
+    "cluster_id": "c-652973d3",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x652973d3def147f36a3a8be61689e7d35f2940e5"
+    ],
+    "selectors": [
+      "0x49ca3167"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-18T08:18:40Z",
+    "last_seen": "2026-12-18T08:18:40Z",
+    "status": "active",
+    "code_hash": "4be2e326bd832a58",
+    "discovered_at": "2026-12-18T08:28:33Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "http://192.168.137.91:8080/RuntimeBroker.exe",
+    "latest_value_decoded": "http://192.168.137.91:8080/RuntimeBroker.exe",
+    "tags": [
+      "c2",
+      "url-rotation",
       "config-on-chain"
     ]
   },
@@ -14663,16 +14694,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 9,
+    "update_count": 10,
     "first_seen": "2026-10-29T07:35:47Z",
-    "last_seen": "2026-12-15T09:40:18Z",
+    "last_seen": "2026-12-18T08:10:40Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "rapid-glitter-47e4.fatutubosin.workers.dev",
-    "latest_value_decoded": "rapid-glitter-47e4.fatutubosin.workers.dev",
+    "latest_value_raw": "shy-queen-2bc7.poplofogcolag41.workers.dev",
+    "latest_value_decoded": "shy-queen-2bc7.poplofogcolag41.workers.dev",
     "tags": [
       "config-on-chain"
     ]
