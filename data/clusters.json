@@ -1873,6 +1873,25 @@
     "new": false
   },
   {
+    "id": "c-870a0010",
+    "name": "Unclassified dead-drop cluster (c-870a0010)",
+    "family": "unknown",
+    "chains": [
+      "polygon"
+    ],
+    "contracts": [
+      "0x1c58a1f1d1b2372208182933b66a6a1c13a059f4"
+    ],
+    "wallets": [
+      "0x870a0010c4c6b2f06bdee2956bdd789d9686491d"
+    ],
+    "ioc_count": 2,
+    "first_seen": "2026-12-18T15:51:48Z",
+    "last_seen": "2026-12-18T15:51:48Z",
+    "discovered_at": "2026-12-18T15:55:21Z",
+    "new": true
+  },
+  {
     "id": "c-88d88b1b",
     "name": "C2 URL rotation cluster (c-88d88b1b)",
     "family": "c2-url",
