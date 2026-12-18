@@ -1892,11 +1892,12 @@
     "label": "Operator (auto-detected)",
     "cluster_id": "c-37d92914",
     "contracts": [
-      "0x133191aa5b970bbd0647b6af4bb16e5ea239e69b"
+      "0x133191aa5b970bbd0647b6af4bb16e5ea239e69b",
+      "0x217a4cc81781372ef51a6eafc7d197412afb44a2"
     ],
-    "tx_count": 1,
+    "tx_count": 2,
     "first_seen": "2026-12-09T05:23:57Z",
-    "last_seen": "2026-12-09T05:23:57Z",
+    "last_seen": "2026-12-18T15:06:07Z",
     "watched": false,
     "funded_by": []
   },
