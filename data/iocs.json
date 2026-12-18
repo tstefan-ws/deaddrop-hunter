@@ -5471,7 +5471,7 @@
     "first_seen": "2026-11-29T04:48:08Z",
     "last_seen": "2026-11-29T04:48:08Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-29T04:56:14Z",
     "new": false,
     "confidence": 85,
@@ -6866,6 +6866,26 @@
     "current": false,
     "discovered_at": "2026-10-19T20:00:00Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
+    "value": "sjkol.cc",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-e3a29d16",
+    "chain": "polygon",
+    "contracts": [
+      "0xa22ab39d7362dbb1aaacc4e597094704dabdbfac"
+    ],
+    "first_seen": "2026-12-18T16:40:51Z",
+    "last_seen": "2026-12-18T16:40:51Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-18T16:45:23Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -15721,8 +15741,8 @@
       "0xa22ab39d7362dbb1aaacc4e597094704dabdbfac"
     ],
     "first_seen": "2026-10-22T08:41:39Z",
-    "last_seen": "2026-11-29T04:48:08Z",
-    "times_seen": 20,
+    "last_seen": "2026-12-18T16:40:51Z",
+    "times_seen": 21,
     "current": true,
     "discovered_at": "2026-10-22T08:49:42Z",
     "new": false,
@@ -23378,8 +23398,8 @@
       "0xa22ab39d7362dbb1aaacc4e597094704dabdbfac"
     ],
     "first_seen": "2026-10-22T08:41:39Z",
-    "last_seen": "2026-11-29T04:48:08Z",
-    "times_seen": 20,
+    "last_seen": "2026-12-18T16:40:51Z",
+    "times_seen": 21,
     "current": true,
     "discovered_at": "2026-10-22T08:49:42Z",
     "new": false,
@@ -32261,7 +32281,7 @@
     "first_seen": "2026-11-29T04:48:08Z",
     "last_seen": "2026-11-29T04:48:08Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-29T04:56:14Z",
     "new": false,
     "confidence": 85,
@@ -32998,6 +33018,26 @@
     "current": false,
     "discovered_at": "2026-10-19T20:00:00Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://sjkol.cc",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-e3a29d16",
+    "chain": "polygon",
+    "contracts": [
+      "0xa22ab39d7362dbb1aaacc4e597094704dabdbfac"
+    ],
+    "first_seen": "2026-12-18T16:40:51Z",
+    "last_seen": "2026-12-18T16:40:51Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-18T16:45:23Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
