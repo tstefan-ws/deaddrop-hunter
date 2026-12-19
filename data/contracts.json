@@ -15592,6 +15592,33 @@
   },
   {
     "chain": "polygon",
+    "address": "0xb164194e5df66b9e3ce1fa58fa0517fc27c838ee",
+    "cluster_id": "c-cfc77370",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xcfc77370d04b3437eda546b3909375c5465e37c7"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-19T19:59:14Z",
+    "last_seen": "2026-12-19T19:59:14Z",
+    "status": "active",
+    "code_hash": "2fce44073ccea39c",
+    "discovered_at": "2026-12-19T20:17:10Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xb29927b7d854b232d5e58cfc201866376e68c676",
     "cluster_id": "c-d7d0b350",
     "family": "c2-url",
@@ -17408,6 +17435,33 @@
     "evidence": "decoded",
     "latest_value_raw": "\"origin\":\"https://seal.zeal.app\"",
     "latest_value_decoded": "\"origin\":\"https://seal.zeal.app\"",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xf7c212914b6ec08ecd587584ba8100aea8aa13b8",
+    "cluster_id": "c-cfc77370",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xcfc77370d04b3437eda546b3909375c5465e37c7"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-19T19:55:57Z",
+    "last_seen": "2026-12-19T19:55:57Z",
+    "status": "active",
+    "code_hash": "cd431a4dcb767300",
+    "discovered_at": "2026-12-19T20:17:10Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
     "tags": [
       "config-on-chain"
     ]
