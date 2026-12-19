@@ -3809,7 +3809,7 @@
     "update_count": 1,
     "first_seen": "2026-11-19T00:00:58Z",
     "last_seen": "2026-11-19T00:00:58Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "e8c0b064d7b328d3",
     "discovered_at": "2026-11-19T00:06:12Z",
     "new": false,
