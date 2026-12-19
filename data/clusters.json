@@ -878,14 +878,15 @@
       "polygon"
     ],
     "contracts": [
+      "0x2ffbc5db3dc31118481b9a982a3a6795bb6c0c0b",
       "0x7f672be9b5bb765521a42a8d31576f8a1698871e"
     ],
     "wallets": [
       "0x38e700cbfe1594687c0b6eb70cdd1f9bd07ecd20"
     ],
-    "ioc_count": 2,
+    "ioc_count": 3,
     "first_seen": "2026-12-18T15:20:31Z",
-    "last_seen": "2026-12-18T15:20:31Z",
+    "last_seen": "2026-12-19T14:36:17Z",
     "discovered_at": "2026-12-18T15:41:50Z",
     "new": true
   },
