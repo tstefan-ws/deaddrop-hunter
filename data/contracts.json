@@ -12616,6 +12616,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x4fb774c9ca59c82f6f327116fc5788fb144c4729",
+    "cluster_id": "c-4c807fb3",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x4c807fb35d0939efff1bb0915abfb4274efca309"
+    ],
+    "selectors": [
+      "0x721672d8"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-19T15:07:34Z",
+    "last_seen": "2026-12-19T15:07:34Z",
+    "status": "active",
+    "code_hash": "3fde146526b7724c",
+    "discovered_at": "2026-12-19T15:08:04Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gm onchain — ChainGreets.xyz",
+    "latest_value_decoded": "gm onchain — ChainGreets.xyz",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x504867719d776f9b6123458d203612a1570340d8",
     "cluster_id": "c-504efa63",
     "family": "c2-url",
@@ -15442,6 +15471,35 @@
     "tags": [
       "c2",
       "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xaf37e0345ef390964d7d782fe152d7e8004fc1b2",
+    "cluster_id": "c-e04dca32",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xe04dca323eea7a0c98be36092554450c67d43ed0"
+    ],
+    "selectors": [
+      "0x721672d8"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-19T14:52:49Z",
+    "last_seen": "2026-12-19T14:52:49Z",
+    "status": "active",
+    "code_hash": "4279f234744d7352",
+    "discovered_at": "2026-12-19T15:08:04Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gm onchain — ChainGreets.xyz",
+    "latest_value_decoded": "gm onchain — ChainGreets.xyz",
+    "tags": [
       "config-on-chain"
     ]
   },
