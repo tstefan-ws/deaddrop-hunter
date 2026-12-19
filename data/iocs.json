@@ -2236,6 +2236,7 @@
     "contracts": [
       "0x133191aa5b970bbd0647b6af4bb16e5ea239e69b",
       "0x164152a21d49aa418984a1f85b07d88a2fea4e38",
+      "0x1a86a90ef674fa0091395e8d801c5c155869eb9c",
       "0x1c58a1f1d1b2372208182933b66a6a1c13a059f4",
       "0x1d69f9d9c15f9c2e97c24435152359f792be4b5b",
       "0x1ea21e0ae0169098642b61701d6e5bdb0d2c5d26",
@@ -2265,8 +2266,8 @@
       "0xfae2b37919687e9662bf32a0e3f7cde7935c0225"
     ],
     "first_seen": "2026-10-28T07:53:43Z",
-    "last_seen": "2026-12-19T15:07:34Z",
-    "times_seen": 29,
+    "last_seen": "2026-12-19T21:53:12Z",
+    "times_seen": 30,
     "current": true,
     "discovered_at": "2026-10-28T07:55:44Z",
     "new": false,
@@ -9351,6 +9352,26 @@
     "discovered_at": "2026-11-29T18:16:38Z",
     "new": false,
     "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0x1a86a90ef674fa0091395e8d801c5c155869eb9c",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-b9cbef34",
+    "chain": "polygon",
+    "contracts": [
+      "0x1a86a90ef674fa0091395e8d801c5c155869eb9c"
+    ],
+    "first_seen": "2026-12-19T21:53:12Z",
+    "last_seen": "2026-12-19T21:53:12Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-19T21:53:19Z",
+    "new": true,
+    "confidence": 90,
     "dual_use": false,
     "enrichment": {}
   },
@@ -22955,6 +22976,7 @@
     "chain": "polygon",
     "contracts": [
       "0x164152a21d49aa418984a1f85b07d88a2fea4e38",
+      "0x1a86a90ef674fa0091395e8d801c5c155869eb9c",
       "0x1d69f9d9c15f9c2e97c24435152359f792be4b5b",
       "0x1ea21e0ae0169098642b61701d6e5bdb0d2c5d26",
       "0x3302d8624209749637e5e109decee00b2991d511",
@@ -22972,8 +22994,8 @@
       "0xfae2b37919687e9662bf32a0e3f7cde7935c0225"
     ],
     "first_seen": "2026-11-16T23:46:53Z",
-    "last_seen": "2026-12-18T21:59:58Z",
-    "times_seen": 16,
+    "last_seen": "2026-12-19T21:53:12Z",
+    "times_seen": 17,
     "current": true,
     "discovered_at": "2026-11-16T23:51:07Z",
     "new": false,
