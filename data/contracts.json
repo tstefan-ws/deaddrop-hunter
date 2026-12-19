@@ -15534,6 +15534,33 @@
   },
   {
     "chain": "polygon",
+    "address": "0xb00fd65e6d9bbd5359b651f7ab10af85ecd4c67a",
+    "cluster_id": "c-de275ad3",
+    "family": "unknown",
+    "hunt_ids": [
+      "watch-wallet"
+    ],
+    "operator_wallets": [
+      "0xde275ad38c3352a7cb6b0d3efcbf45900c9716f2"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-19T16:00:59Z",
+    "last_seen": "2026-12-19T16:00:59Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-19T16:32:36Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xb0a98fa5ed4afe805be9c48cc83208df9449124a",
     "cluster_id": "c-2acec9b9",
     "family": "c2-url",

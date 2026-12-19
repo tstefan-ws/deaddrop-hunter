@@ -2785,11 +2785,12 @@
     "cluster_id": "c-de275ad3",
     "contracts": [
       "0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc",
+      "0xb00fd65e6d9bbd5359b651f7ab10af85ecd4c67a",
       "0xc224c02cc0c5b5bf83538b3db0b6f5b10a2bf6d2"
     ],
-    "tx_count": 28,
+    "tx_count": 29,
     "first_seen": "2025-11-15T21:29:25Z",
-    "last_seen": "2026-12-10T09:55:37Z",
+    "last_seen": "2026-12-19T16:00:59Z",
     "watched": true,
     "funded_by": []
   },

@@ -16476,6 +16476,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xb00fd65e6d9bbd5359b651f7ab10af85ecd4c67a",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-de275ad3",
+    "chain": "polygon",
+    "contracts": [
+      "0xb00fd65e6d9bbd5359b651f7ab10af85ecd4c67a"
+    ],
+    "first_seen": "2026-12-19T16:00:59Z",
+    "last_seen": "2026-12-19T16:00:59Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-19T16:32:36Z",
+    "new": true,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xb020a6272e42d68a93a814ebbaa443bcd1f75952",
     "port": null,
     "family": "unknown",
@@ -23332,11 +23352,12 @@
     "chain": "polygon",
     "contracts": [
       "0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc",
+      "0xb00fd65e6d9bbd5359b651f7ab10af85ecd4c67a",
       "0xc224c02cc0c5b5bf83538b3db0b6f5b10a2bf6d2"
     ],
     "first_seen": "2025-11-15T21:29:25Z",
-    "last_seen": "2026-12-10T09:55:37Z",
-    "times_seen": 28,
+    "last_seen": "2026-12-19T16:00:59Z",
+    "times_seen": 29,
     "current": true,
     "discovered_at": "2025-11-15T21:29:25Z",
     "new": false,
