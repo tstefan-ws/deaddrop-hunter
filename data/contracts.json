@@ -12632,7 +12632,7 @@
     "update_count": 1,
     "first_seen": "2026-11-20T19:35:44Z",
     "last_seen": "2026-11-20T19:35:44Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "a851613bbba5cff8",
     "discovered_at": "2026-11-20T20:01:15Z",
     "new": false,

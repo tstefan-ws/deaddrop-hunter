@@ -12008,7 +12008,7 @@
     "first_seen": "2026-11-20T19:35:44Z",
     "last_seen": "2026-11-20T19:35:44Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-20T20:01:15Z",
     "new": false,
     "confidence": 90,
