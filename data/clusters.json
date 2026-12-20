@@ -3105,15 +3105,16 @@
     ],
     "contracts": [
       "0x72b700519fee36ef019477b69a27bff010627446",
+      "0x75ab0eb212b30e386f14c4e0eda801d2243a49b9",
       "0xaf37e0345ef390964d7d782fe152d7e8004fc1b2",
       "0xb849d16b6de55309f1cb7e14ba75c5945251c170"
     ],
     "wallets": [
       "0xe04dca323eea7a0c98be36092554450c67d43ed0"
     ],
-    "ioc_count": 4,
+    "ioc_count": 5,
     "first_seen": "2026-12-17T16:09:01Z",
-    "last_seen": "2026-12-19T14:52:49Z",
+    "last_seen": "2026-12-20T05:22:20Z",
     "discovered_at": "2026-12-17T16:28:23Z",
     "new": true
   },
