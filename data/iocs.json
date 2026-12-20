@@ -16028,7 +16028,7 @@
     "first_seen": "2026-11-20T00:00:59Z",
     "last_seen": "2026-11-20T00:00:59Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-20T00:05:06Z",
     "new": false,
     "confidence": 55,
