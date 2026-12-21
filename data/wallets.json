@@ -2900,14 +2900,15 @@
     "label": "Operator (auto-detected)",
     "cluster_id": "c-e04dca32",
     "contracts": [
+      "0x2d45ecbf95b7ad4adf3f1cbeff7e96c212a16d95",
       "0x72b700519fee36ef019477b69a27bff010627446",
       "0x75ab0eb212b30e386f14c4e0eda801d2243a49b9",
       "0xaf37e0345ef390964d7d782fe152d7e8004fc1b2",
       "0xb849d16b6de55309f1cb7e14ba75c5945251c170"
     ],
-    "tx_count": 4,
+    "tx_count": 5,
     "first_seen": "2026-12-17T16:09:01Z",
-    "last_seen": "2026-12-20T05:22:20Z",
+    "last_seen": "2026-12-21T07:07:50Z",
     "watched": false,
     "funded_by": []
   },
