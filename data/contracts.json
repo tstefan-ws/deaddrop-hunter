@@ -8538,6 +8538,35 @@
   },
   {
     "chain": "bsc",
+    "address": "0xd1f9293f6e4328785dedcc579e762f16834ace9f",
+    "cluster_id": "c-d9052821",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xd90528214bf4a6d08219b52fd1e555ab5a772eb6"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-21T19:38:39Z",
+    "last_seen": "2026-12-21T19:38:39Z",
+    "status": "active",
+    "code_hash": "bbe414588a7b5a93",
+    "discovered_at": "2026-12-21T19:37:06Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "wss://sdjcd.sbs/ws/agent",
+    "latest_value_decoded": "wss://sdjcd.sbs/ws/agent",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "bsc",
     "address": "0xd2324c8f80ce03ab867345cbcbdf914ac346681d",
     "cluster_id": "c-7abf4fe1",
     "family": "unknown",
@@ -11092,6 +11121,33 @@
     "code_hash": "e516f86766856a98",
     "discovered_at": "2026-11-06T01:12:10Z",
     "new": false,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x19fb434885474976d987889e0a947eb42e52f8af",
+    "cluster_id": "c-b9cbef34",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xb9cbef341ac5088223473e03b4d668c6b4d1d6b8"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-21T19:15:20Z",
+    "last_seen": "2026-12-21T19:15:20Z",
+    "status": "active",
+    "code_hash": "d2ba7f2487d1536e",
+    "discovered_at": "2026-12-21T19:37:06Z",
+    "new": true,
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
