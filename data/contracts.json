@@ -11462,7 +11462,7 @@
     "status": "active",
     "code_hash": "c4d42f40d9789307",
     "discovered_at": "2026-12-18T15:15:13Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
