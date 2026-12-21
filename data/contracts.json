@@ -14052,7 +14052,7 @@
     "status": "active",
     "code_hash": "4be2e326bd832a58",
     "discovered_at": "2026-12-18T08:28:33Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "latest_value_raw": "http://192.168.137.91:8080/RuntimeBroker.exe",
     "latest_value_decoded": "http://192.168.137.91:8080/RuntimeBroker.exe",
