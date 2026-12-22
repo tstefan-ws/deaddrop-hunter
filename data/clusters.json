@@ -1903,6 +1903,25 @@
     "new": false
   },
   {
+    "id": "c-84148014",
+    "name": "Unclassified dead-drop cluster (c-84148014)",
+    "family": "unknown",
+    "chains": [
+      "polygon"
+    ],
+    "contracts": [
+      "0x046732997ae99f2acd46e327f5d55086b38655c3"
+    ],
+    "wallets": [
+      "0x84148014a259c93c6ed3cb96cac01d88a8cb095d"
+    ],
+    "ioc_count": 3,
+    "first_seen": "2026-12-22T19:25:26Z",
+    "last_seen": "2026-12-22T19:25:26Z",
+    "discovered_at": "2026-12-22T19:26:36Z",
+    "new": true
+  },
+  {
     "id": "c-870a0010",
     "name": "Unclassified dead-drop cluster (c-870a0010)",
     "family": "unknown",
@@ -2038,6 +2057,25 @@
     "last_seen": "2026-11-18T03:32:49Z",
     "discovered_at": "2026-11-18T02:12:44Z",
     "new": false
+  },
+  {
+    "id": "c-951843cb",
+    "name": "Unclassified dead-drop cluster (c-951843cb)",
+    "family": "unknown",
+    "chains": [
+      "bsc"
+    ],
+    "contracts": [
+      "0x61d41a3280f7acb2b9f618083821a1432593fa44"
+    ],
+    "wallets": [
+      "0x951843cbbdf2cfd529f11c4be7c679c3f1f057ea"
+    ],
+    "ioc_count": 2,
+    "first_seen": "2026-12-22T19:25:59Z",
+    "last_seen": "2026-12-22T19:25:59Z",
+    "discovered_at": "2026-12-22T19:26:36Z",
+    "new": true
   },
   {
     "id": "c-9716022a",

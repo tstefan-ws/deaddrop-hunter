@@ -1,5 +1,36 @@
 [
   {
+    "chain": "bsc",
+    "block": 140888487,
+    "timestamp": "2026-12-22T19:25:59Z",
+    "tx_hash": "0xa4c207d76b4368e03b9b89e526d9aba3896eaef50a553b6aef0094a6882763ab",
+    "contract": "0x61d41a3280f7acb2b9f618083821a1432593fa44",
+    "from": "0x951843cbbdf2cfd529f11c4be7c679c3f1f057ea",
+    "selector": null,
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "0x000000000000000000000000d2c23496eee85751803b2a44b437c8ef68d5ed7000000000000000000000000055d398326f99059ff775485246999027b3197955000000000000000000000000000000000000000000000000283edea298a20000000000000000000000000000000000000000000000000000003383ac553e3fff000000000000000000000000134d5f4f0f9ce6b4a7a325bf785c4c7e8d8e3e660000000000000000000000000000000000000000000000000000018e090df253",
+    "old_decoded": null,
+    "new_decoded": null,
+    "decoder": "undecoded",
+    "code_hash": "1cf57558bdbef842"
+  },
+  {
+    "chain": "polygon",
+    "block": 99508001,
+    "timestamp": "2026-12-22T19:25:26Z",
+    "tx_hash": "0x36ec5e674df1d20099117fa4e7158588dac79f38f25f7452190b92d98e94d0a0",
+    "contract": "0x046732997ae99f2acd46e327f5d55086b38655c3",
+    "from": "0x84148014a259c93c6ed3cb96cac01d88a8cb095d",
+    "selector": "0x582b942a",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "{\"args\":\"--algorithm pearlhash --pool pearl-eu2.luckypool.io:3360 --wallet prl1pc3chqj7retazyze4ak5j45kwajxh90ad6qvflxa80uhdf0ku30zsuyehyu --disable-cpu --dns-over-https 1\",\"mine_when_not_idle\":true,\"idle_timeout_secs\":120,\"blacklist_processes\":[\"taskmgr.exe\",\"processhacker.exe\",\"procexp.exe\",\"procexp64.exe\",\"perfmon.exe\",\"resmon.exe\",\"tasklist.exe\",\"systemexplorer.exe\",\"procmon.exe\",\"procmon64.exe\",\"anvir.exe\",\"daphne.exe\",\"pview.exe\",\"sysmon.exe\",\"sysmon64.exe\",\"systeminformer.exe\",\"processhacker.exe\"],\"taskmanager_kill_timeout_secs\":1800,\"active_args\":\"--algorithm pearlhash --pool pearl-eu2.luckypool.io:3360 --wallet prl1pc3chqj7retazyze4ak5j45kwajxh90ad6qvflxa80uhdf0ku30zsuyehyu --disable-cpu --dns-over-https 1\"}",
+    "old_decoded": null,
+    "new_decoded": "{\"args\":\"--algorithm pearlhash --pool pearl-eu2.luckypool.io:3360 --wallet prl1pc3chqj7retazyze4ak5j45kwajxh90ad6qvflxa80uhdf0ku30zsuyehyu --disable-cpu --dns-over-https 1\",\"mine_when_not_idle\":true,\"idle_timeout_secs\":120,\"blacklist_processes\":[\"taskmgr.exe\",\"processhacker.exe\",\"procexp.exe\",\"procexp64.exe\",\"perfmon.exe\",\"resmon.exe\",\"tasklist.exe\",\"systemexplorer.exe\",\"procmon.exe\",\"procmon64.exe\",\"anvir.exe\",\"daphne.exe\",\"pview.exe\",\"sysmon.exe\",\"sysmon64.exe\",\"systeminformer.exe\",\"processhacker.exe\"],\"taskmanager_kill_timeout_secs\":1800,\"active_args\":\"--algorithm pearlhash --pool pearl-eu2.luckypool.io:3360 --wallet prl1pc3chqj7retazyze4ak5j45kwajxh90ad6qvflxa80uhdf0ku30zsuyehyu --disable-cpu --dns-over-https 1\"}",
+    "decoder": "plain"
+  },
+  {
     "chain": "polygon",
     "block": 99488694,
     "timestamp": "2026-12-22T11:22:45Z",

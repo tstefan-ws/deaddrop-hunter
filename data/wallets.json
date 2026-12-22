@@ -882,6 +882,21 @@
   },
   {
     "chain": "bsc",
+    "address": "0x951843cbbdf2cfd529f11c4be7c679c3f1f057ea",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-951843cb",
+    "contracts": [
+      "0x61d41a3280f7acb2b9f618083821a1432593fa44"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-22T19:25:59Z",
+    "last_seen": "2026-12-22T19:25:59Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "bsc",
     "address": "0x9716022a298b90f50099d0d3ea03b70f9d832058",
     "role": "deployer",
     "label": "Deployer (auto-detected)",
@@ -2346,6 +2361,21 @@
     "tx_count": 2,
     "first_seen": "2026-10-21T22:27:48Z",
     "last_seen": "2026-10-21T22:27:50Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "polygon",
+    "address": "0x84148014a259c93c6ed3cb96cac01d88a8cb095d",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-84148014",
+    "contracts": [
+      "0x046732997ae99f2acd46e327f5d55086b38655c3"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-22T19:25:26Z",
+    "last_seen": "2026-12-22T19:25:26Z",
     "watched": false,
     "funded_by": []
   },
