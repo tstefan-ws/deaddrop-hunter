@@ -13403,7 +13403,7 @@
     "update_count": 1,
     "first_seen": "2026-11-22T21:02:29Z",
     "last_seen": "2026-11-22T21:02:29Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "3e625225f95c0f3f",
     "discovered_at": "2026-11-22T21:06:49Z",
     "new": false,

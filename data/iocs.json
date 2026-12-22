@@ -12931,7 +12931,7 @@
     "first_seen": "2026-11-22T21:02:29Z",
     "last_seen": "2026-11-22T21:02:29Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-22T21:06:49Z",
     "new": false,
     "confidence": 90,
