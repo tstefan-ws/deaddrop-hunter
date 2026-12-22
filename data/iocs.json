@@ -9533,7 +9533,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-12-19T21:53:19Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}

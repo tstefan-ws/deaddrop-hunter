@@ -11232,7 +11232,7 @@
     "status": "active",
     "code_hash": "477e80f611c877d7",
     "discovered_at": "2026-12-19T21:53:19Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "latest_value_raw": "gm onchain — ChainGreets.xyz",
     "latest_value_decoded": "gm onchain — ChainGreets.xyz",
