@@ -10613,7 +10613,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-12-19T14:51:48Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
