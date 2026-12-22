@@ -1927,11 +1927,12 @@
     "contracts": [
       "0x133191aa5b970bbd0647b6af4bb16e5ea239e69b",
       "0x217a4cc81781372ef51a6eafc7d197412afb44a2",
+      "0x41ca783b159618ae23461f6a2727e3ed139f65ea",
       "0xb7c646329fd47fb76bdb452a48bbeac568adfbd4"
     ],
-    "tx_count": 3,
+    "tx_count": 4,
     "first_seen": "2026-12-09T05:23:57Z",
-    "last_seen": "2026-12-21T06:09:14Z",
+    "last_seen": "2026-12-22T06:27:56Z",
     "watched": false,
     "funded_by": []
   },
