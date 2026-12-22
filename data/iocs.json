@@ -18920,6 +18920,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xd68a6624acdeb4d90a09f05dc7625c91bf6057a7",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-e04dca32",
+    "chain": "polygon",
+    "contracts": [
+      "0xd68a6624acdeb4d90a09f05dc7625c91bf6057a7"
+    ],
+    "first_seen": "2026-12-22T06:57:50Z",
+    "last_seen": "2026-12-22T06:57:50Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-22T07:08:09Z",
+    "new": true,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xd6b0f3bc4685c5a6ae2f66691863c7f308b920d0",
     "port": null,
     "family": "unknown",
@@ -19214,6 +19234,26 @@
     "current": true,
     "discovered_at": "2026-12-07T23:04:17Z",
     "new": false,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0xdec03f06f7c27ae8a6a3ecd9881f86c9c5afc3b7",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-38e700cb",
+    "chain": "polygon",
+    "contracts": [
+      "0xdec03f06f7c27ae8a6a3ecd9881f86c9c5afc3b7"
+    ],
+    "first_seen": "2026-12-22T06:44:38Z",
+    "last_seen": "2026-12-22T06:44:38Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-22T07:08:09Z",
+    "new": true,
     "confidence": 55,
     "dual_use": false,
     "enrichment": {}
@@ -21713,11 +21753,12 @@
       "0x0ed8191f775e25f8d63bfea95f975974b018eeb4",
       "0x2ffbc5db3dc31118481b9a982a3a6795bb6c0c0b",
       "0x521a20d16b6a4e275270e429ba49d27c5554d9c3",
-      "0x7f672be9b5bb765521a42a8d31576f8a1698871e"
+      "0x7f672be9b5bb765521a42a8d31576f8a1698871e",
+      "0xdec03f06f7c27ae8a6a3ecd9881f86c9c5afc3b7"
     ],
     "first_seen": "2026-12-18T15:20:31Z",
-    "last_seen": "2026-12-21T06:28:41Z",
-    "times_seen": 4,
+    "last_seen": "2026-12-22T06:44:38Z",
+    "times_seen": 5,
     "current": true,
     "discovered_at": "2026-12-18T15:41:50Z",
     "new": false,
@@ -23963,11 +24004,12 @@
       "0x72b700519fee36ef019477b69a27bff010627446",
       "0x75ab0eb212b30e386f14c4e0eda801d2243a49b9",
       "0xaf37e0345ef390964d7d782fe152d7e8004fc1b2",
-      "0xb849d16b6de55309f1cb7e14ba75c5945251c170"
+      "0xb849d16b6de55309f1cb7e14ba75c5945251c170",
+      "0xd68a6624acdeb4d90a09f05dc7625c91bf6057a7"
     ],
     "first_seen": "2026-12-17T16:09:01Z",
-    "last_seen": "2026-12-21T07:07:50Z",
-    "times_seen": 5,
+    "last_seen": "2026-12-22T06:57:50Z",
+    "times_seen": 6,
     "current": true,
     "discovered_at": "2026-12-17T16:28:23Z",
     "new": false,
