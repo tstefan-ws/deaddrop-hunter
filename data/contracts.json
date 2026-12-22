@@ -14219,7 +14219,7 @@
     "update_count": 1,
     "first_seen": "2026-11-22T15:47:31Z",
     "last_seen": "2026-11-22T15:47:31Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "dea5c2633c3638bf",
     "discovered_at": "2026-11-22T15:54:03Z",
     "new": false,
