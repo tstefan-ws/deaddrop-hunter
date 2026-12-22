@@ -9562,7 +9562,7 @@
     "update_count": 2,
     "first_seen": "2026-11-22T03:59:32Z",
     "last_seen": "2026-11-22T04:00:41Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "ab686c16a26d3be0",
     "discovered_at": "2026-11-22T04:03:23Z",
     "new": false,
