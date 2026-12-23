@@ -2403,12 +2403,13 @@
     "cluster_id": "c-870a0010",
     "contracts": [
       "0x1c58a1f1d1b2372208182933b66a6a1c13a059f4",
+      "0x1ed1bcaac32142ac6bbee164e6bc10125a332c89",
       "0x859bfe502f6f1ace79e077df3c1b39bbb66c4831",
       "0xc9ed3a8ca37399247315a6c2ef4ac156d7ecfafa"
     ],
-    "tx_count": 3,
+    "tx_count": 4,
     "first_seen": "2026-12-18T15:51:48Z",
-    "last_seen": "2026-12-21T08:13:54Z",
+    "last_seen": "2026-12-23T07:24:21Z",
     "watched": false,
     "funded_by": []
   },

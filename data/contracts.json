@@ -11449,6 +11449,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x1ed1bcaac32142ac6bbee164e6bc10125a332c89",
+    "cluster_id": "c-870a0010",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x870a0010c4c6b2f06bdee2956bdd789d9686491d"
+    ],
+    "selectors": [
+      "0x721672d8"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-23T07:24:21Z",
+    "last_seen": "2026-12-23T07:24:21Z",
+    "status": "active",
+    "code_hash": "b8c3fff32ad6ccde",
+    "discovered_at": "2026-12-23T07:35:22Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gm onchain — ChainGreets.xyz",
+    "latest_value_decoded": "gm onchain — ChainGreets.xyz",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x1f49921a5b88fafd853fa8d42703dc96929bb410",
     "cluster_id": "c-130b5d93",
     "family": "unknown",
