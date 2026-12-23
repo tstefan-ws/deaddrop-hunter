@@ -16445,6 +16445,37 @@
   },
   {
     "chain": "polygon",
+    "address": "0xbb906072d6c5f232e692f5e6b1e79206816a4db0",
+    "cluster_id": "c-7a9f3e12",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x7a9f3e12614c1790e91c04b6c0f8fc3ab1145155"
+    ],
+    "selectors": [
+      "0xe5eab096"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-23T05:36:06Z",
+    "last_seen": "2026-12-23T05:36:06Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-23T05:36:08Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://sharingip.com",
+    "latest_value_decoded": "https://sharingip.com",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xbbfcaef74cc6671581d15407e3ac88422ff7850a",
     "cluster_id": "c-a75a0225",
     "family": "c2-url",

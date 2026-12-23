@@ -6818,6 +6818,26 @@
   },
   {
     "type": "domain",
+    "value": "sharingip.com",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-7a9f3e12",
+    "chain": "polygon",
+    "contracts": [
+      "0xbb906072d6c5f232e692f5e6b1e79206816a4db0"
+    ],
+    "first_seen": "2026-12-23T05:36:06Z",
+    "last_seen": "2026-12-23T05:36:06Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-23T05:36:08Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "shrill-hill-49cf.victoriahyden.workers.dev",
     "port": null,
     "family": "unknown",
@@ -17560,6 +17580,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xbb906072d6c5f232e692f5e6b1e79206816a4db0",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-7a9f3e12",
+    "chain": "polygon",
+    "contracts": [
+      "0xbb906072d6c5f232e692f5e6b1e79206816a4db0"
+    ],
+    "first_seen": "2026-12-23T05:36:06Z",
+    "last_seen": "2026-12-23T05:36:06Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-23T05:36:08Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xbbfcaef74cc6671581d15407e3ac88422ff7850a",
     "port": null,
     "family": "c2-url",
@@ -22659,6 +22699,26 @@
     "current": false,
     "discovered_at": "2026-10-20T12:16:33Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-wallet",
+    "value": "0x7a9f3e12614c1790e91c04b6c0f8fc3ab1145155",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-7a9f3e12",
+    "chain": "polygon",
+    "contracts": [
+      "0xbb906072d6c5f232e692f5e6b1e79206816a4db0"
+    ],
+    "first_seen": "2026-12-23T05:36:06Z",
+    "last_seen": "2026-12-23T05:36:06Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-23T05:36:08Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -33873,6 +33933,26 @@
     "discovered_at": "2026-11-08T22:55:30Z",
     "new": false,
     "confidence": 75,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://sharingip.com",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-7a9f3e12",
+    "chain": "polygon",
+    "contracts": [
+      "0xbb906072d6c5f232e692f5e6b1e79206816a4db0"
+    ],
+    "first_seen": "2026-12-23T05:36:06Z",
+    "last_seen": "2026-12-23T05:36:06Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-23T05:36:08Z",
+    "new": true,
+    "confidence": 85,
     "dual_use": false,
     "enrichment": {}
   },
