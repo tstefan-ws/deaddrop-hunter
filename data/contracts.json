@@ -16542,12 +16542,13 @@
       "0xa75a02256c4685d30ec02df0dbe575080669da15"
     ],
     "selectors": [
+      "0xb249cd2d",
       "0xb68d1809"
     ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 3,
     "first_seen": "2026-12-22T11:22:45Z",
-    "last_seen": "2026-12-22T11:22:45Z",
+    "last_seen": "2026-12-23T15:16:52Z",
     "status": "active",
     "code_hash": "20a0696fa16cc1ba",
     "discovered_at": "2026-12-22T11:24:28Z",
@@ -18160,6 +18161,37 @@
     "latest_value_raw": null,
     "latest_value_decoded": null,
     "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xfa479c60c2f26042425cdcf6b35a5edf680e13b5",
+    "cluster_id": "c-a75a0225",
+    "family": "c2-url",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xa75a02256c4685d30ec02df0dbe575080669da15"
+    ],
+    "selectors": [
+      "0xb68d1809"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-23T15:18:25Z",
+    "last_seen": "2026-12-23T15:18:25Z",
+    "status": "active",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-23T15:43:05Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://shaded.top/",
+    "latest_value_decoded": "https://shaded.top/",
+    "tags": [
+      "c2",
+      "url-rotation",
       "config-on-chain"
     ]
   },

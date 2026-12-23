@@ -6819,6 +6819,27 @@
   },
   {
     "type": "domain",
+    "value": "shaded.top",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-a75a0225",
+    "chain": "polygon",
+    "contracts": [
+      "0xbbfcaef74cc6671581d15407e3ac88422ff7850a",
+      "0xfa479c60c2f26042425cdcf6b35a5edf680e13b5"
+    ],
+    "first_seen": "2026-12-23T15:15:31Z",
+    "last_seen": "2026-12-23T15:18:25Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-12-23T15:43:05Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "sharingip.com",
     "port": null,
     "family": "c2-url",
@@ -7411,8 +7432,8 @@
       "0xbbfcaef74cc6671581d15407e3ac88422ff7850a"
     ],
     "first_seen": "2026-12-22T11:22:45Z",
-    "last_seen": "2026-12-22T11:22:45Z",
-    "times_seen": 1,
+    "last_seen": "2026-12-23T15:16:52Z",
+    "times_seen": 3,
     "current": true,
     "discovered_at": "2026-12-22T11:24:28Z",
     "new": true,
@@ -17691,8 +17712,8 @@
       "0xbbfcaef74cc6671581d15407e3ac88422ff7850a"
     ],
     "first_seen": "2026-12-22T11:22:45Z",
-    "last_seen": "2026-12-22T11:22:45Z",
-    "times_seen": 1,
+    "last_seen": "2026-12-23T15:16:52Z",
+    "times_seen": 3,
     "current": true,
     "discovered_at": "2026-12-22T11:24:28Z",
     "new": true,
@@ -20842,6 +20863,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xfa479c60c2f26042425cdcf6b35a5edf680e13b5",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-a75a0225",
+    "chain": "polygon",
+    "contracts": [
+      "0xfa479c60c2f26042425cdcf6b35a5edf680e13b5"
+    ],
+    "first_seen": "2026-12-23T15:18:25Z",
+    "last_seen": "2026-12-23T15:18:25Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-23T15:43:05Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xfa88eed1ba5aae49434dbdbdf67be98bbd8a4f07",
     "port": null,
     "family": "unknown",
@@ -23537,11 +23578,12 @@
     "cluster_id": "c-a75a0225",
     "chain": "polygon",
     "contracts": [
-      "0xbbfcaef74cc6671581d15407e3ac88422ff7850a"
+      "0xbbfcaef74cc6671581d15407e3ac88422ff7850a",
+      "0xfa479c60c2f26042425cdcf6b35a5edf680e13b5"
     ],
     "first_seen": "2026-12-22T11:22:45Z",
-    "last_seen": "2026-12-22T11:22:45Z",
-    "times_seen": 1,
+    "last_seen": "2026-12-23T15:18:25Z",
+    "times_seen": 4,
     "current": true,
     "discovered_at": "2026-12-22T11:24:28Z",
     "new": true,
@@ -34022,6 +34064,27 @@
   },
   {
     "type": "url",
+    "value": "https://shaded.top/",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-a75a0225",
+    "chain": "polygon",
+    "contracts": [
+      "0xbbfcaef74cc6671581d15407e3ac88422ff7850a",
+      "0xfa479c60c2f26042425cdcf6b35a5edf680e13b5"
+    ],
+    "first_seen": "2026-12-23T15:15:31Z",
+    "last_seen": "2026-12-23T15:18:25Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-12-23T15:43:05Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
     "value": "https://sharingip.com",
     "port": null,
     "family": "c2-url",
@@ -34211,8 +34274,8 @@
       "0xbbfcaef74cc6671581d15407e3ac88422ff7850a"
     ],
     "first_seen": "2026-12-22T11:22:45Z",
-    "last_seen": "2026-12-22T11:22:45Z",
-    "times_seen": 1,
+    "last_seen": "2026-12-23T15:16:52Z",
+    "times_seen": 3,
     "current": true,
     "discovered_at": "2026-12-22T11:24:28Z",
     "new": true,
