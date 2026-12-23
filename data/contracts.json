@@ -15461,6 +15461,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0xa09e7ef53bea69e7cf1f51e54971538a5af5e217",
+    "cluster_id": "c-b9cbef34",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xb9cbef341ac5088223473e03b4d668c6b4d1d6b8"
+    ],
+    "selectors": [
+      "0x721672d8"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-23T22:01:52Z",
+    "last_seen": "2026-12-23T22:01:52Z",
+    "status": "active",
+    "code_hash": "b49b7816994dfc01",
+    "discovered_at": "2026-12-23T22:11:40Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gm onchain — ChainGreets.xyz",
+    "latest_value_decoded": "gm onchain — ChainGreets.xyz",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xa210e19de57555face122be5cdc57cc0636ddb1c",
     "cluster_id": "c-19532c0f",
     "family": "xmrig-stealth",
