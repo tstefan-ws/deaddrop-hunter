@@ -12435,16 +12435,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 3,
+    "update_count": 4,
     "first_seen": "2026-12-08T08:15:22Z",
-    "last_seen": "2026-12-18T08:03:31Z",
+    "last_seen": "2026-12-23T11:22:39Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-12-08T08:20:52Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "billowing-smoke-80be.ravinaizourt92.workers.dev",
-    "latest_value_decoded": "billowing-smoke-80be.ravinaizourt92.workers.dev",
+    "latest_value_raw": "super-smoke-1737.gtoerbotir731.workers.dev",
+    "latest_value_decoded": "super-smoke-1737.gtoerbotir731.workers.dev",
     "tags": [
       "config-on-chain"
     ]
@@ -13253,16 +13253,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 14,
+    "update_count": 15,
     "first_seen": "2026-10-29T07:35:28Z",
-    "last_seen": "2026-12-18T08:11:01Z",
+    "last_seen": "2026-12-23T11:21:43Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "shy-queen-2bc7.poplofogcolag41.workers.dev",
-    "latest_value_decoded": "shy-queen-2bc7.poplofogcolag41.workers.dev",
+    "latest_value_raw": "wandering-fire-cac7.tarrigoniwengo357.workers.dev",
+    "latest_value_decoded": "wandering-fire-cac7.tarrigoniwengo357.workers.dev",
     "tags": [
       "config-on-chain"
     ]
@@ -15418,16 +15418,16 @@
       "0xb249cd2d"
     ],
     "decoder": "plain",
-    "update_count": 10,
+    "update_count": 11,
     "first_seen": "2026-10-29T07:35:47Z",
-    "last_seen": "2026-12-18T08:10:40Z",
+    "last_seen": "2026-12-23T11:21:12Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-29T07:42:16Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "shy-queen-2bc7.poplofogcolag41.workers.dev",
-    "latest_value_decoded": "shy-queen-2bc7.poplofogcolag41.workers.dev",
+    "latest_value_raw": "wandering-fire-cac7.tarrigoniwengo357.workers.dev",
+    "latest_value_decoded": "wandering-fire-cac7.tarrigoniwengo357.workers.dev",
     "tags": [
       "config-on-chain"
     ]
