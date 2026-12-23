@@ -17165,7 +17165,7 @@
     "status": "active",
     "code_hash": "758b5816ab3d1a59",
     "discovered_at": "2026-12-20T10:51:15Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
