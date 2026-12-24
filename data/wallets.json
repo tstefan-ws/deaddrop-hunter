@@ -2604,12 +2604,13 @@
     "label": "Operator (auto-detected)",
     "cluster_id": "c-a75a0225",
     "contracts": [
+      "0xb36e4cde11ce88edc47314a2070cf2a2ea8cd7db",
       "0xbbfcaef74cc6671581d15407e3ac88422ff7850a",
       "0xfa479c60c2f26042425cdcf6b35a5edf680e13b5"
     ],
-    "tx_count": 4,
+    "tx_count": 5,
     "first_seen": "2026-12-22T11:22:45Z",
-    "last_seen": "2026-12-23T15:18:25Z",
+    "last_seen": "2026-12-24T12:06:58Z",
     "watched": false,
     "funded_by": []
   },
