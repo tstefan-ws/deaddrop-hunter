@@ -2659,12 +2659,14 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:09:32Z",
-    "last_seen": "2026-11-23T10:09:32Z",
-    "status": "dormant",
+    "last_seen": "2026-12-24T14:57:45Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:15:17Z",
     "new": false,
