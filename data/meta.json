@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:19:13Z",
+  "generated_at": "2026-12-24T13:52:28Z",
   "new_window_hours": 72,
   "scan_interval_minutes": 10,
   "tool_version": "0.1.0",
@@ -8,7 +8,7 @@
     {
       "chain": "aptos",
       "hunt_id": "nonevm",
-      "updated_at": "2026-12-24T13:19:15Z",
+      "updated_at": "2026-12-24T13:52:30Z",
       "accounts": {
         "0xbe037400670fbf1c32364f762975908dc43eeb38759263e7dfcdabc76380811e": {
           "next_seq": 22,
@@ -83,26 +83,26 @@
     {
       "chain": "bsc",
       "hunt_id": "block-watch",
-      "from_block": 141220057,
-      "to_block": 141224009,
-      "updated_at": "2026-12-24T13:19:13Z",
-      "head_block": 141224009
+      "from_block": 141224010,
+      "to_block": 141228407,
+      "updated_at": "2026-12-24T13:52:28Z",
+      "head_block": 141228407
     },
     {
       "chain": "bsc",
       "hunt_id": "selector-77343408",
       "from_block": 128285009,
-      "to_block": 141224009,
-      "updated_at": "2026-12-24T13:19:13Z",
-      "head_block": 141224009
+      "to_block": 141228407,
+      "updated_at": "2026-12-24T13:52:28Z",
+      "head_block": 141228407
     },
     {
       "chain": "bsc_testnet",
       "hunt_id": "selector-77343408",
       "from_block": 137688454,
-      "to_block": 150351002,
-      "updated_at": "2026-12-24T13:19:13Z",
-      "head_block": 150351002
+      "to_block": 150355390,
+      "updated_at": "2026-12-24T13:52:28Z",
+      "head_block": 150355390
     },
     {
       "chain": "ethereum",
@@ -139,50 +139,50 @@
     {
       "chain": "polygon",
       "hunt_id": "block-watch",
-      "from_block": 99607350,
-      "to_block": 99608564,
-      "updated_at": "2026-12-24T13:19:13Z",
-      "head_block": 99608564
+      "from_block": 99608565,
+      "to_block": 99609890,
+      "updated_at": "2026-12-24T13:52:28Z",
+      "head_block": 99609890
     },
     {
       "chain": "polygon",
       "hunt_id": "dataupdated-string-string",
       "from_block": 90884549,
-      "to_block": 99608564,
-      "updated_at": "2026-12-24T13:19:13Z",
-      "head_block": 99608564
+      "to_block": 99609890,
+      "updated_at": "2026-12-24T13:52:28Z",
+      "head_block": 99609890
     },
     {
       "chain": "polygon",
       "hunt_id": "selector-68446ead",
       "from_block": 90884549,
-      "to_block": 99608564,
-      "updated_at": "2026-12-24T13:19:13Z",
-      "head_block": 99608564
+      "to_block": 99609890,
+      "updated_at": "2026-12-24T13:52:28Z",
+      "head_block": 99609890
     },
     {
       "chain": "polygon",
       "hunt_id": "selector-77343408",
       "from_block": 90884549,
-      "to_block": 99608564,
-      "updated_at": "2026-12-24T13:19:13Z",
-      "head_block": 99608564
+      "to_block": 99609890,
+      "updated_at": "2026-12-24T13:52:28Z",
+      "head_block": 99609890
     },
     {
       "chain": "polygon",
       "hunt_id": "urlupdated-string-string",
       "from_block": 90884549,
-      "to_block": 99608564,
-      "updated_at": "2026-12-24T13:19:13Z",
-      "head_block": 99608564
+      "to_block": 99609890,
+      "updated_at": "2026-12-24T13:52:28Z",
+      "head_block": 99609890
     },
     {
       "chain": "polygon",
       "hunt_id": "watch-wallet",
       "from_block": 67021967,
-      "to_block": 99608564,
-      "updated_at": "2026-12-24T13:19:13Z",
-      "head_block": 99608564,
+      "to_block": 99609890,
+      "updated_at": "2026-12-24T13:52:28Z",
+      "head_block": 99609890,
       "wallets": {
         "0x34c15320d6e8f59f1b66f6c191aaa7f87b894b66": 0,
         "0x6fcaca5958193e48da350f568c28f034a9632454": 0,
@@ -194,7 +194,7 @@
     {
       "chain": "solana",
       "hunt_id": "nonevm",
-      "updated_at": "2026-12-24T13:19:34Z",
+      "updated_at": "2026-12-24T13:52:43Z",
       "accounts": {
         "28PKnu7RzizxBzFPoLp69HLXp9bJL3JFtT2s5QzHsEA2": {
           "last_signature": "3css4USgxvV2v1sHsSbkmUcaxHbva8hSsYXVvzaHRBVkYL9DsHYBB89Q8yVFgKWWeyXjuHoKSYHtjdAgmtmRgyiA",
@@ -217,7 +217,7 @@
     {
       "chain": "tron",
       "hunt_id": "nonevm",
-      "updated_at": "2026-12-24T13:19:38Z",
+      "updated_at": "2026-12-24T13:52:47Z",
       "accounts": {
         "TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP": {
           "last_timestamp": 1782182145000,
@@ -253,10 +253,10 @@
     }
   ],
   "counts": {
-    "contracts": 665,
+    "contracts": 667,
     "wallets": 185,
-    "events": 1853,
-    "iocs": 1729,
+    "events": 1865,
+    "iocs": 1732,
     "clusters": 167
   }
 }

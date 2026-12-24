@@ -1742,6 +1742,35 @@
   },
   {
     "chain": "bsc",
+    "address": "0x28dd67ab69b06cc32ac3cf58d095016ab54ddea3",
+    "cluster_id": "c-de2f7044",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xde2f7044c3998da85ea68c5a5d508047641189d5"
+    ],
+    "selectors": [
+      "0x17fae8f1"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-24T13:49:28Z",
+    "last_seen": "2026-12-24T13:49:28Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-24T13:52:28Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gelentvwagen.com/lgz/wisecr/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/wisecr/gdata",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "bsc",
     "address": "0x291a2a3dfa6781ed3d97fc4f31912a1ba7300bf3",
     "cluster_id": "c-7abf4fe1",
     "family": "unknown",
@@ -3593,6 +3622,35 @@
     "evidence": "candidate",
     "latest_value_raw": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
     "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "bsc",
+    "address": "0x55d15be2c6ec6b04b1c7a75e09b28d9da3eee715",
+    "cluster_id": "c-de2f7044",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xde2f7044c3998da85ea68c5a5d508047641189d5"
+    ],
+    "selectors": [
+      "0x17fae8f1"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-24T13:50:02Z",
+    "last_seen": "2026-12-24T13:50:02Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-24T13:52:28Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "gelentvwagen.com/lgz/dsoft/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/dsoft/gdata",
     "tags": [
       "config-on-chain"
     ]
@@ -11125,18 +11183,20 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:17:25Z",
-    "last_seen": "2026-11-23T10:17:25Z",
-    "status": "dormant",
+    "last_seen": "2026-12-24T13:44:21Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:26:47Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "ugumatzinago.com/lgz/sharex/gdata",
-    "latest_value_decoded": "ugumatzinago.com/lgz/sharex/gdata",
+    "latest_value_raw": "gelentvwagen.com/lgz/sharex/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/sharex/gdata",
     "tags": [
       "config-on-chain"
     ]
@@ -12568,18 +12628,20 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-26T14:42:48Z",
-    "last_seen": "2026-11-26T14:42:48Z",
+    "last_seen": "2026-12-24T13:50:04Z",
     "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-26T15:01:53Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "ugumatzinago.com/lgz/dsoft/gdata",
-    "latest_value_decoded": "ugumatzinago.com/lgz/dsoft/gdata",
+    "latest_value_raw": "gelentvwagen.com/lgz/dsoft/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/dsoft/gdata",
     "tags": [
       "config-on-chain"
     ]
@@ -12986,18 +13048,20 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:15:44Z",
-    "last_seen": "2026-11-23T10:15:44Z",
-    "status": "dormant",
+    "last_seen": "2026-12-24T13:38:28Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:26:47Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "ugumatzinago.com/lgz/clipgr/gdata",
-    "latest_value_decoded": "ugumatzinago.com/lgz/clipgr/gdata",
+    "latest_value_raw": "gelentvwagen.com/lgz/clipgr/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/clipgr/gdata",
     "tags": [
       "config-on-chain"
     ]
@@ -13653,18 +13717,20 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:15:22Z",
-    "last_seen": "2026-11-23T10:15:22Z",
-    "status": "dormant",
+    "last_seen": "2026-12-24T13:38:19Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:26:47Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "ugumatzinago.com/lgz/photos/gdata",
-    "latest_value_decoded": "ugumatzinago.com/lgz/photos/gdata",
+    "latest_value_raw": "gelentvwagen.com/lgz/photos/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/photos/gdata",
     "tags": [
       "config-on-chain"
     ]
@@ -14053,18 +14119,20 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:09:37Z",
-    "last_seen": "2026-11-23T10:09:37Z",
-    "status": "dormant",
+    "last_seen": "2026-12-24T13:36:42Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:15:17Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "ugumatzinago.com/lgz/womic/gdata",
-    "latest_value_decoded": "ugumatzinago.com/lgz/womic/gdata",
+    "latest_value_raw": "gelentvwagen.com/lgz/womic/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/womic/gdata",
     "tags": [
       "config-on-chain"
     ]
@@ -15114,18 +15182,20 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:16:26Z",
-    "last_seen": "2026-11-23T10:16:26Z",
-    "status": "dormant",
+    "last_seen": "2026-12-24T13:39:16Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:26:47Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "ugumatzinago.com/lgz/format/gdata",
-    "latest_value_decoded": "ugumatzinago.com/lgz/format/gdata",
+    "latest_value_raw": "gelentvwagen.com/lgz/format/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/format/gdata",
     "tags": [
       "config-on-chain"
     ]
@@ -16947,18 +17017,20 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:16:58Z",
-    "last_seen": "2026-11-23T10:16:58Z",
-    "status": "dormant",
+    "last_seen": "2026-12-24T13:39:54Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:26:47Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "ugumatzinago.com/lgz/reaper/gdata",
-    "latest_value_decoded": "ugumatzinago.com/lgz/reaper/gdata",
+    "latest_value_raw": "gelentvwagen.com/lgz/reaper/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/reaper/gdata",
     "tags": [
       "config-on-chain"
     ]
@@ -17239,18 +17311,20 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:18:34Z",
-    "last_seen": "2026-11-23T10:18:34Z",
-    "status": "dormant",
+    "last_seen": "2026-12-24T13:44:54Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:26:47Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "ugumatzinago.com/lgz/winscp/gdata",
-    "latest_value_decoded": "ugumatzinago.com/lgz/winscp/gdata",
+    "latest_value_raw": "gelentvwagen.com/lgz/winscp/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/winscp/gdata",
     "tags": [
       "config-on-chain"
     ]
@@ -17666,18 +17740,20 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:19:08Z",
-    "last_seen": "2026-11-23T10:19:08Z",
-    "status": "dormant",
+    "last_seen": "2026-12-24T13:49:30Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:26:47Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "ugumatzinago.com/lgz/wisecr/gdata",
-    "latest_value_decoded": "ugumatzinago.com/lgz/wisecr/gdata",
+    "latest_value_raw": "gelentvwagen.com/lgz/wisecr/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/wisecr/gdata",
     "tags": [
       "config-on-chain"
     ]
@@ -18049,18 +18125,20 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:17:58Z",
-    "last_seen": "2026-11-23T10:17:58Z",
-    "status": "dormant",
+    "last_seen": "2026-12-24T13:44:31Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:26:47Z",
     "new": false,
     "evidence": "decoded",
-    "latest_value_raw": "ugumatzinago.com/lgz/ultrav/gdata",
-    "latest_value_decoded": "ugumatzinago.com/lgz/ultrav/gdata",
+    "latest_value_raw": "gelentvwagen.com/lgz/ultrav/gdata",
+    "latest_value_decoded": "gelentvwagen.com/lgz/ultrav/gdata",
     "tags": [
       "config-on-chain"
     ]
