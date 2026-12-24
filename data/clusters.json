@@ -2235,6 +2235,26 @@
     "new": false
   },
   {
+    "id": "c-9cacc286",
+    "name": "Unclassified dead-drop cluster (c-9cacc286)",
+    "family": "unknown",
+    "chains": [
+      "bsc"
+    ],
+    "contracts": [
+      "0x8dbd07f0b497b1a8f7e6a34226eee9abb3712f30",
+      "0xc752e144a62ed5d49e060db2492dbfa458209cca"
+    ],
+    "wallets": [
+      "0x9cacc286f404fc73284e387df7e83208c9476709"
+    ],
+    "ioc_count": 3,
+    "first_seen": "2026-12-24T19:27:39Z",
+    "last_seen": "2026-12-24T19:28:44Z",
+    "discovered_at": "2026-12-24T19:25:47Z",
+    "new": true
+  },
+  {
     "id": "c-9d202c82",
     "name": "Unclassified dead-drop cluster (c-9d202c82)",
     "family": "unknown",
