@@ -2264,6 +2264,7 @@
       "0xb849d16b6de55309f1cb7e14ba75c5945251c170",
       "0xbca1434419ec595b3bce4cb5a932617233f527fd",
       "0xc9ed3a8ca37399247315a6c2ef4ac156d7ecfafa",
+      "0xd13e7eb5356cf396c3d6c5717e9d964de7e59b18",
       "0xd5a40560ed03366de02d1a8a2673f5ddc0cd62ac",
       "0xdad90a5c7eb5a6a08e9445307570ba8b826f30a7",
       "0xdea3e8ef3155e96d0551b0a4a367963ae7ac91c9",
@@ -2272,8 +2273,8 @@
       "0xfae2b37919687e9662bf32a0e3f7cde7935c0225"
     ],
     "first_seen": "2026-10-28T07:53:43Z",
-    "last_seen": "2026-12-25T05:22:08Z",
-    "times_seen": 36,
+    "last_seen": "2026-12-25T05:36:02Z",
+    "times_seen": 37,
     "current": true,
     "discovered_at": "2026-10-28T07:55:44Z",
     "new": false,
@@ -19236,6 +19237,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0xd13e7eb5356cf396c3d6c5717e9d964de7e59b18",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-37d92914",
+    "chain": "polygon",
+    "contracts": [
+      "0xd13e7eb5356cf396c3d6c5717e9d964de7e59b18"
+    ],
+    "first_seen": "2026-12-25T05:36:02Z",
+    "last_seen": "2026-12-25T05:36:02Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-25T05:49:14Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0xd1da7a65e9be2d5b45989b114966d8d25bc753cb",
     "port": null,
     "family": "unknown",
@@ -22249,11 +22270,12 @@
       "0x217a4cc81781372ef51a6eafc7d197412afb44a2",
       "0x41ca783b159618ae23461f6a2727e3ed139f65ea",
       "0x59d74ba918f227d5f3b924485ba5d5f54e5a4739",
-      "0xb7c646329fd47fb76bdb452a48bbeac568adfbd4"
+      "0xb7c646329fd47fb76bdb452a48bbeac568adfbd4",
+      "0xd13e7eb5356cf396c3d6c5717e9d964de7e59b18"
     ],
     "first_seen": "2026-12-09T05:23:57Z",
-    "last_seen": "2026-12-24T07:05:00Z",
-    "times_seen": 5,
+    "last_seen": "2026-12-25T05:36:02Z",
+    "times_seen": 6,
     "current": true,
     "discovered_at": "2026-12-09T05:35:55Z",
     "new": false,
