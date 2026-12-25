@@ -3088,6 +3088,26 @@
   },
   {
     "type": "domain",
+    "value": "edge-proxy.polkafena.workers.dev",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-c0f2dbf3",
+    "chain": "polygon",
+    "contracts": [
+      "0xbf8da1c2938ef0719c187e250b9197f529da2217"
+    ],
+    "first_seen": "2026-12-25T17:26:22Z",
+    "last_seen": "2026-12-25T17:26:22Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-25T17:39:41Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "edge.cloudmetrics.cc",
     "port": null,
     "family": "c2-url",
@@ -9568,8 +9588,8 @@
       "0x17fff8d3f56574a85840d12af91b9d8f4178f85b"
     ],
     "first_seen": "2026-05-27T10:50:49Z",
-    "last_seen": "2026-12-25T11:53:13Z",
-    "times_seen": 37,
+    "last_seen": "2026-12-25T16:22:34Z",
+    "times_seen": 38,
     "current": true,
     "discovered_at": "2026-05-27T10:50:49Z",
     "new": false,
@@ -10968,8 +10988,8 @@
       "0x2fbd66fe245052d265ca0eda7d01d35b2d8b9feb"
     ],
     "first_seen": "2026-03-15T13:09:09Z",
-    "last_seen": "2026-12-25T11:43:13Z",
-    "times_seen": 50,
+    "last_seen": "2026-12-25T16:27:23Z",
+    "times_seen": 51,
     "current": true,
     "discovered_at": "2026-03-15T13:09:09Z",
     "new": false,
@@ -12008,8 +12028,8 @@
       "0x439fbf20c9ddd49ec7b2e8cb52804f48f6e913e4"
     ],
     "first_seen": "2026-03-13T19:09:35Z",
-    "last_seen": "2026-12-25T11:50:25Z",
-    "times_seen": 92,
+    "last_seen": "2026-12-25T16:24:29Z",
+    "times_seen": 93,
     "current": true,
     "discovered_at": "2026-03-13T19:09:35Z",
     "new": false,
@@ -16568,8 +16588,8 @@
       "0xa210e19de57555face122be5cdc57cc0636ddb1c"
     ],
     "first_seen": "2026-04-14T14:21:53Z",
-    "last_seen": "2026-12-25T11:57:37Z",
-    "times_seen": 37,
+    "last_seen": "2026-12-25T16:25:41Z",
+    "times_seen": 38,
     "current": true,
     "discovered_at": "2026-04-14T14:21:53Z",
     "new": false,
@@ -18174,6 +18194,26 @@
     "discovered_at": "2026-10-24T01:51:43Z",
     "new": false,
     "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0xbf8da1c2938ef0719c187e250b9197f529da2217",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-c0f2dbf3",
+    "chain": "polygon",
+    "contracts": [
+      "0xbf8da1c2938ef0719c187e250b9197f529da2217"
+    ],
+    "first_seen": "2026-12-25T17:26:22Z",
+    "last_seen": "2026-12-25T17:26:22Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-25T17:39:41Z",
+    "new": true,
+    "confidence": 90,
     "dual_use": false,
     "enrichment": {}
   },
@@ -21828,8 +21868,8 @@
       "0xe6093262d241f0692a8094529d4bd4e7d540322d"
     ],
     "first_seen": "2026-03-13T19:09:35Z",
-    "last_seen": "2026-12-25T11:57:37Z",
-    "times_seen": 225,
+    "last_seen": "2026-12-25T16:27:23Z",
+    "times_seen": 229,
     "current": true,
     "discovered_at": "2026-03-13T19:09:35Z",
     "new": false,
@@ -24310,6 +24350,26 @@
     "current": false,
     "discovered_at": "2026-10-27T19:23:13Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-wallet",
+    "value": "0xc0f2dbf3995048862e7b6540e38eb37a8cc70935",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-c0f2dbf3",
+    "chain": "polygon",
+    "contracts": [
+      "0xbf8da1c2938ef0719c187e250b9197f529da2217"
+    ],
+    "first_seen": "2026-12-25T17:26:22Z",
+    "last_seen": "2026-12-25T17:26:22Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-25T17:39:41Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -26943,12 +27003,13 @@
     "cluster_id": "c-19532c0f",
     "chain": "polygon",
     "contracts": [
+      "0x2fbd66fe245052d265ca0eda7d01d35b2d8b9feb",
       "0xa210e19de57555face122be5cdc57cc0636ddb1c"
     ],
     "first_seen": "2026-10-13T12:13:49Z",
-    "last_seen": "2026-12-25T11:57:37Z",
-    "times_seen": 10,
-    "current": false,
+    "last_seen": "2026-12-25T16:27:23Z",
+    "times_seen": 12,
+    "current": true,
     "discovered_at": "2026-10-13T12:13:49Z",
     "new": false,
     "confidence": 85,
@@ -26968,9 +27029,9 @@
       "0x439fbf20c9ddd49ec7b2e8cb52804f48f6e913e4"
     ],
     "first_seen": "2026-09-20T18:12:39Z",
-    "last_seen": "2026-12-25T11:53:13Z",
-    "times_seen": 63,
-    "current": false,
+    "last_seen": "2026-12-25T16:24:29Z",
+    "times_seen": 65,
+    "current": true,
     "discovered_at": "2026-09-20T18:12:39Z",
     "new": false,
     "confidence": 85,
@@ -27195,9 +27256,9 @@
       "0x439fbf20c9ddd49ec7b2e8cb52804f48f6e913e4"
     ],
     "first_seen": "2026-12-25T11:50:25Z",
-    "last_seen": "2026-12-25T11:53:13Z",
-    "times_seen": 2,
-    "current": true,
+    "last_seen": "2026-12-25T16:24:29Z",
+    "times_seen": 4,
+    "current": false,
     "discovered_at": "2026-12-25T11:54:13Z",
     "new": true,
     "confidence": 85,
@@ -27216,9 +27277,9 @@
       "0xa210e19de57555face122be5cdc57cc0636ddb1c"
     ],
     "first_seen": "2026-12-25T11:43:13Z",
-    "last_seen": "2026-12-25T11:57:37Z",
-    "times_seen": 2,
-    "current": true,
+    "last_seen": "2026-12-25T16:27:23Z",
+    "times_seen": 4,
+    "current": false,
     "discovered_at": "2026-12-25T11:54:13Z",
     "new": true,
     "confidence": 85,
@@ -33190,6 +33251,26 @@
     "current": true,
     "discovered_at": "2026-11-07T00:49:18Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://edge-proxy.polkafena.workers.dev",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-c0f2dbf3",
+    "chain": "polygon",
+    "contracts": [
+      "0xbf8da1c2938ef0719c187e250b9197f529da2217"
+    ],
+    "first_seen": "2026-12-25T17:26:22Z",
+    "last_seen": "2026-12-25T17:26:22Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-25T17:39:41Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}

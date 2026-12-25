@@ -1812,9 +1812,9 @@
       "0xe4aa6fc8f6d92f8c26158cfadeae55bae80c816f",
       "0xe6093262d241f0692a8094529d4bd4e7d540322d"
     ],
-    "tx_count": 225,
+    "tx_count": 229,
     "first_seen": "2026-03-13T19:09:35Z",
-    "last_seen": "2026-12-25T11:57:37Z",
+    "last_seen": "2026-12-25T16:27:23Z",
     "watched": true,
     "funded_by": []
   },
@@ -2807,6 +2807,21 @@
     "tx_count": 1,
     "first_seen": "2026-10-27T19:19:11Z",
     "last_seen": "2026-10-27T19:19:11Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "polygon",
+    "address": "0xc0f2dbf3995048862e7b6540e38eb37a8cc70935",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-c0f2dbf3",
+    "contracts": [
+      "0xbf8da1c2938ef0719c187e250b9197f529da2217"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-25T17:26:22Z",
+    "last_seen": "2026-12-25T17:26:22Z",
     "watched": false,
     "funded_by": []
   },
