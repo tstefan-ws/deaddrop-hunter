@@ -11190,7 +11190,7 @@
     "first_seen": "2026-11-25T22:46:53Z",
     "last_seen": "2026-11-25T22:46:53Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-25T22:51:51Z",
     "new": false,
     "confidence": 55,

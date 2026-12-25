@@ -2223,7 +2223,7 @@
     "update_count": 1,
     "first_seen": "2026-11-25T22:46:53Z",
     "last_seen": "2026-11-25T22:46:53Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "073e8ffc4aa247ff",
     "discovered_at": "2026-11-25T22:51:51Z",
     "new": false,
