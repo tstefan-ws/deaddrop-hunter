@@ -10638,6 +10638,26 @@
   },
   {
     "type": "evm-contract",
+    "value": "0x2b6eec896623c55b6c66e5d09a400f076017a311",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-b9cbef34",
+    "chain": "polygon",
+    "contracts": [
+      "0x2b6eec896623c55b6c66e5d09a400f076017a311"
+    ],
+    "first_seen": "2026-12-25T12:42:32Z",
+    "last_seen": "2026-12-25T12:42:32Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-25T12:53:39Z",
+    "new": true,
+    "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0x2b8374e973a89a56ff864365793a14160b676624",
     "port": null,
     "family": "c2-url",
@@ -24183,6 +24203,7 @@
       "0x1a86a90ef674fa0091395e8d801c5c155869eb9c",
       "0x1d69f9d9c15f9c2e97c24435152359f792be4b5b",
       "0x1ea21e0ae0169098642b61701d6e5bdb0d2c5d26",
+      "0x2b6eec896623c55b6c66e5d09a400f076017a311",
       "0x3302d8624209749637e5e109decee00b2991d511",
       "0x4e9a285e419e846fb05d784573642517f941a12d",
       "0x55e54e246ee90baeeabe8b414288acada8c48060",
@@ -24200,8 +24221,8 @@
       "0xfae2b37919687e9662bf32a0e3f7cde7935c0225"
     ],
     "first_seen": "2026-11-16T23:46:53Z",
-    "last_seen": "2026-12-24T13:53:34Z",
-    "times_seen": 21,
+    "last_seen": "2026-12-25T12:42:32Z",
+    "times_seen": 22,
     "current": true,
     "discovered_at": "2026-11-16T23:51:07Z",
     "new": false,
