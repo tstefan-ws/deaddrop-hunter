@@ -4844,6 +4844,26 @@
   },
   {
     "type": "domain",
+    "value": "mdinuene.xyz",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-9dfd4302",
+    "chain": "bsc",
+    "contracts": [
+      "0x238a4316e70933d44a1374d666523e64b0510809"
+    ],
+    "first_seen": "2026-12-25T12:17:50Z",
+    "last_seen": "2026-12-25T12:17:55Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-12-25T12:19:58Z",
+    "new": true,
+    "confidence": 50,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "mebanebols.trade",
     "port": null,
     "family": "c2-url",
@@ -10312,6 +10332,26 @@
     "current": false,
     "discovered_at": "2026-11-23T10:15:17Z",
     "new": false,
+    "confidence": 90,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0x238a4316e70933d44a1374d666523e64b0510809",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-9dfd4302",
+    "chain": "bsc",
+    "contracts": [
+      "0x238a4316e70933d44a1374d666523e64b0510809"
+    ],
+    "first_seen": "2026-12-25T12:17:50Z",
+    "last_seen": "2026-12-25T12:17:55Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-12-25T12:19:58Z",
+    "new": true,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -23725,6 +23765,26 @@
     "discovered_at": "2026-12-24T19:25:47Z",
     "new": true,
     "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-wallet",
+    "value": "0x9dfd43024fe8e79595c49515fd2f33c4e8dba2c0",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-9dfd4302",
+    "chain": "bsc",
+    "contracts": [
+      "0x238a4316e70933d44a1374d666523e64b0510809"
+    ],
+    "first_seen": "2026-12-25T12:17:50Z",
+    "last_seen": "2026-12-25T12:17:55Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-12-25T12:19:58Z",
+    "new": true,
+    "confidence": 85,
     "dual_use": false,
     "enrichment": {}
   },

@@ -1607,6 +1607,35 @@
   },
   {
     "chain": "bsc",
+    "address": "0x238a4316e70933d44a1374d666523e64b0510809",
+    "cluster_id": "c-9dfd4302",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x9dfd43024fe8e79595c49515fd2f33c4e8dba2c0"
+    ],
+    "selectors": [
+      "0x0448e936"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-25T12:17:55Z",
+    "last_seen": "2026-12-25T12:17:55Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-25T12:19:58Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "mdinuene.xyz",
+    "latest_value_decoded": "mdinuene.xyz",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "bsc",
     "address": "0x238f3020fb7d397069c0fd1237f1a7b275cfeb20",
     "cluster_id": "c-3bfc05a8",
     "family": "unknown",
@@ -11890,6 +11919,35 @@
     "tags": [
       "c2",
       "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x238a4316e70933d44a1374d666523e64b0510809",
+    "cluster_id": "c-9dfd4302",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x9dfd43024fe8e79595c49515fd2f33c4e8dba2c0"
+    ],
+    "selectors": [
+      "0x0448e936"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-25T12:17:50Z",
+    "last_seen": "2026-12-25T12:17:50Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-25T12:19:58Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "mdinuene.xyz",
+    "latest_value_decoded": "mdinuene.xyz",
+    "tags": [
       "config-on-chain"
     ]
   },
