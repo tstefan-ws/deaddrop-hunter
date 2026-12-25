@@ -1222,15 +1222,16 @@
       "0x532b500c17be9e41275c6ae73f9d0ffd90fc10a2",
       "0x648f6c58f86a39ea1fca298c0073e90512ed0ba7",
       "0xbca1434419ec595b3bce4cb5a932617233f527fd",
+      "0xc41a7b26fdb662e716b8b47c81cad650e3050a98",
       "0xe6dd7e7999df3ec0f48461ef196e5a7c2b8da5cf",
       "0xed098b309ca5e5263a9b1a1e98d141e9c34215ea"
     ],
     "wallets": [
       "0x4c807fb35d0939efff1bb0915abfb4274efca309"
     ],
-    "ioc_count": 8,
+    "ioc_count": 9,
     "first_seen": "2026-12-09T06:46:37Z",
-    "last_seen": "2026-12-22T07:11:45Z",
+    "last_seen": "2026-12-25T11:03:02Z",
     "discovered_at": "2026-12-09T06:56:46Z",
     "new": false
   },

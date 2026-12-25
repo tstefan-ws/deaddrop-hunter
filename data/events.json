@@ -1,6 +1,22 @@
 [
   {
     "chain": "polygon",
+    "block": 99660700,
+    "timestamp": "2026-12-25T11:03:02Z",
+    "tx_hash": "0xb798fd235595e7b48d0989df4f877f679a6689f0b2ef9387bdf0ecd6f557e540",
+    "contract": "0xc41a7b26fdb662e716b8b47c81cad650e3050a98",
+    "from": "0x4c807fb35d0939efff1bb0915abfb4274efca309",
+    "selector": "0x721672d8",
+    "hunt_id": "block-watch",
+    "old_raw": null,
+    "new_raw": "gm onchain — ChainGreets.xyz",
+    "old_decoded": null,
+    "new_decoded": "gm onchain — ChainGreets.xyz",
+    "decoder": "plain",
+    "code_hash": "46f48adba3375e5e"
+  },
+  {
+    "chain": "polygon",
     "block": 99647620,
     "timestamp": "2026-12-25T05:36:02Z",
     "tx_hash": "0x700b444fd30db9f2b030a6627c9a389d541339b85ebc667806f1f97c83d36ebe",
