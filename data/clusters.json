@@ -1161,9 +1161,9 @@
     "wallets": [
       "0x481983529a4f9dae46bf451cf6a2b23d7dac1fea"
     ],
-    "ioc_count": 3,
+    "ioc_count": 4,
     "first_seen": "2026-11-13T12:06:36Z",
-    "last_seen": "2026-11-13T12:06:36Z",
+    "last_seen": "2026-12-25T15:17:06Z",
     "discovered_at": "2026-11-13T12:13:02Z",
     "new": false
   },
