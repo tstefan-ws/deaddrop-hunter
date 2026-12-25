@@ -16160,7 +16160,7 @@
     "update_count": 1,
     "first_seen": "2026-11-25T03:00:32Z",
     "last_seen": "2026-11-25T03:00:32Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "9e5ddb8f1f02bcc4",
     "discovered_at": "2026-11-25T03:09:54Z",
     "new": false,
