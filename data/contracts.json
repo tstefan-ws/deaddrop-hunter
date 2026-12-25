@@ -16681,9 +16681,9 @@
       "0xed53ddb9"
     ],
     "decoder": "plain",
-    "update_count": 32,
+    "update_count": 33,
     "first_seen": "2026-10-23T08:09:47Z",
-    "last_seen": "2026-12-13T19:27:38Z",
+    "last_seen": "2026-12-25T04:05:10Z",
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-10-23T08:14:21Z",
