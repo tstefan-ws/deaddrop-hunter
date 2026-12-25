@@ -16467,8 +16467,8 @@
       "0xa210e19de57555face122be5cdc57cc0636ddb1c"
     ],
     "first_seen": "2026-04-14T14:21:53Z",
-    "last_seen": "2026-11-30T20:21:03Z",
-    "times_seen": 36,
+    "last_seen": "2026-12-25T11:57:37Z",
+    "times_seen": 37,
     "current": true,
     "discovered_at": "2026-04-14T14:21:53Z",
     "new": false,
@@ -21727,8 +21727,8 @@
       "0xe6093262d241f0692a8094529d4bd4e7d540322d"
     ],
     "first_seen": "2026-03-13T19:09:35Z",
-    "last_seen": "2026-12-25T11:53:13Z",
-    "times_seen": 224,
+    "last_seen": "2026-12-25T11:57:37Z",
+    "times_seen": 225,
     "current": true,
     "discovered_at": "2026-03-13T19:09:35Z",
     "new": false,
@@ -26804,9 +26804,9 @@
       "0xa210e19de57555face122be5cdc57cc0636ddb1c"
     ],
     "first_seen": "2026-10-13T12:13:49Z",
-    "last_seen": "2026-11-30T20:21:03Z",
-    "times_seen": 9,
-    "current": true,
+    "last_seen": "2026-12-25T11:57:37Z",
+    "times_seen": 10,
+    "current": false,
     "discovered_at": "2026-10-13T12:13:49Z",
     "new": false,
     "confidence": 85,
@@ -27070,11 +27070,12 @@
     "cluster_id": "c-19532c0f",
     "chain": "polygon",
     "contracts": [
-      "0x2fbd66fe245052d265ca0eda7d01d35b2d8b9feb"
+      "0x2fbd66fe245052d265ca0eda7d01d35b2d8b9feb",
+      "0xa210e19de57555face122be5cdc57cc0636ddb1c"
     ],
     "first_seen": "2026-12-25T11:43:13Z",
-    "last_seen": "2026-12-25T11:43:13Z",
-    "times_seen": 1,
+    "last_seen": "2026-12-25T11:57:37Z",
+    "times_seen": 2,
     "current": true,
     "discovered_at": "2026-12-25T11:54:13Z",
     "new": true,
