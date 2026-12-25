@@ -16898,7 +16898,7 @@
     "status": "active",
     "code_hash": "20a0696fa16cc1ba",
     "discovered_at": "2026-12-22T11:24:28Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "latest_value_raw": "https://tinted.top",
     "latest_value_decoded": "https://tinted.top",
