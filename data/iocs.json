@@ -19170,7 +19170,7 @@
     "first_seen": "2026-11-26T18:36:03Z",
     "last_seen": "2026-11-26T18:36:03Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-26T18:40:49Z",
     "new": false,
     "confidence": 55,
