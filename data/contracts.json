@@ -17032,7 +17032,7 @@
     "status": "active",
     "code_hash": null,
     "discovered_at": "2026-12-23T05:36:08Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "latest_value_raw": "https://sharingip.com",
     "latest_value_decoded": "https://sharingip.com",
