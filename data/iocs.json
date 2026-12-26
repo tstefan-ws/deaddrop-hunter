@@ -16732,7 +16732,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-12-23T22:11:40Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
