@@ -2316,6 +2316,21 @@
   },
   {
     "chain": "polygon",
+    "address": "0x6dd356c7d90a17f26798d4b3219286c76156cd93",
+    "role": "deployer",
+    "label": "Deployer (auto-detected)",
+    "cluster_id": "c-6dd356c7",
+    "contracts": [
+      "0xe6365846a04230c77abfa22142a39f59e61a4ac5"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-26T13:00:13Z",
+    "last_seen": "2026-12-26T13:00:13Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "polygon",
     "address": "0x6fcaca5958193e48da350f568c28f034a9632454",
     "role": "operator",
     "label": "Funder of the URL-resolver operator",
