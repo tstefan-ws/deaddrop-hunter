@@ -14030,7 +14030,7 @@
     "first_seen": "2026-11-26T14:43:09Z",
     "last_seen": "2026-11-26T14:43:09Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-11-26T15:01:53Z",
     "new": false,
     "confidence": 90,
