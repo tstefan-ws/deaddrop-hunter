@@ -11775,7 +11775,7 @@
     "status": "active",
     "code_hash": "b8c3fff32ad6ccde",
     "discovered_at": "2026-12-23T07:35:22Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "latest_value_raw": "gm onchain — ChainGreets.xyz",
     "latest_value_decoded": "gm onchain — ChainGreets.xyz",

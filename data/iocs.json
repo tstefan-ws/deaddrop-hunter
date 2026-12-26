@@ -10132,7 +10132,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-12-23T07:35:22Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
