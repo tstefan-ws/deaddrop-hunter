@@ -2967,7 +2967,7 @@
     "update_count": 1,
     "first_seen": "2026-11-26T03:59:54Z",
     "last_seen": "2026-11-26T03:59:54Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "eed0f79b144312d1",
     "discovered_at": "2026-11-26T03:57:54Z",
     "new": false,
@@ -4882,6 +4882,33 @@
     "code_hash": "230d422f6ba035c5",
     "discovered_at": "2026-10-24T05:12:42Z",
     "new": false,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "bsc",
+    "address": "0x72e85ae280b1cd4d8ab32733db47043e8746699e",
+    "cluster_id": "c-6ecef2e7",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x6ecef2e7b255a25feb92c9254c73e6c370e949a7"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-26T04:19:04Z",
+    "last_seen": "2026-12-26T04:19:04Z",
+    "status": "active",
+    "code_hash": "19d695a6944a76e5",
+    "discovered_at": "2026-12-26T04:18:25Z",
+    "new": true,
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
@@ -8070,7 +8097,7 @@
     "update_count": 1,
     "first_seen": "2026-11-26T03:55:06Z",
     "last_seen": "2026-11-26T03:55:06Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "073e8ffc4aa247ff",
     "discovered_at": "2026-11-26T03:57:54Z",
     "new": false,
@@ -9382,6 +9409,33 @@
     "code_hash": "718350f9197ad0e9",
     "discovered_at": "2026-11-05T05:06:12Z",
     "new": false,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "bsc",
+    "address": "0xe43e5d33db925fc294ba8ab19fb7d06503135073",
+    "cluster_id": "c-6ecef2e7",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x6ecef2e7b255a25feb92c9254c73e6c370e949a7"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-26T04:18:37Z",
+    "last_seen": "2026-12-26T04:18:37Z",
+    "status": "active",
+    "code_hash": "19d695a6944a76e5",
+    "discovered_at": "2026-12-26T04:18:25Z",
+    "new": true,
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
