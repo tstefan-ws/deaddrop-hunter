@@ -2174,9 +2174,49 @@
     "first_seen": "2026-12-18T13:45:17Z",
     "last_seen": "2026-12-18T13:45:17Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-12-18T13:44:01Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
+    "value": "cdn-js-02.cfd",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-d9052821",
+    "chain": "bsc",
+    "contracts": [
+      "0x648790ff0a8096e2998b5779590d52b36fb96cd7"
+    ],
+    "first_seen": "2026-12-26T15:49:11Z",
+    "last_seen": "2026-12-26T15:49:11Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-26T15:49:33Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
+    "value": "cdn-js-02.sbs",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-d9052821",
+    "chain": "bsc",
+    "contracts": [
+      "0x695de8f93025ddf8310985ee23a3903ba2e497d0"
+    ],
+    "first_seen": "2026-12-26T15:49:08Z",
+    "last_seen": "2026-12-26T15:49:08Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-26T15:49:33Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -6949,7 +6989,7 @@
     "times_seen": 2,
     "current": true,
     "discovered_at": "2026-12-23T15:43:05Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -13788,8 +13828,8 @@
       "0x648790ff0a8096e2998b5779590d52b36fb96cd7"
     ],
     "first_seen": "2026-12-18T13:45:17Z",
-    "last_seen": "2026-12-18T13:45:17Z",
-    "times_seen": 1,
+    "last_seen": "2026-12-26T15:49:11Z",
+    "times_seen": 2,
     "current": true,
     "discovered_at": "2026-12-18T13:44:01Z",
     "new": false,
@@ -14114,6 +14154,26 @@
     "discovered_at": "2026-11-29T22:01:36Z",
     "new": false,
     "confidence": 55,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
+    "value": "0x695de8f93025ddf8310985ee23a3903ba2e497d0",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-d9052821",
+    "chain": "bsc",
+    "contracts": [
+      "0x695de8f93025ddf8310985ee23a3903ba2e497d0"
+    ],
+    "first_seen": "2026-12-26T15:49:08Z",
+    "last_seen": "2026-12-26T15:49:08Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-26T15:49:33Z",
+    "new": true,
+    "confidence": 90,
     "dual_use": false,
     "enrichment": {}
   },
@@ -21512,7 +21572,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-12-23T15:43:05Z",
-    "new": true,
+    "new": false,
     "confidence": 90,
     "dual_use": false,
     "enrichment": {}
@@ -24907,11 +24967,12 @@
     "chain": "bsc",
     "contracts": [
       "0x648790ff0a8096e2998b5779590d52b36fb96cd7",
+      "0x695de8f93025ddf8310985ee23a3903ba2e497d0",
       "0xd1f9293f6e4328785dedcc579e762f16834ace9f"
     ],
     "first_seen": "2026-12-18T13:45:17Z",
-    "last_seen": "2026-12-21T19:38:39Z",
-    "times_seen": 2,
+    "last_seen": "2026-12-26T15:49:11Z",
+    "times_seen": 4,
     "current": true,
     "discovered_at": "2026-12-18T13:44:01Z",
     "new": false,
@@ -33045,9 +33106,49 @@
     "first_seen": "2026-12-18T13:45:17Z",
     "last_seen": "2026-12-18T13:45:17Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-12-18T13:44:01Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://cdn-js-02.cfd",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-d9052821",
+    "chain": "bsc",
+    "contracts": [
+      "0x648790ff0a8096e2998b5779590d52b36fb96cd7"
+    ],
+    "first_seen": "2026-12-26T15:49:11Z",
+    "last_seen": "2026-12-26T15:49:11Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-26T15:49:33Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://cdn-js-02.sbs",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-d9052821",
+    "chain": "bsc",
+    "contracts": [
+      "0x695de8f93025ddf8310985ee23a3903ba2e497d0"
+    ],
+    "first_seen": "2026-12-26T15:49:08Z",
+    "last_seen": "2026-12-26T15:49:08Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-26T15:49:33Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
@@ -34938,7 +35039,7 @@
     "times_seen": 2,
     "current": true,
     "discovered_at": "2026-12-23T15:43:05Z",
-    "new": true,
+    "new": false,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}

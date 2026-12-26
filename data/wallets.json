@@ -1323,11 +1323,12 @@
     "cluster_id": "c-d9052821",
     "contracts": [
       "0x648790ff0a8096e2998b5779590d52b36fb96cd7",
+      "0x695de8f93025ddf8310985ee23a3903ba2e497d0",
       "0xd1f9293f6e4328785dedcc579e762f16834ace9f"
     ],
-    "tx_count": 2,
+    "tx_count": 4,
     "first_seen": "2026-12-18T13:45:17Z",
-    "last_seen": "2026-12-21T19:38:39Z",
+    "last_seen": "2026-12-26T15:49:11Z",
     "watched": false,
     "funded_by": []
   },
