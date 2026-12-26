@@ -11910,7 +11910,7 @@
     "status": "active",
     "code_hash": "981cbf4983ae59b5",
     "discovered_at": "2026-12-23T05:58:11Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
