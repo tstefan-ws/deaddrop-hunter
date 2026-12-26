@@ -7392,7 +7392,7 @@
     "times_seen": 1,
     "current": false,
     "discovered_at": "2026-12-23T11:23:10Z",
-    "new": true,
+    "new": false,
     "confidence": 50,
     "dual_use": false,
     "enrichment": {}
@@ -7809,7 +7809,7 @@
     "times_seen": 2,
     "current": false,
     "discovered_at": "2026-12-23T11:23:10Z",
-    "new": true,
+    "new": false,
     "confidence": 50,
     "dual_use": false,
     "enrichment": {}
