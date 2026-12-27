@@ -129,7 +129,7 @@
     "wallets": [
       "0x098c19b1011ffda0a5c612ee1e3ec0062235d328"
     ],
-    "ioc_count": 30,
+    "ioc_count": 23,
     "first_seen": "2026-10-23T08:09:47Z",
     "last_seen": "2026-12-27T09:54:01Z",
     "discovered_at": "2026-10-23T08:14:21Z",
@@ -1889,14 +1889,15 @@
       "polygon"
     ],
     "contracts": [
-      "0xc32343acf57acaddf86bfc288daadc3174ba0340"
+      "0xc32343acf57acaddf86bfc288daadc3174ba0340",
+      "0xfc1ec626b2cb04c672dd0d0ee7dee02f9ac76f44"
     ],
     "wallets": [
       "0x7af0fb006bd18f0366fd0e5ad5d7abc50852e279"
     ],
-    "ioc_count": 4,
+    "ioc_count": 5,
     "first_seen": "2026-11-20T22:37:44Z",
-    "last_seen": "2026-11-20T22:59:47Z",
+    "last_seen": "2026-11-21T15:25:05Z",
     "discovered_at": "2026-11-20T22:42:46Z",
     "new": false
   },
@@ -1911,6 +1912,8 @@
     "contracts": [
       "0x04e62d42aafee98377ede070be73ab09f952f126",
       "0x2f262102869fc2417090acd417843b13ceb581ec",
+      "0x4cf2d3bfc2e9dcf9dfd88493eab5b1a3e6b247a6",
+      "0x74db0d5d9b5be32d8ec82620f5181e148660f7db",
       "0x7f9dc5e5dbcbf29af34f821da937f4bffe155607",
       "0xba19ac581b7960b46462660eb3444092d22e5926",
       "0xc005eed45dc4b55281c014e0bde6841dcb6caa02"
@@ -1918,7 +1921,7 @@
     "wallets": [
       "0x7cb614f5eee8a5f2704b72386777d3c6be3b250c"
     ],
-    "ioc_count": 10,
+    "ioc_count": 12,
     "first_seen": "2026-04-07T16:39:35Z",
     "last_seen": "2026-12-06T18:15:11Z",
     "discovered_at": "2026-12-06T18:06:47Z",
@@ -2190,14 +2193,16 @@
       "polygon"
     ],
     "contracts": [
-      "0xac3004fcfbdaeb80be6c5b97ba2939f4016a7575"
+      "0xa78ca377b6f42db477302c4147e7defb2d987719",
+      "0xac3004fcfbdaeb80be6c5b97ba2939f4016a7575",
+      "0xe57d63402785570f221291d4806de909b580043f"
     ],
     "wallets": [
       "0x945851fada06e61640501e45543a9a8db1201a7d"
     ],
-    "ioc_count": 4,
+    "ioc_count": 6,
     "first_seen": "2026-11-18T02:05:19Z",
-    "last_seen": "2026-11-18T03:32:49Z",
+    "last_seen": "2026-12-12T22:40:20Z",
     "discovered_at": "2026-11-18T02:12:44Z",
     "new": false
   },
