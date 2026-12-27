@@ -7,6 +7,7 @@ from collections.abc import Callable
 from dataclasses import dataclass, field
 
 from ..config import Chain, Config
+from ..known_lists import download
 from ..rpc import RpcClient, RpcError
 from ..store import iso
 
@@ -19,6 +20,7 @@ class HuntContext:
     rpc_factory: Callable[[Chain], RpcClient]
     etherscan_factory: Callable[[Chain], object]  # may raise ProviderUnavailable
     dune_factory: Callable[[], object]  # may raise ProviderUnavailable
+    fetch: Callable[[str, int], bytes] = download                       # public lists, not indicators
     known_contracts: dict[str, set[str]] = field(default_factory=dict)  # chain -> addresses
     known_wallets: dict[str, set[str]] = field(default_factory=dict)    # chain -> addresses
     _rpcs: dict[str, RpcClient] = field(default_factory=dict)

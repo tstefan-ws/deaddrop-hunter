@@ -7,6 +7,9 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- `ohey-tracker` hunt (`kind = "tracker"`): once a day, imports contracts from Ohey's public EtherHiding
+  tracker (CC BY 4.0), proves who deployed them and reads them again. Proven deployers feed the
+  deployment search. New `reported_by` field on contracts, shown on the contract page.
 - `deployment-search` hunt (`kind = "deploy"`): lists everything a confirmed operator deployed on
   every configured EVM chain, using only free RPC calls.
 - Ethereum Sepolia as a chain, used by the deployment search.
@@ -36,6 +39,7 @@ All notable changes to this project are documented here. The format follows
 - Arbitrum uses the official RPC first; the previous gateway now requires a key.
 
 ### Fixed
+- Contracts that one RPC provider refuses to serve are read through the next one.
 - MISP and OpenCTI no longer alert on shared services or on entries that need review.
 - Percent codes are no longer read as part of a domain (`%20site.org` gave `20site.org`).
 - A contract that only holds a test address such as `google.com` no longer counts as confirmed.

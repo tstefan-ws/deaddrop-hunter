@@ -191,6 +191,21 @@ chains = ["polygon", "ethereum", "base", "arbitrum", "optimism", "avalanche", "b
 max_nonces = 2000      # busier wallets are read from their newest 2,000 transactions
 max_lookups = 600      # per chain and run, so a pass stays around a minute; the rest continues next run
 
+# Contracts other people found, as new places to start from. Read once a day; what each contract
+# holds is read from the chain by us. See docs/methodology.md 6d.
+[[hunts]]
+id = "ohey-tracker"
+kind = "tracker"
+source = "Ohey"
+url = "https://ohey.ca/threats/stats.json"
+reference = "https://ohey.ca/threats/etherhiding/contracts/"
+every_hours = 24
+chains = ["polygon", "ethereum", "base", "arbitrum", "optimism", "bsc", "bsc_testnet", "ethereum_sepolia"]
+# Deployers that the contracts themselves do not name. 0xbcfdc670 made the BaseMessage card-skimmer
+# contracts; Source Defense named it on 2026-12-09 and the address arithmetic confirms it.
+wallets = ["0xbcfdc670d7b945e004fde1bfc3b467fb8f4b00ba"]
+note = "Tracker data is CC BY 4.0: credit Ohey and link to the page in `reference`."
+
 [[hunts]]
 id = "urlupdated-string-string"
 kind = "event"

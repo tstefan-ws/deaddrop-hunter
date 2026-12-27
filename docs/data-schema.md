@@ -70,6 +70,7 @@ data has no "old value"), and `decoder` may also be `memo`.
   "discovered_at": "2026-10-19T20:00:00Z",
   "new": false,
   "evidence": "decoded",
+  "reported_by": null,
   "latest_value_raw": "21783b36...",
   "latest_value_decoded": "{\"algo\":\"rx/0\",\"pool\":\"78.40.198.61\",...}",
   "tags": ["xmrig", "config-on-chain"]
@@ -90,6 +91,9 @@ both fields.
 `candidate` when a watched operator only deployed or called it and nothing has been
 decoded yet. Candidates are reported at a lower IOC confidence (55) and marked in the
 dashboard; they are leads, not confirmed dead drops.
+`reported_by`: `null`, or `{"source", "url", "name"}` when a public tracker listed the contract before
+we found it; `name` is what that tracker calls the malware kit. Those entries are CC BY 4.0: keep the
+credit when you reuse them. The stored value is always our own reading.
 `family`: free text slug from classification rules; `unknown` if none matched.
 `decoder`: `plain`, `xor-1byte:0xNN`, `base64`, `hex-utf8`, `memo`, `undecoded`, or a
 `+reverse` variant (`plain+reverse`, `hex-utf8+reverse`) when the decoded value is stored

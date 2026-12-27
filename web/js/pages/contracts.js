@@ -1,4 +1,4 @@
-import { h } from '../dom.js';
+import { h, extLink } from '../dom.js';
 import { sanitize, defang, timeEl, fmtDate, chainLabel, explorerLink, fmtNum, iocName, ts, blockWord, isAddrFor, RE_CHAIN } from '../fmt.js';
 import { key, maxBlock, addressOf } from '../data.js';
 import { sortableTable } from '../table.js';
@@ -150,7 +150,7 @@ export function renderContract(ctx, chain, address) {
   const state = c.evidence === 'candidate' && c.latest_value_decoded
     ? 'Needs review: what we read here looks harmless, such as a sentence that names a website or a test address. '
     : c.evidence === 'candidate'
-    ? 'Not confirmed: a known operator created or called this contract, but we have not read an address from it. '
+    ? (c.reported_by ? `Not confirmed: ${sanitize(c.reported_by.source)} reports this contract, but we could not read what it holds. ` : 'Not confirmed: a known operator created or called this contract, but we have not read an address from it. ')
     : c.status === 'active' ? 'This contract is live. ' : 'This contract has been quiet for 30 days or more. ';
 
   const page = h('div', null,
@@ -183,6 +183,7 @@ export function renderContract(ctx, chain, address) {
         ['Code hash', c.code_hash ? h('span', { class: 'mono' }, sanitize(c.code_hash)) : null],
         ['Decoder', h('span', { class: 'mono' }, sanitize(c.decoder))],
         ['Selectors', c.selectors.length ? h('span', { class: 'mono' }, c.selectors.map(sanitize).join(', ')) : null],
+        ['Reported by', c.reported_by ? h('span', null, extLink(c.reported_by.url, sanitize(c.reported_by.source)), c.reported_by.name ? `, as ${sanitize(c.reported_by.name)}` : '') : null],
         ['Found by', c.hunt_ids.length ? c.hunt_ids.map(sanitize).join(', ') : null],
         ['Tags', c.tags.length ? c.tags.map(sanitize).join(', ') : null],
         ['Elsewhere', h('span', { class: 'links' }, explorerLink(chain, 'address', address, `${chainLabel(chain)} explorer`),

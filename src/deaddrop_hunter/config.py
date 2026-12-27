@@ -49,7 +49,7 @@ class Chain:
 @dataclass(frozen=True)
 class Hunt:
     id: str
-    kind: str  # event | selector | block | deploy
+    kind: str  # event | selector | block | deploy | tracker
     chains: tuple[str, ...]
     signature: str | None = None
     topic0: str | None = None
@@ -63,6 +63,11 @@ class Hunt:
     # Deploy hunts: how far back to look in a busy wallet, and address checks per run and chain.
     max_nonces: int = 0
     max_lookups: int = 0
+    # Tracker hunts: whose list it is, where to read it, how often, and wallets worth trying as deployers.
+    source: str | None = None
+    url: str | None = None
+    every_hours: int = 24
+    wallets: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -154,6 +159,8 @@ def parse_config(raw: dict, env: Mapping[str, str] | None = None) -> Config:
         sig = h.get("signature")
         t0 = _lower_hex(h.get("topic0"))
         sel = _lower_hex(h.get("selector"))
+        if kind == "tracker" and not str(h.get("url") or "").startswith("https://"):
+            raise ValueError(f"hunt {h.get('id')}: tracker hunt needs an https url")
         if kind == "event" and not t0:
             if not sig:
                 raise ValueError(f"hunt {h.get('id')}: event hunt needs topic0 or signature")
@@ -175,6 +182,10 @@ def parse_config(raw: dict, env: Mapping[str, str] | None = None) -> Config:
             max_blocks=int(h.get("max_blocks", 0)),
             max_nonces=int(h.get("max_nonces", 0)),
             max_lookups=int(h.get("max_lookups", 0)),
+            source=h.get("source"),
+            url=h.get("url"),
+            every_hours=int(h.get("every_hours", 24)),
+            wallets=tuple(norm_address(w) for w in h.get("wallets", [])),
         ))
     wallets = [
         WatchWallet(chain=w["chain"], address=norm_address(w["address"]), label=w.get("label", ""))

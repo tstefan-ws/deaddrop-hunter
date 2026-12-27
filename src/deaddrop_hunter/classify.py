@@ -194,7 +194,7 @@ DUAL_USE_DOMAINS = (
     # token-image CDNs.
     "telegram.org", "t.me", "blockscout.com", "dexscreener.com",
     # Public RPC endpoints, and Swiss Post, whose crypto stamps keep their artwork address on-chain.
-    "publicnode.com", "bnbchain.org", "defibit.io", "ninicoin.io", "post.ch",
+    "ipquery.io", "publicnode.com", "bnbchain.org", "defibit.io", "ninicoin.io", "post.ch",
     # Decentralised network node registries announce their own endpoints on-chain, by the
     # thousand. Real hosts, published deliberately, nothing to act on.
     "streamr-nodes.xyz", "streamr.network", "pokt.network", "lavanet.xyz", "drpc.org",
