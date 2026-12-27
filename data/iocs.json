@@ -1,6 +1,66 @@
 [
   {
     "type": "domain",
+    "value": "20httpbin.org",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-098c19b1",
+    "chain": "polygon",
+    "contracts": [
+      "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
+    ],
+    "first_seen": "2026-12-27T09:51:47Z",
+    "last_seen": "2026-12-27T09:51:47Z",
+    "times_seen": 1,
+    "current": false,
+    "discovered_at": "2026-12-27T09:59:00Z",
+    "new": true,
+    "confidence": 50,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
+    "value": "2fhttpbin.org",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-098c19b1",
+    "chain": "polygon",
+    "contracts": [
+      "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
+    ],
+    "first_seen": "2026-12-27T09:53:59Z",
+    "last_seen": "2026-12-27T09:53:59Z",
+    "times_seen": 1,
+    "current": false,
+    "discovered_at": "2026-12-27T09:59:00Z",
+    "new": true,
+    "confidence": 50,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
+    "value": "5chttpbin.org",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-098c19b1",
+    "chain": "polygon",
+    "contracts": [
+      "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
+    ],
+    "first_seen": "2026-12-27T09:53:55Z",
+    "last_seen": "2026-12-27T09:53:55Z",
+    "times_seen": 1,
+    "current": false,
+    "discovered_at": "2026-12-27T09:59:00Z",
+    "new": true,
+    "confidence": 50,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "domain",
     "value": "aaa.akoraofficial.com",
     "port": null,
     "family": "c2-url",
@@ -3829,8 +3889,8 @@
       "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
     ],
     "first_seen": "2026-12-13T18:42:52Z",
-    "last_seen": "2026-12-27T09:14:17Z",
-    "times_seen": 2,
+    "last_seen": "2026-12-27T09:54:01Z",
+    "times_seen": 5,
     "current": true,
     "discovered_at": "2026-12-13T18:54:38Z",
     "new": false,
@@ -18048,8 +18108,8 @@
       "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
     ],
     "first_seen": "2026-10-23T08:09:47Z",
-    "last_seen": "2026-12-27T09:14:17Z",
-    "times_seen": 34,
+    "last_seen": "2026-12-27T09:54:01Z",
+    "times_seen": 40,
     "current": true,
     "discovered_at": "2026-10-23T08:14:21Z",
     "new": false,
@@ -22011,8 +22071,8 @@
       "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
     ],
     "first_seen": "2026-10-23T08:09:47Z",
-    "last_seen": "2026-12-27T09:14:17Z",
-    "times_seen": 34,
+    "last_seen": "2026-12-27T09:54:01Z",
+    "times_seen": 40,
     "current": true,
     "discovered_at": "2026-10-23T08:14:21Z",
     "new": false,
@@ -33942,10 +34002,30 @@
     "first_seen": "2026-12-27T09:14:17Z",
     "last_seen": "2026-12-27T09:14:17Z",
     "times_seen": 1,
-    "current": true,
+    "current": false,
     "discovered_at": "2026-12-27T09:25:42Z",
     "new": true,
     "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://httpbin.org/anything/ssrfQ",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-098c19b1",
+    "chain": "polygon",
+    "contracts": [
+      "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
+    ],
+    "first_seen": "2026-12-27T09:51:52Z",
+    "last_seen": "2026-12-27T09:51:52Z",
+    "times_seen": 1,
+    "current": false,
+    "discovered_at": "2026-12-27T09:59:00Z",
+    "new": true,
+    "confidence": 75,
     "dual_use": false,
     "enrichment": {}
   },
