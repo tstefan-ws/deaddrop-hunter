@@ -184,6 +184,28 @@
     "code_hash": "672dfaeb9f1dc0c5"
   },
   {
+    "chain": "optimism",
+    "block": 0,
+    "timestamp": "2026-12-27T00:00:00Z",
+    "tx_hash": "probe:ee15ba2a896b685a",
+    "contract": "0x5fee482ee2356faf24297ddd81193d2113e70ec5",
+    "from": null,
+    "selector": "0x43000821",
+    "hunt_id": "ohey-tracker",
+    "old_raw": null,
+    "new_raw": "VAi+5UAzV4XOgF/zVn0odzZECIDLu18eurk4v3piIoXhFkt9KuWy43LKWMH8txbZxdlNObnJHdNKLmcfKgs8VigiIzunlIrPfnV3dBtpYg4iBYqAAncNWhbDgw7gqoEjsygHHSE1joAw3qMUZGWSQt1JL8r9wqZ7UUB9xPIQVJiHjV/+RaB/qWTnVpcnoU94rTLi0qwl/w+nDoQbYnk09RUadCn6/yE/Q8KHeMM4sbnww/lUhx7G6lE85uXw3usA44bxE4AFJLy+HaT4HzYnOWlpEAzxVNADYbkUlbuU71kLQIp1vhFTanfRW+RO/MnNVHtrO54Yc5a/pXvlSOmUPg==",
+    "old_decoded": null,
+    "new_decoded": "VAi+5UAzV4XOgF/zVn0odzZECIDLu18eurk4v3piIoXhFkt9KuWy43LKWMH8txbZxdlNObnJHdNKLmcfKgs8VigiIzunlIrPfnV3dBtpYg4iBYqAAncNWhbDgw7gqoEjsygHHSE1joAw3qMUZGWSQt1JL8r9wqZ7UUB9xPIQVJiHjV/+RaB/qWTnVpcnoU94rTLi0qwl/w+nDoQbYnk09RUadCn6/yE/Q8KHeMM4sbnww/lUhx7G6lE85uXw3usA44bxE4AFJLy+HaT4HzYnOWlpEAzxVNADYbkUlbuU71kLQIp1vhFTanfRW+RO/MnNVHtrO54Yc5a/pXvlSOmUPg==",
+    "decoder": "plain",
+    "code_hash": "bffb47e855706783",
+    "read_at": "2026-12-27T20:51:33Z",
+    "reported_by": {
+      "source": "Ohey",
+      "url": "https://ohey.ca/threats/etherhiding/contracts/",
+      "name": "secureproxy"
+    }
+  },
+  {
     "chain": "bsc_testnet",
     "block": 0,
     "timestamp": "2026-12-27T00:00:00Z",

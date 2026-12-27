@@ -21194,6 +21194,28 @@
   },
   {
     "type": "evm-contract",
+    "value": "0x5fee482ee2356faf24297ddd81193d2113e70ec5",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": null,
+    "chain": "optimism",
+    "contracts": [
+      "0x5fee482ee2356faf24297ddd81193d2113e70ec5"
+    ],
+    "first_seen": "2026-12-27T00:00:00Z",
+    "last_seen": "2026-12-27T00:00:00Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-27T20:51:33Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "mention_only": false,
+    "review_lists": [],
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0x60657fc425eb2144fe02844c98b77174a10aad6a",
     "port": null,
     "family": "unknown",
