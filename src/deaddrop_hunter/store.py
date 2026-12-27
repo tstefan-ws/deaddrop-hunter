@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import base64
 import json
 import os
+import re
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -33,6 +35,36 @@ def _norm(v: str) -> str:
     return v.lower() if v[:2].lower() == "0x" else v
 
 
+_BOT_TOKEN = re.compile(rb"(?<!\d)(\d{8,10}:)([A-Za-z0-9_-]{35})(?![A-Za-z0-9_-])")
+_BASE64 = re.compile(rb"[A-Za-z0-9+/]{40,}={0,2}")
+
+
+def _mask(b: bytes) -> bytes:
+    # Same length, so ABI length words stay valid. The bot id is kept: it is not a secret.
+    return _BOT_TOKEN.sub(lambda m: m[1] + b"X" * len(m[2]), b)
+
+
+def redact(value: bytes | None) -> bytes | None:
+    """Mask Telegram bot tokens, also inside base64 (``powershell -enc``), before anything is stored."""
+    if value is None:
+        return None
+
+    def blob(m: re.Match[bytes]) -> bytes:
+        try:
+            raw = base64.b64decode(m[0], validate=True)
+        except ValueError:
+            return m[0]
+        out = _mask(raw)
+        if out == raw and b"\0" in raw:
+            try:
+                out = _mask(raw.decode("utf-16-le").encode()).decode().encode("utf-16-le")
+            except UnicodeError:
+                return m[0]
+        return m[0] if out == raw else base64.b64encode(out)
+
+    return _BASE64.sub(blob, _mask(bytes(value)))
+
+
 def make_event(
     *,
     chain: str,
@@ -47,6 +79,7 @@ def make_event(
     new: bytes | None,
 ) -> dict:
     """Build an event record in the exact key order of docs/data-schema.md."""
+    old, new = redact(old), redact(new)
     old_dec, _ = decode_value(old) if old is not None else (None, "undecoded")
     new_dec, new_decoder = decode_value(new) if new is not None else (None, "undecoded")
     return {

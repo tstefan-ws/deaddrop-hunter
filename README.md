@@ -228,7 +228,7 @@ deaddrop-hunter/
 │   └── exporters/             STIX, MISP, CSV/TXT, static API + Atom
 ├── data/                      results (JSON, committed by CI)
 ├── web/                       static dashboard (vanilla JS, no build step)
-│   └── fonts/                 self-hosted Archivo + DM Mono (OFL-1.1); CSP allows no remote fonts
+│   └── fonts/                 self-hosted Schibsted Grotesk + Spline Sans Mono (OFL-1.1); CSP allows no remote fonts
 ├── scripts/                   build_site.py, run_hunt.sh, bootstrap_wsl.sh
 ├── rules/                     sigma/, yara/, suricata/
 ├── connectors/opencti/        OpenCTI external-import connector

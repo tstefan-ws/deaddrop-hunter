@@ -1,83 +1,75 @@
-import { h, copyText } from '../dom.js';
-import { sanitize, fmtBytes, fmtDate, fmtNum } from '../fmt.js';
+import { h } from '../dom.js';
+import { sanitize, fmtBytes, fmtDate } from '../fmt.js';
 import { loadFeeds, loadApiIndex } from '../data.js';
-import { pageHead, panel } from '../ui.js';
+import { pageHead, section, split, kv, count, copyButton } from '../ui.js';
 
 const NOTES = [
-  ['STIX 2.1', 'OpenCTI: Data → Import → upload the bundle (or point the "STIX file import" / TAXII-less HTTP connector at the URL). Indicators carry TLP:CLEAR markings and link to malware and infrastructure objects.'],
-  ['MISP', 'MISP: Sync Actions → Feeds → Add feed, type "MISP Feed", URL = the misp/ directory; or Events → Import from → MISP JSON for a single event file.'],
-  ['CSV', 'SIEM lookups (Splunk lookup table, Elastic enrich policy, Sentinel watchlist). Values are raw: import, don\'t click.'],
-  ['TXT', 'One indicator per line for firewall blocklists: Palo Alto External Dynamic List, FortiGate external threat feed, pfBlockerNG, OPNsense aliases (URL table).'],
+  ['Firewall (TXT)', 'One address per line. Works with Palo Alto External Dynamic Lists, FortiGate threat feeds, pfBlockerNG and OPNsense URL tables.'],
+  ['SIEM (CSV)', 'Use as a Splunk lookup, an Elastic enrich policy or a Sentinel watchlist. Values are live addresses: import them, don’t click them.'],
+  ['OpenCTI (STIX 2.1)', 'Go to Data, then Import, and upload the bundle. Or point the STIX file import at the web address.'],
+  ['MISP', 'Go to Sync Actions, then Feeds, and add a feed of type “MISP Feed” with the address of the misp/ folder. For one event, import the MISP JSON.'],
 ];
 
-function curlExample(url) {
-  return `curl -s '${url.replace(/'/g, '%27')}'`;
+// Files that cover a single operator or event. Useful, but not what most people come for.
+const PER_ITEM = /^api\/|^(?:stix\/clusters|misp)\/[^/]*(?:c-|[0-9a-f]{8}-)[^/]*\.json$/;
+
+function filesSection(feeds) {
+  if (!feeds || !feeds.files.length) {
+    return section('Downloads', h('p', { class: 'empty' }, 'No downloads are published here yet. They appear after the next export.'));
+  }
+  const each = feeds.files.filter((f) => PER_ITEM.test(f.path));
+  return section('Downloads', [
+    feeds.generated ? h('p', { class: 'sub' }, `Made ${fmtDate(feeds.generated)} UTC.`) : null,
+    list(feeds.files.filter((f) => !PER_ITEM.test(f.path))),
+    each.length ? perItem(each) : null,
+  ]);
+}
+
+/** There can be a thousand of these, so the list is only built when someone opens it. */
+function perItem(files) {
+  const el = h('details', null, h('summary', null, `${count(files.length, 'smaller file')}, each for one operator, contract or event`));
+  el.addEventListener('toggle', () => { if (el.open && el.children.length === 1) el.append(list(files)); });
+  return el;
+}
+
+function list(files) {
+  return h('ul', { class: 'files' }, files.map((f) => h('li', null,
+      h('div', null,
+        f.href ? h('a', { href: f.href, download: '' }, sanitize(f.path)) : h('span', { class: 'mono' }, sanitize(f.path)),
+        f.description ? h('p', null, sanitize(f.description)) : null,
+        f.sha256 ? h('details', null, h('summary', null, 'Check the file (SHA-256)'),
+          h('p', { class: 'mono' }, f.sha256), copyButton(f.sha256, 'the SHA-256', 'Copy SHA-256')) : null),
+      h('span', { class: 'faint' }, [sanitize(f.format), f.size !== null ? fmtBytes(f.size) : ''].filter(Boolean).join(', ')))));
 }
 
 function apiSection(api) {
-  if (!api || !api.endpoints.length) {
-    return panel('JSON API', h('p', { class: 'empty' }, 'No static API published at ./feeds/api/v1/index.json (expected in sample/local mode).'));
-  }
-  const ul = h('ul', { class: 'feed' });
-  for (const e of api.endpoints) {
-    const curl = curlExample(e.url);
-    ul.append(h('li', null,
-      h('div', { class: 'btn-row' },
-        e.href ? h('a', { class: 'mono wrap-any', href: e.href }, sanitize(e.url)) : h('span', { class: 'mono wrap-any' }, sanitize(e.url)),
-        e.template ? h('span', { class: 'pill' }, 'template') : null),
-      h('div', { class: 'meta' },
-        e.count !== null ? h('span', null, `${fmtNum(e.count)} records`) : null,
-        e.description ? h('span', null, sanitize(e.description)) : null),
-      h('div', { class: 'btn-row' },
-        h('code', { class: 'wrap-any faint' }, sanitize(curl)),
-        h('button', { type: 'button', class: 'btn btn-sm btn-ghost', 'aria-label': `Copy curl command for ${e.path}`, onclick: () => copyText(curl, 'curl command') }, 'copy'))));
-  }
-  return panel('JSON API', h('div', null,
-    h('p', { class: 'muted' }, 'Every endpoint returns {schema_version, generated_at, license, count, data:[…]}. Static files: safe to poll, cache-friendly.',
-      api.generated ? ` Generated ${fmtDate(api.generated)}.` : ''),
-    ul));
-}
-
-function filesSection(feeds) {
-  if (!feeds) {
-    return panel('Download feeds', h('div', null,
-      h('p', { class: 'empty' }, 'No feeds published yet: ./feeds/index.json is not available on this deployment.'),
-      h('p', { class: 'muted' }, 'Feeds are produced by the exporter step of the hunt pipeline and appear here automatically once published.')));
-  }
-  if (!feeds.files.length) return panel('Download feeds', h('p', { class: 'empty' }, 'The feed index is empty.'));
-  const ul = h('ul', { class: 'feed' });
-  for (const f of feeds.files) {
-    ul.append(h('li', null,
-      h('div', { class: 'btn-row' },
-        h('span', { class: 'pill' }, sanitize(f.format || '?')),
-        f.href ? h('a', { href: f.href, download: '' }, sanitize(f.path)) : h('span', { class: 'mono' }, sanitize(f.path))),
-      f.description ? h('div', null, sanitize(f.description)) : null,
-      h('div', { class: 'meta' },
-        f.size !== null ? h('span', null, fmtBytes(f.size)) : null,
-        f.sha256 ? h('span', { class: 'mono wrap-any', title: 'SHA-256' }, `sha256 ${f.sha256}`) : null,
-        f.sha256 ? h('button', { type: 'button', class: 'btn btn-sm btn-ghost', onclick: () => copyText(f.sha256, 'sha256') }, 'copy hash') : null)));
-  }
-  return panel('Download feeds', h('div', null,
-    feeds.generated ? h('p', { class: 'muted' }, `Generated ${fmtDate(feeds.generated)}.`) : null, ul));
+  if (!api || !api.endpoints.length) return section('JSON API', h('p', { class: 'empty' }, 'The JSON API is not published here. It is part of the public site.'));
+  return section('JSON API', [
+    h('p', { class: 'sub' }, 'Plain files you can poll, with no key and no limit from us. Each one returns the records in “data”, with a count and the time it was made.'),
+    h('ul', { class: 'files' }, api.endpoints.map((e) => {
+      const curl = `curl -s '${e.url.replace(/'/g, '%27')}'`;
+      return h('li', null,
+        h('div', null,
+          e.href ? h('a', { class: 'mono', href: e.href }, sanitize(e.path)) : h('span', { class: 'mono' }, sanitize(e.path)),
+          e.description ? h('p', null, sanitize(e.description)) : null,
+          e.template ? h('p', { class: 'faint' }, 'Replace the part in brackets.') : null),
+        h('span', { class: 'states' }, e.count !== null ? h('span', { class: 'faint' }, count(e.count, 'record')) : null,
+          copyButton(curl, `the curl command for ${e.path}`, 'Copy curl', 'btn btn-quiet')));
+    })),
+  ]);
 }
 
 export function renderFeeds() {
-  const body = h('div', null, h('p', { class: 'loading' }, 'Looking for published feeds…'));
-  const page = h('div', null,
-    pageHead({ title: 'Feeds', sub: 'Machine-readable exports of the current dataset (TLP:CLEAR). Indicators are raw in these files: do not open them in a browser that may auto-link.' }),
-    body);
+  const body = h('div', null, h('p', { class: 'loading' }, 'Looking for downloads…'));
   Promise.all([loadFeeds(), loadApiIndex()]).then(([feeds, api]) => {
-    const published = !!(feeds || api);
-    body.replaceChildren(
-      h('div', { class: 'grid grid-2' },
-        filesSection(feeds),
-        panel('Subscribe', h('div', null,
-          published
-            ? h('p', null, h('a', { href: './feeds/atom.xml', type: 'application/atom+xml' }, 'Atom feed of new rotations'), ' (works in any RSS/Atom reader).')
-            : h('p', { class: 'empty' }, 'The Atom feed (./feeds/atom.xml) is published together with the other feeds.'),
-          h('h3', { class: 'section' }, 'Usage notes'),
-          h('dl', { class: 'kv section' }, NOTES.flatMap(([k, v]) => [h('dt', null, k), h('dd', null, v)]))))),
-      h('div', { class: 'section' }, apiSection(api)));
+    body.replaceChildren(split([filesSection(feeds), apiSection(api)], [
+      h('h2', null, 'Get told about changes'),
+      feeds || api ? h('p', null, h('a', { href: './feeds/atom.xml', type: 'application/atom+xml' }, 'Follow the Atom feed'), ' in any RSS reader.')
+        : h('p', null, 'An Atom feed is published together with the downloads.'),
+      h('h2', null, 'Where to put the files'), kv(NOTES),
+    ]));
   });
-  return page;
+  return h('div', { class: 'page' },
+    pageHead({ title: 'Feeds', sub: 'All our data as files for your own tools. These files hold live addresses, so don’t open them in a program that turns text into links.' }),
+    body);
 }

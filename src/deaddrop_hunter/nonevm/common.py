@@ -6,6 +6,8 @@ import hashlib
 import re
 from datetime import UTC, datetime
 
+from ..store import redact
+
 DEFAULT_MAX_TXS = 200
 
 _B58 = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
@@ -76,6 +78,10 @@ def normalize_aptos_address(a: str) -> str:
     return "0x" + a.rjust(64, "0")
 
 
+def _masked(text: str | None) -> str | None:
+    return None if text is None else redact(text.encode("utf-8", "surrogatepass")).decode("utf-8", "surrogatepass")
+
+
 def make_event(*, chain: str, block, timestamp: str | None, tx_hash: str | None, contract: str,
                sender: str | None, selector: str | None, hunt_id: str, new_raw: str | None,
                new_decoded: str | None, decoder: str) -> dict:
@@ -90,9 +96,9 @@ def make_event(*, chain: str, block, timestamp: str | None, tx_hash: str | None,
         "selector": selector,
         "hunt_id": hunt_id,
         "old_raw": None,
-        "new_raw": new_raw,
+        "new_raw": _masked(new_raw),
         "old_decoded": None,
-        "new_decoded": new_decoded,
+        "new_decoded": _masked(new_decoded),
         "decoder": decoder,
     }
 

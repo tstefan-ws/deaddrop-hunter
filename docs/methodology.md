@@ -165,7 +165,7 @@ and never updated.
 
 ## 6b. What the data claims, and what it does not
 
-Three honesty markers keep a lead from reading like a finding:
+Four honesty markers keep a lead from reading like a finding:
 
 - **`evidence: candidate`** on a contract means a watched operator deployed or called it and
   nothing has been decoded from it. It may be the operator's next dead drop or an unrelated
@@ -173,8 +173,32 @@ Three honesty markers keep a lead from reading like a finding:
 - **`dual_use: true`** on an indicator means the value is genuinely in the config but is shared
   public infrastructure, such as a mining pool. Blocking it causes collateral damage, so it is
   published as context and withheld from the blocklists.
+- **`mention_only: true`** on an indicator means it was only ever named in an ordinary sentence,
+  such as a greeting or an announcement. A dead drop is read by a program, so it holds the bare
+  address or a config. The contract stays `evidence: candidate`, and the site stays in the feeds
+  for a person to review but out of the blocklists. An operator could hide an address in a
+  sentence on purpose, which is why it is marked rather than dropped.
 - **`confidence`** follows the evidence, not the type: 90 for a decoded dead drop, 85 for its
   operator wallet, 55 for a candidate account.
+
+## 6c. Expanding from a confirmed operator
+
+`deployment-search` answers "what else has this wallet put on-chain?". The address of a contract
+is `keccak(rlp([deployer, nonce]))[12:]`, so the wallet's transaction count is enough to name
+every contract it could have created. Each address is checked for code, on every configured EVM
+chain, because one key controls the same wallet address on all of them.
+
+- **Seeds** are wallets behind a decoded and classified value, plus `watch_wallets`. A wallet
+  whose only indicators are shared services does not qualify.
+- **It cannot spread**: everything found belongs to the seed wallet itself. Funders and
+  counterparties are a different, weaker kind of link and are not followed.
+- **What is kept**: indicators, configs, scripts, commands and opaque blobs. Labels such as
+  `test` are dropped, and a silent contract is kept only when it is built from a confirmed template.
+- **Dates** come from historical state (binary search for the block where the nonce was used). On
+  chains whose free endpoints keep no history the contract has no date and a `probe:` id.
+  `read_at` on the event says when the value was read: it is the present value, not the one at birth.
+- **Known misses**: contracts created through a factory, and transactions older than the newest
+  `max_nonces` of a busy wallet. The run output reports how many were skipped.
 
 ## 7. Validation
 

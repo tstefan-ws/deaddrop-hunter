@@ -6,6 +6,34 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- `deployment-search` hunt (`kind = "deploy"`): lists everything a confirmed operator deployed on
+  every configured EVM chain, using only free RPC calls.
+- Ethereum Sepolia as a chain, used by the deployment search.
+- IOCs page with links to the public export files and a command to fetch them.
+- Overview page with key figures, operators by severity and changes over time.
+- `mention_only` on every IOC: a website that is only named in an ordinary sentence. It is marked
+  "Needs review", stays out of the TXT blocklists, and its contract no longer counts as confirmed.
+  Adds a last column to `iocs.csv` and a `mention-only` label in STIX and MISP.
+- Scan status page, and names for operators that public reports have identified.
+
+### Changed
+- Redesigned dashboard: new layout, fonts and wording, light and dark colours, phone layout.
+- The operator graph reads left to right, from wallets to contracts to addresses. Contracts with the
+  same connections fold into one card, so large operators can be drawn too.
+- Property accesses in JavaScript payloads are no longer read as domains.
+- Telegram, Blockscout and DexScreener hosts are marked `dual_use`, so they stay out of blocklists.
+- Telegram bot tokens found in contracts are masked before anything is stored or published.
+- TXT blocklists leave out private, loopback and cloud-metadata addresses, malformed URLs, public RPC
+  endpoints and other shared services, whatever the stored data says. The header line that counts
+  them now reads "shared or harmless entries withheld".
+- `.beer` domains are extracted as indicators; `test.com` and `.invalid` hosts are not.
+- Arbitrum uses the official RPC first; the previous gateway now requires a key.
+
+### Fixed
+- The dashboard dropped the `evidence`, `new` and `dual_use` fields when loading, so unconfirmed,
+  new and shared entries were never labelled.
+
 ## [0.1.0] - 2026-10-19
 
 Initial public release.

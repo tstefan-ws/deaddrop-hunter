@@ -23,6 +23,7 @@ READ_ONLY_METHODS = frozenset({
     "eth_getBlockByNumber",
     "eth_getCode",
     "eth_getStorageAt",
+    "eth_getTransactionCount",
     "eth_call",
     "eth_chainId",
 })

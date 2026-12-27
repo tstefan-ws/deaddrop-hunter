@@ -98,7 +98,7 @@ BENIGN_DOMAINS = (
     "microsoft.com", "windows.com", "windowsupdate.com", "live.com", "office.com", "azure.com",
     "google.com", "googleapis.com", "gstatic.com", "cloudflare.com", "github.com", "githubusercontent.com",
     "apple.com", "amazon.com", "amazonaws.com", "mozilla.org", "w3.org", "schema.org", "example.com",
-    "example.org", "example.net", "localhost",
+    "example.org", "example.net", "localhost", "test.com", "invalid",
 )
 
 # File extensions that the domain regex would otherwise accept as TLDs.
@@ -112,7 +112,7 @@ FILE_EXTS = frozenset({
 # Generic/sponsored TLDs accepted (plus every 2-letter ccTLD not in FILE_EXTS).
 GTLDS = frozenset("""
 com net org info biz name pro aero coop museum mobi asia tel travel jobs cat int edu gov mil arpa
-xyz top site online store tech space website fun icu club live life shop app dev io ai cloud host
+beer xyz top site online store tech space website fun icu club live life shop app dev io ai cloud host
 link click press pw cc tk ml ga cf gq su ru work today world news one vip win bid loan men date
 download racing review stream trade party science cricket accountant faith webcam rest bar best
 monster cyou buzz sbs cfd lol quest beauty hair makeup skin homes autos boats yachts motorcycles
@@ -188,6 +188,11 @@ DUAL_USE_DOMAINS = (
     # the occasional payload links. Reported, never blocked.
     "ipfs.io", "filebase.io", "pinata.cloud", "nftstorage.link", "arweave.net", "w3s.link",
     "dweb.link", "cf-ipfs.com", "infura-ipfs.io", "fleek.co",
+    # Services operators borrow but do not own: chat APIs used to exfiltrate, block explorers,
+    # token-image CDNs.
+    "telegram.org", "t.me", "blockscout.com", "dexscreener.com",
+    # Public RPC endpoints, and Swiss Post, whose crypto stamps keep their artwork address on-chain.
+    "publicnode.com", "bnbchain.org", "defibit.io", "ninicoin.io", "post.ch",
     # Decentralised network node registries announce their own endpoints on-chain, by the
     # thousand. Real hosts, published deliberately, nothing to act on.
     "streamr-nodes.xyz", "streamr.network", "pokt.network", "lavanet.xyz", "drpc.org",
@@ -211,6 +216,24 @@ def is_dual_use(ioc_type: str, value: str) -> bool:
     host = value.lower() if ioc_type == "domain" else url_host(value)
     host = host.split(":", 1)[0].strip(".")
     return any(host == d or host.endswith("." + d) for d in DUAL_USE_DOMAINS)
+
+
+def is_blockable(ioc_type: str, value: str) -> bool:
+    """False for values no blocklist should carry, whatever the stored data says about them.
+
+    Test contracts hold loopback and cloud-metadata addresses, and some values are templates or
+    several URLs run together. Blocking those breaks things for the subscriber or does nothing.
+    """
+    if is_dual_use(ioc_type, value):
+        return False
+    if ioc_type in ("ipv4", "ipv6"):
+        return valid_public_ip(value)
+    if ioc_type == "url" and (value.count("://") != 1 or any(c in value for c in "{}<> ")):
+        return False
+    host = url_host(value) if ioc_type == "url" else value.lower()
+    if ioc_type == "url" and re.fullmatch(r"[\d.]+(?::\d+)?", host):
+        return valid_public_ip(host.split(":", 1)[0])
+    return not is_benign_domain(host.split(":", 1)[0])
 
 
 def is_benign_domain(d: str) -> bool:
@@ -297,6 +320,22 @@ def _split_host_port(s: str) -> tuple[str, int | None]:
     return s, None
 
 
+_SCRIPT_MARKS = re.compile(
+    r"\b(window|document|function|eval|atob|jQuery|addEventListener|innerHTML)\b|=>", re.I)
+_COMMAND = re.compile(
+    r"\b(?:powershell|pwsh|cmd|mshta|rundll32|curl|wget|irm|iex)\b|\.(?:exe|dll|ps1|bat)\b", re.I)
+
+
+def looks_like_script(text: str) -> bool:
+    """JavaScript rather than a pointer or a config: two different script words and a statement."""
+    return ";" in text and len({m.group(0).lower() for m in _SCRIPT_MARKS.finditer(text)}) >= 2
+
+
+def looks_like_command(text: str) -> bool:
+    """A command line or a program name, which operators also keep on-chain."""
+    return bool(_COMMAND.search(text))
+
+
 def extract_text(text: str) -> list[Ioc]:
     """Regex IOC extraction from free text."""
     out: list[Ioc] = []
@@ -330,7 +369,8 @@ def extract_text(text: str) -> list[Ioc]:
             continue
         if valid_public_ip(cand):
             out.append(Ioc("ipv6", str(ip), None, CONF["text-ip"]))
-    for m in _DOMAIN_RE.finditer(text):
+    # In code, `a.top` and `document.body.me` are property accesses, not hosts: only URLs count.
+    for m in () if looks_like_script(text) else _DOMAIN_RE.finditer(text):
         if in_url(m.start()):
             continue
         d = m.group(1).lower()
@@ -411,6 +451,36 @@ def extract_iocs(text: str | None) -> list[Ioc]:
         else:
             out.extend(extract_text(text))
     return dedupe(out)
+
+
+_WORD = re.compile(r"[^\W\d_]{2,20}(?:['\u2019-][^\W\d_]{1,20})*")
+# Words that label a setting. "host evil.example key abc" is a config, not a sentence.
+_SETTING_WORDS = frozenset({
+    "host", "server", "port", "key", "user", "login", "pass", "password", "token", "pool", "wallet",
+    "url", "id", "proxy", "gate", "panel", "backup", "domain", "ip",
+})
+
+
+def is_mention(text: str | None) -> bool:
+    """An ordinary sentence that names a website ("gm onchain - example.org"), not a pointer to one.
+
+    People sign contracts, greet and announce projects on-chain, and the site they name is not an
+    indicator. A dead drop is read by a program, so it holds the bare address or a config. Anything
+    that could be one counts as one: JSON, scripts, commands, an IP address, a port, a setting name.
+    """
+    if not text or parse_json(text) is not None or looks_like_script(text) or looks_like_command(text):
+        return False
+    found = extract_iocs(text)
+    if not any(i.type in ("domain", "url") for i in found):
+        return False
+    if any(i.type not in ("domain", "url") or i.port is not None for i in found):
+        return False
+    tokens = _DOMAIN_RE.sub(" ", _URL_RE.sub(" ", text)).split()
+    tokens = [t for t in (t.strip(".,;:!?()[]\"'\u2018\u2019\u201c\u201d-\u2013\u2014|") for t in tokens) if t]
+    words = [t for t in tokens if _WORD.fullmatch(t)]
+    if any(w.lower() in _SETTING_WORDS for w in words):
+        return False
+    return len(words) >= 2 and len(words) * 2 > len(tokens)
 
 
 def classify(text: str | None) -> FamilyRule:

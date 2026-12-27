@@ -294,7 +294,8 @@ class _Builder:
                 f"currently {'served' if ioc.get('current') else 'no longer served'} by the contract."
             )
             labels = sorted({x for x in (family, ioc.get("chain"), PROJECT_NAME,
-                                         "dual-use" if ioc.get("dual_use") else None) if x})
+                                         "dual-use" if ioc.get("dual_use") else None,
+                                         "mention-only" if ioc.get("mention_only") else None) if x})
             props = {
                 "name": host_with_port(ioc),
                 "description": desc,

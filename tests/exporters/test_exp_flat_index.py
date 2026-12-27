@@ -90,7 +90,7 @@ def test_csv(exported, fixture_data):
     rows = list(csv.DictReader(io.StringIO((out / "csv" / "iocs.csv").read_text(encoding="utf-8"))))
     assert list(rows[0].keys()) == [
         "type", "value", "port", "family", "cluster_id", "chain",
-        "first_seen", "last_seen", "current", "confidence", "dual_use", "contracts",
+        "first_seen", "last_seen", "current", "confidence", "dual_use", "contracts", "mention_only",
     ]
     assert len(rows) == len(fixture_data["iocs"])
     ip = next(r for r in rows if r["value"] == "78.40.198.61")
@@ -114,12 +114,12 @@ def test_txt_blocklists(exported):
         assert any("LICENSE" in line for line in lines if line.startswith("#"))
         return [line for line in lines if line and not line.startswith("#")]
 
-    assert entries("ipv4.txt") == ["144.31.108.193", "203.0.113.50", "78.40.198.61"]
+    # 203.0.113.50 is a reserved documentation address: nobody should block it.
+    assert entries("ipv4.txt") == ["144.31.108.193", "78.40.198.61"]
     assert "185.10.68.110" not in entries("ipv4.txt")  # not current
-    assert entries("domains.txt") == [
-        "dead-drop-fixture.example", "pool.hashvault.pro", "xmr-eu1.nanopool.org",
-    ]
-    assert entries("urls.txt") == ["http://203.0.113.50/wall", "https://144.31.108.193/gate.php"]
+    # Public mining pools are shared services, withheld even when the stored data misses the flag.
+    assert entries("domains.txt") == ["dead-drop-fixture.example"]
+    assert entries("urls.txt") == ["https://144.31.108.193/gate.php"]
 
 
 @pytest.mark.parametrize(
@@ -169,5 +169,30 @@ def test_dual_use_is_withheld_from_blocklists(tmp_path, data_dir):
     run_exports(src, out, ["csv", "txt"])
     domains = (out / "txt" / "domains.txt").read_text()
     assert "nanopool.org" not in domains
-    assert f"# dual-use entries withheld (see csv/iocs.csv): {len(pools)}" in domains
+    # The other public pool in the fixture, pool.hashvault.pro, is withheld as well.
+    assert f"# shared or harmless entries withheld (see csv/iocs.csv): {len(pools) + 1}" in domains
     assert "nanopool.org" in (out / "csv" / "iocs.csv").read_text()
+
+
+def test_blocklists_never_hold_what_nobody_should_block(tmp_path, data_dir):
+    """Loopback, cloud metadata, malformed values and shared services stay out, even in older data."""
+    src = tmp_path / "data"
+    shutil.copytree(data_dir, src)
+    iocs = json.loads((src / "iocs.json").read_text(encoding="utf-8"))
+    sample = next(i for i in iocs if i["type"] == "url")
+    bad = [
+        "http://127.0.0.1:6379/", "http://169.254.169.254/latest/meta-data/", "http://10.0.0.5/x", "http://localhost/a",
+        "https://bsc-rpc.publicnode.com;https://bsc-dataseed.bnbchain.org", "https://media.post.ch/nft/{id",
+        "https://cdn.dexscreener.com/cms/images/a",
+    ]
+    good = "http://8.8.4.4:8080/gate"
+    iocs += [{**sample, "value": v, "current": True, "dual_use": False} for v in [*bad, good]]
+    iocs += [{**sample, "type": "ipv4", "value": "127.0.0.1", "current": True, "dual_use": False},
+             {**sample, "type": "domain", "value": "media.post.ch", "current": True, "dual_use": False}]
+    (src / "iocs.json").write_text(json.dumps(iocs), encoding="utf-8")
+    out = tmp_path / "out"
+    run_exports(src, out, ["txt"])
+    text = "".join((out / "txt" / n).read_text(encoding="utf-8") for n in ("urls.txt", "ipv4.txt", "domains.txt"))
+    lines = {line for line in text.splitlines() if not line.startswith("#")}
+    assert good in lines
+    assert not lines & {*bad, "127.0.0.1", "media.post.ch"}

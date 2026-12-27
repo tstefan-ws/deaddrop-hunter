@@ -11,7 +11,7 @@ from collections.abc import Iterable
 from datetime import timedelta
 
 from . import __version__
-from .classify import FAMILY_BY_SLUG, UNKNOWN, Ioc, classify, extract_iocs, is_dual_use
+from .classify import FAMILY_BY_SLUG, UNKNOWN, Ioc, classify, extract_iocs, is_dual_use, is_mention
 from .config import Config
 from .decoders import decode_value, raw_bytes
 from .store import parse_iso
@@ -181,6 +181,13 @@ def build(
             ioc_cache[text] = extract_iocs(text)
         return ioc_cache[text]
 
+    mention_cache: dict[str, bool] = {}
+
+    def mention(text: str) -> bool:
+        if text not in mention_cache:
+            mention_cache[text] = is_mention(text)
+        return mention_cache[text]
+
     # --- group by contract -------------------------------------------------------------------
     by_contract: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for e in events:
@@ -232,12 +239,13 @@ def build(
     agg: dict[tuple, dict] = {}
 
     def touch(ioc: Ioc, chain: str, contract: str, ts: str | None, ev_id: tuple | None, family: str,
-              cluster: str | None) -> None:
+              cluster: str | None, mentioned: bool = False) -> None:
         a = agg.setdefault(ioc.key, {
             "ioc": ioc, "contracts": set(), "ts": [], "events": set(), "conf": 0,
-            "families": Counter(), "clusters": Counter(), "chains": Counter(),
+            "families": Counter(), "clusters": Counter(), "chains": Counter(), "mention_only": True,
         })
         a["contracts"].add(contract)
+        a["mention_only"] = a["mention_only"] and mentioned
         a["ts"].append(ts)
         if ev_id is not None:
             a["events"].add(ev_id)
@@ -253,10 +261,11 @@ def build(
         for e in info["events"]:
             ev_id = (e["chain"], e["tx_hash"], e["contract"], e.get("new_raw") or "")
             for side in ("old_decoded", "new_decoded"):
-                for ioc in iocs_of(e.get(side)):
+                text = e.get(side)
+                for ioc in iocs_of(text):
                     if ioc.type == "evm-wallet" and ioc.value in known_contracts:
                         ioc = Ioc("evm-contract", ioc.value, None, ioc.confidence)
-                    touch(ioc, chain, addr, e.get("timestamp"), ev_id, fam, cid)
+                    touch(ioc, chain, addr, e.get("timestamp"), ev_id, fam, cid, mention(text))
 
     current_keys: set[tuple] = set()
     for info in contract_info.values():
@@ -268,9 +277,10 @@ def build(
     # Contracts and operator wallets are IOCs themselves. A contract we have never decoded a
     # value from is only a candidate: a watched operator touched it, nothing more. It is still
     # reported, at a confidence that says so, so it never looks as solid as a decoded dead drop.
+    # The same goes for one that only ever held a sentence naming a website.
     def has_decoded(info: dict) -> bool:
-        return any(e.get("new_decoded") is not None or e.get("old_decoded") is not None
-                   for e in info["events"])
+        return any(e.get(side) is not None and not mention(e[side])
+                   for e in info["events"] for side in ("new_decoded", "old_decoded"))
 
     decoded_operators = {w for info in contract_info.values() if has_decoded(info)
                          for w in info["operators"]}
@@ -326,6 +336,7 @@ def build(
             "new": is_new(_i_disc),
             "confidence": a["conf"],
             "dual_use": is_dual_use(ioc.type, ioc.value),
+            "mention_only": a["mention_only"],
             "enrichment": enrichment_by_key.get(key, {}),
         })
 

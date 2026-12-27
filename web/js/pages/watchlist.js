@@ -1,9 +1,9 @@
 import { h } from '../dom.js';
-import { sanitize, timeEl, chainLabel } from '../fmt.js';
+import { timeEl, chainLabel, sanitize } from '../fmt.js';
 import { key, walletEvents, maxBlock } from '../data.js';
 import { watchlist } from '../store.js';
 import { diffValues, diffSummary } from '../diff.js';
-import { pageHead, panel, statusPill, clusterPill, contractLink, walletLink, starButton, watchedPill } from '../ui.js';
+import { pageHead, count, statusPill, clusterPill, contractLink, walletLink, watchButton, roleName } from '../ui.js';
 
 function itemEvents(d, it) {
   if (it.kind === 'contract') return d.eventsByContract.get(key(it.chain, it.address)) || [];
@@ -21,37 +21,34 @@ export function renderWatchlist(ctx) {
   const items = watchlist.all();
   const head = pageHead({
     title: 'Watchlist',
-    sub: 'Your starred contracts and wallets, stored only in this browser. Opening an item marks its rotations as seen.',
-    actions: items.length ? [h('button', {
+    sub: 'Contracts and wallets you follow. The list is stored only in this browser.',
+    actions: items.length ? h('button', {
       type: 'button', class: 'btn',
       onclick: () => { items.forEach((it) => watchlist.markSeen(it.kind, it.chain, it.address, maxBlock(itemEvents(d, it)))); ctx.rerender(); },
-    }, 'Mark all as seen')] : null,
+    }, 'Mark all as seen') : null,
   });
   if (!items.length) {
-    return h('div', null, head, panel('Nothing starred yet', h('p', { class: 'empty' },
-      'Use ☆ on any contract or wallet (', h('a', { href: '#/contracts' }, 'contracts'), ', ', h('a', { href: '#/wallets' }, 'wallets'), ') to track it here.')));
+    return h('div', { class: 'page' }, head, h('p', { class: 'statement' },
+      'You are not watching anything yet. Open a ', h('a', { href: '#/contracts' }, 'contract'), ' or a ', h('a', { href: '#/wallets' }, 'wallet'),
+      ' and choose Watch. This page then shows what changed since your last visit.'));
   }
-  const cards = items.map((it) => {
-    const fresh = newSince(d, it);
+  const list = items.map((it) => [it, newSince(d, it)]).sort((a, b) => b[1].length - a[1].length).map(([it, fresh]) => {
     const evs = itemEvents(d, it);
     const c = it.kind === 'contract' ? d.contractByKey.get(key(it.chain, it.address)) : null;
     const w = it.kind === 'wallet' ? d.walletByKey.get(key(it.chain, it.address)) : null;
-    const missing = !c && !w;
-    return h('div', { class: 'card' },
-      h('div', { class: 'card-head' },
-        h('span', { class: 'id' }, `${it.kind} · ${chainLabel(it.chain)}`),
-        h('span', { class: 'btn-row' },
-          fresh.length ? h('span', { class: 'pill pill-new' }, `${fresh.length} new rotation${fresh.length > 1 ? 's' : ''}`) : h('span', { class: 'pill' }, 'no changes'),
-          starButton(d, it.kind, it.chain, it.address, ctx.rerender))),
-      h('div', { class: 'wrap-any' }, it.kind === 'contract' ? contractLink(it.chain, it.address, true) : walletLink(d, it.chain, it.address, true)),
-      missing ? h('p', { class: 'empty' }, 'No longer present in the dataset.') : h('div', { class: 'card-stats' },
-        c ? statusPill(c.status) : h('span', { class: 'pill' }, sanitize(w.role)),
-        w && w.watched ? watchedPill() : null,
-        clusterPill(d, (c || w).cluster_id),
-        h('span', null, `${evs.length} rotations`),
-        evs[0] ? h('span', null, 'last ', timeEl(evs[0].timestamp, false)) : null),
-      fresh.length ? h('div', null, fresh.slice(0, 3).map((e) => h('div', null, h('span', { class: 'faint' }, timeEl(e.timestamp), ' '), diffSummary(diffValues(e.old_decoded, e.new_decoded), 2)))) : null,
-      h('div', { class: 'faint' }, 'starred ', timeEl(it.added, false)));
+    return h('li', null,
+      h('div', { class: 'watch-main' },
+        h('h2', null, it.kind === 'contract' ? contractLink(it.chain, it.address, true) : walletLink(d, it.chain, it.address, true)),
+        c || w ? h('p', { class: 'meta' },
+          h('span', null, `${it.kind === 'contract' ? 'Contract' : 'Wallet'} on ${chainLabel(it.chain)}`),
+          c ? statusPill(c.status) : h('span', null, roleName(w.role)),
+          clusterPill(d, (c || w).cluster_id),
+          evs[0] ? h('span', null, 'Last change ', timeEl(evs[0].timestamp)) : null)
+          : h('p', { class: 'empty' }, `${sanitize(it.address)} is no longer in our data.`),
+        fresh.length ? h('ul', { class: 'fresh' }, fresh.slice(0, 3).map((e) => h('li', null, timeEl(e.timestamp), diffSummary(diffValues(e.old_decoded, e.new_decoded), 2)))) : null),
+      h('div', { class: 'btn-row' },
+        fresh.length ? h('span', { class: 'tag tag-new' }, count(fresh.length, 'new change')) : h('span', { class: 'faint' }, 'Nothing new'),
+        watchButton(d, it.kind, it.chain, it.address, { onChange: ctx.rerender, short: true })));
   });
-  return h('div', null, head, h('div', { class: 'cards' }, cards));
+  return h('div', { class: 'page' }, head, h('ul', { class: 'watch' }, list));
 }
