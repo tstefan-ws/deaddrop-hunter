@@ -3829,9 +3829,9 @@
       "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
     ],
     "first_seen": "2026-12-13T18:42:52Z",
-    "last_seen": "2026-12-13T18:42:52Z",
-    "times_seen": 1,
-    "current": false,
+    "last_seen": "2026-12-27T09:14:17Z",
+    "times_seen": 2,
+    "current": true,
     "discovered_at": "2026-12-13T18:54:38Z",
     "new": false,
     "confidence": 85,
@@ -18048,8 +18048,8 @@
       "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
     ],
     "first_seen": "2026-10-23T08:09:47Z",
-    "last_seen": "2026-12-25T04:05:10Z",
-    "times_seen": 33,
+    "last_seen": "2026-12-27T09:14:17Z",
+    "times_seen": 34,
     "current": true,
     "discovered_at": "2026-10-23T08:14:21Z",
     "new": false,
@@ -22011,8 +22011,8 @@
       "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
     ],
     "first_seen": "2026-10-23T08:09:47Z",
-    "last_seen": "2026-12-25T04:05:10Z",
-    "times_seen": 33,
+    "last_seen": "2026-12-27T09:14:17Z",
+    "times_seen": 34,
     "current": true,
     "discovered_at": "2026-10-23T08:14:21Z",
     "new": false,
@@ -33925,6 +33925,26 @@
     "current": false,
     "discovered_at": "2026-10-19T20:00:00Z",
     "new": false,
+    "confidence": 85,
+    "dual_use": false,
+    "enrichment": {}
+  },
+  {
+    "type": "url",
+    "value": "https://httpbin.org/anything/ssrf2",
+    "port": null,
+    "family": "c2-url",
+    "cluster_id": "c-098c19b1",
+    "chain": "polygon",
+    "contracts": [
+      "0xb8aa8cabfba7ee3ccb218a9969aef86dff3b9d2d"
+    ],
+    "first_seen": "2026-12-27T09:14:17Z",
+    "last_seen": "2026-12-27T09:14:17Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-27T09:25:42Z",
+    "new": true,
     "confidence": 85,
     "dual_use": false,
     "enrichment": {}
