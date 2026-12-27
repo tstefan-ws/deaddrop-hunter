@@ -46,7 +46,22 @@ rpcs = [
 chain_id = 42161
 block_time_s = 0.25
 explorer = "https://arbiscan.io"
-rpcs = [{ url = "https://arbitrum.gateway.tenderly.co", max_log_span = 400000 }]
+# Since 2026-12-23 the Tenderly gateway answers 429 "use an access key" here, so event sweeps
+# need DDH_RPC_ARBITRUM. The official endpoint still serves blocks, code and calls.
+rpcs = [
+  { url = "https://arb1.arbitrum.io/rpc", max_log_span = 0 },
+  { url = "https://arbitrum.gateway.tenderly.co", max_log_span = 400000 },
+]
+
+# Testnets cost nothing to deploy on, and operators keep real payloads there.
+[chains.ethereum_sepolia]
+chain_id = 11155111
+block_time_s = 12
+explorer = "https://sepolia.etherscan.io"
+rpcs = [
+  { url = "https://sepolia.gateway.tenderly.co", max_log_span = 0 },
+  { url = "https://ethereum-sepolia-rpc.publicnode.com", max_log_span = 0 },
+]
 
 [chains.optimism]
 chain_id = 10
@@ -163,6 +178,15 @@ is a lot to take from a free public endpoint: move this to a keyed RPC or an alw
 before enabling more chains, or source the daily contract list from a chain warehouse instead.
 Set chains = [] to park it."""
 
+# Expands from confirmed operators: computes every address a wallet could have deployed to and
+# checks which hold code, on every chain, with plain RPC calls. See docs/methodology.md 6c.
+[[hunts]]
+id = "deployment-search"
+kind = "deploy"
+chains = ["polygon", "ethereum", "base", "arbitrum", "optimism", "avalanche", "bsc", "bsc_testnet", "ethereum_sepolia"]
+max_nonces = 2000      # busier wallets are read from their newest 2,000 transactions
+max_lookups = 600      # per chain and run, so a pass stays around a minute; the rest continues next run
+
 [[hunts]]
 id = "urlupdated-string-string"
 kind = "event"
@@ -233,6 +257,18 @@ label = "Operator: XMRig config, hashvault pool"
 chain = "polygon"
 address = "0xde275ad38c3352a7cb6b0d3efcbf45900c9716f2"
 label = "Operator: C2 URL rotation"
+
+[[watch_wallets]]
+chain = "polygon"
+address = "0xb0425bf235a2275735c8c5d668aa0273c65970b9"
+label = "Operator: ErrTraffic-linked C2 domain contracts (.beer names)"
+source = "https://blueteam.cool/posts/etherhiding-ecosystem-mapped/"
+
+[[watch_wallets]]
+chain = "polygon"
+address = "0x569c55122f914f45825ad19b2c695726ee47a90e"
+label = "Operator: ErrTraffic-linked C2 domain contracts (same template)"
+source = "https://www.strikeready.com/blog/clickfix-blockchain-c2-windows-macos"
 
 # ===========================================================================
 # Non-EVM seed watch accounts (publicly reported actor dead drops; each has a

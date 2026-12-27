@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from .build import build
-from .collectors import HuntContext, block_watch, event_sweep, selector_sweep, wallet_watch
+from .collectors import HuntContext, block_watch, deploy_search, event_sweep, selector_sweep, wallet_watch
 from .config import NONEVM_TYPES, Chain, Config
 from .providers import ProviderUnavailable
 from .providers.dune import Dune
@@ -106,7 +106,8 @@ def run_hunt(
         return c is None or c.is_evm
 
     jobs: list[tuple[str, str, object]] = [
-        (h.id, ck, h) for h in hunts for ck in h.chains if wanted(ck) and is_evm(ck)
+        (h.id, ck, h) for h in hunts if h.kind != "deploy"
+        for ck in h.chains if wanted(ck) and is_evm(ck)
     ]
     if hunt_ids is None or wallet_watch.HUNT_ID in hunt_ids:
         wchains = sorted({w.chain for w in config.watch_wallets if wanted(w.chain) and is_evm(w.chain)})
@@ -219,6 +220,12 @@ def run_hunt(
         }
         report.ran.append(f"{label} ({len(got)} events, blocks {ranges})")
 
+    for h in hunts:
+        if h.kind == "deploy":
+            for ck in h.chains:
+                if wanted(ck) and is_evm(ck):
+                    new_events += _run_deploy(ctx, h, ck, data["contracts"], cursors, head_of, report, now)
+
     merged, added = merge_events(existing_events, new_events)
     report.added = added
     built = build(merged, config, list(cursors.values()), now=now, existing_iocs=data["iocs"],
@@ -226,6 +233,36 @@ def run_hunt(
     report.paths = write_data(data_dir, built)
     report.counts = built["meta"]["counts"]
     return report
+
+
+def _run_deploy(ctx: HuntContext, hunt, chain_key: str, contracts: list[dict], cursors: dict,
+                head_of, report: HuntReport, now: str) -> list[dict]:
+    """Everything else the confirmed operators deployed on this chain."""
+    label = f"{chain_key}/{hunt.id}"
+    chain = ctx.config.chains.get(chain_key)
+    if chain is None:
+        report.skipped.append(f"{label} (chain not configured)")
+        return []
+    head = head_of(chain)
+    if head is None:
+        report.failed.append(f"{label} (no head block)")
+        return []
+    seeds = deploy_search.seed_wallets(contracts, ctx.config)
+    templates = frozenset(c["code_hash"] for c in contracts
+                          if c.get("code_hash") and c.get("evidence") == "decoded" and c.get("family") != "unknown")
+    state = (cursors.get((chain_key, hunt.id)) or {}).get("wallets") or {}
+    res = deploy_search.collect(ctx, hunt, chain, seeds, head, state, templates=templates, now=now)
+    if seeds and res.errors >= len(seeds):
+        report.failed.append(f"{label} ({res.errors} lookups failed)")
+        return res.events
+    cursors[(chain_key, hunt.id)] = {"chain": chain_key, "hunt_id": hunt.id, "updated_at": now,
+                                     "wallets": res.wallets}
+    if res.skipped:
+        report.skipped.append(f"{label} (older history of {len(res.skipped)} busy wallets: "
+                              f"{sum(res.skipped.values())} transactions)")
+    report.ran.append(f"{label} ({len(res.events)} events, {len(seeds)} wallets, {res.pending} pending, "
+                      f"{res.errors} errors)")
+    return res.events
 
 
 def _run_nonevm(config: Config, chain: Chain, since: dict | None, report: HuntReport,

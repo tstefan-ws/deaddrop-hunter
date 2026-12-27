@@ -49,7 +49,7 @@ class Chain:
 @dataclass(frozen=True)
 class Hunt:
     id: str
-    kind: str  # event | selector | wallet
+    kind: str  # event | selector | block | deploy
     chains: tuple[str, ...]
     signature: str | None = None
     topic0: str | None = None
@@ -60,6 +60,9 @@ class Hunt:
     # Block hunts read every block in the range, so a run is capped to this many blocks
     # and catches up over successive runs rather than claiming blocks it never read.
     max_blocks: int = 0
+    # Deploy hunts: how far back to look in a busy wallet, and address checks per run and chain.
+    max_nonces: int = 0
+    max_lookups: int = 0
 
 
 @dataclass(frozen=True)
@@ -168,6 +171,8 @@ def parse_config(raw: dict, env: Mapping[str, str] | None = None) -> Config:
             reference=h.get("reference"),
             note=h.get("note"),
             max_blocks=int(h.get("max_blocks", 0)),
+            max_nonces=int(h.get("max_nonces", 0)),
+            max_lookups=int(h.get("max_lookups", 0)),
         ))
     wallets = [
         WatchWallet(chain=w["chain"], address=norm_address(w["address"]), label=w.get("label", ""))
