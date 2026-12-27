@@ -1997,11 +1997,12 @@
       "0x41ca783b159618ae23461f6a2727e3ed139f65ea",
       "0x59d74ba918f227d5f3b924485ba5d5f54e5a4739",
       "0xb7c646329fd47fb76bdb452a48bbeac568adfbd4",
-      "0xd13e7eb5356cf396c3d6c5717e9d964de7e59b18"
+      "0xd13e7eb5356cf396c3d6c5717e9d964de7e59b18",
+      "0xee3c2a0cd12ace3de3f3ca91a7a65742fd2ebd65"
     ],
-    "tx_count": 6,
+    "tx_count": 7,
     "first_seen": "2026-12-09T05:23:57Z",
-    "last_seen": "2026-12-25T05:36:02Z",
+    "last_seen": "2026-12-27T07:21:31Z",
     "watched": false,
     "funded_by": []
   },

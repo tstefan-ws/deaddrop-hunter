@@ -11239,7 +11239,7 @@
     "status": "active",
     "code_hash": "f025a0bcf801dded",
     "discovered_at": "2026-12-24T07:13:00Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
@@ -13765,7 +13765,7 @@
     "status": "active",
     "code_hash": "d5ca96299235184f",
     "discovered_at": "2026-12-24T07:13:00Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
@@ -18669,6 +18669,33 @@
     "new": false,
     "evidence": "candidate",
     "latest_value_raw": "0x777777777777aec03fd955926dbf81597e66834c0000000000000000000000000000b578000000000000000000000000000000010000006b031dcd000000000000a453ddf5cb032e12bf58247930a0c7d7bd7b3f28b954de82eec36ddee3b55230544379fa5658acd841157574e7a8eb3a3c55322abacef3866725e90c2cb140f61c",
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xee3c2a0cd12ace3de3f3ca91a7a65742fd2ebd65",
+    "cluster_id": "c-37d92914",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x37d92914dc50363b203ef4fbbd2e5787d381aba2"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-27T07:21:31Z",
+    "last_seen": "2026-12-27T07:21:31Z",
+    "status": "active",
+    "code_hash": "672dfaeb9f1dc0c5",
+    "discovered_at": "2026-12-27T07:28:51Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
     "latest_value_decoded": null,
     "tags": [
       "config-on-chain"
