@@ -14669,6 +14669,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x1928b91b076ec26f34591bd042c661a56ff2f5f6",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-06-01T04:12:09Z",
+    "last_seen": "2026-06-01T04:12:09Z",
+    "status": "dormant",
+    "code_hash": "09b8b4ac2f9d1509",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://claufancdn.beer",
+    "latest_value_decoded": "https://claufancdn.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x19fb434885474976d987889e0a947eb42e52f8af",
     "cluster_id": "c-b9cbef34",
     "family": "unknown",
@@ -16608,6 +16637,64 @@
   },
   {
     "chain": "polygon",
+    "address": "0x374854889e9a51d001da4387667b8546f079befb",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-04-06T16:09:05Z",
+    "last_seen": "2026-04-06T16:09:05Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://ghdnsserverns.beer",
+    "latest_value_decoded": "https://ghdnsserverns.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x3801f0f5a2ac32bb02e8097200860aa38af9d240",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-05-14T13:17:19Z",
+    "last_seen": "2026-05-14T13:17:19Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://sr-hostes-js.beer",
+    "latest_value_decoded": "https://sr-hostes-js.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x38aa2e57bc5d99af8245e592031e74c2f0724535",
     "cluster_id": "c-b0425bf2",
     "family": "unknown",
@@ -16852,6 +16939,35 @@
     "latest_value_raw": null,
     "latest_value_decoded": null,
     "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x3ca6d781f020688d1973f9d54a430c580e9d020c",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-06-01T11:42:42Z",
+    "last_seen": "2026-06-01T11:42:42Z",
+    "status": "dormant",
+    "code_hash": "09b8b4ac2f9d1509",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://srtydnnc.beer",
+    "latest_value_decoded": "https://srtydnnc.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
       "config-on-chain"
     ]
   },
@@ -17541,6 +17657,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x4878ffe967db2beedd1f450b29eff3b598ee8cd6",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-06-01T06:08:53Z",
+    "last_seen": "2026-06-01T06:08:53Z",
+    "status": "dormant",
+    "code_hash": "09b8b4ac2f9d1509",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://bhfgtrns-js.beer",
+    "latest_value_decoded": "https://bhfgtrns-js.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x487d0dee1ab88b289c5e56438775cfe2237b83c1",
     "cluster_id": "c-130b5d93",
     "family": "unknown",
@@ -18030,6 +18175,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x5179de5bdf47f76ac855a88ddd13a0c89fdc4b96",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-06-01T06:05:09Z",
+    "last_seen": "2026-06-01T06:05:09Z",
+    "status": "dormant",
+    "code_hash": "09b8b4ac2f9d1509",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://shkcinnc.beer",
+    "latest_value_decoded": "https://shkcinnc.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x51c9d22e25169f7304e1ac07323f27e0aa881730",
     "cluster_id": "c-caf2c54e",
     "family": "c2-url",
@@ -18165,6 +18339,35 @@
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x5263f2bfebe45ebd0a892c732cf6788108fa2672",
+    "cluster_id": "c-e10c929b",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xe10c929bb5712412ef5feedf6dbf257db85be083"
+    ],
+    "selectors": [
+      "0xb68d1809"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-11-13T13:28:30Z",
+    "last_seen": "2026-11-13T13:28:30Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "schneemann.cfd",
+    "latest_value_decoded": "schneemann.cfd",
     "tags": [
       "config-on-chain"
     ]
@@ -18341,6 +18544,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x54a957717a654c5051e65a77e8b3ec4fc2ad67d4",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-06-05T06:18:46Z",
+    "last_seen": "2026-06-05T06:18:46Z",
+    "status": "dormant",
+    "code_hash": "09b8b4ac2f9d1509",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://xdavnode.pro",
+    "latest_value_decoded": "https://xdavnode.pro",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x55b4f951d5ac035c21b170c73c0a930a641b718c",
     "cluster_id": "c-caf2c54e",
     "family": "unknown",
@@ -18502,6 +18734,35 @@
     "latest_value_raw": null,
     "latest_value_decoded": null,
     "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x58001f06484e347df0fe0ca7b2bec92cb015857d",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-06-05T06:23:30Z",
+    "last_seen": "2026-06-05T06:23:30Z",
+    "status": "dormant",
+    "code_hash": "09b8b4ac2f9d1509",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://xdavnode.pro",
+    "latest_value_decoded": "https://xdavnode.pro",
+    "tags": [
+      "c2",
+      "url-rotation",
       "config-on-chain"
     ]
   },
@@ -18843,6 +19104,64 @@
   },
   {
     "chain": "polygon",
+    "address": "0x5b7f9c87773ffc7fabefcbedfe3527bce98c3280",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-05-13T17:02:30Z",
+    "last_seen": "2026-05-13T17:02:30Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://sane-cdn-js.beer",
+    "latest_value_decoded": "https://sane-cdn-js.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x5bc777d1dd5304d51ac41d682c87360dfdab4428",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-05-18T08:03:40Z",
+    "last_seen": "2026-05-18T08:03:40Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://travel-js-ns.beer",
+    "latest_value_decoded": "https://travel-js-ns.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x5bdfdbd4c1970c719e3c13bd3fd53a557db3be66",
     "cluster_id": "c-b0425bf2",
     "family": "unknown",
@@ -19158,6 +19477,64 @@
   },
   {
     "chain": "polygon",
+    "address": "0x6281eab3a454102fd882de9d3b0195bd077c036d",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-04-09T14:52:27Z",
+    "last_seen": "2026-04-09T14:52:27Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://chicago-bbq.com",
+    "latest_value_decoded": "https://chicago-bbq.com",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x6351c18200bc32e5516516256fc67dd9108d7ddc",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-06-03T00:21:01Z",
+    "last_seen": "2026-06-03T00:21:01Z",
+    "status": "dormant",
+    "code_hash": "09b8b4ac2f9d1509",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://hasmeverdcdn.beer",
+    "latest_value_decoded": "https://hasmeverdcdn.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x6405f41d02ec9b13bb63570fff11a906961e2bfc",
     "cluster_id": "c-de2f7044",
     "family": "unknown",
@@ -19465,6 +19842,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x678028f4af9422cea3484f334ee96a570588cb3f",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-05-13T16:22:38Z",
+    "last_seen": "2026-05-13T16:22:38Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://bkscndclou.beer",
+    "latest_value_decoded": "https://bkscndclou.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x67893d8b782cd742adf927ec906be04f1d3fa605",
     "cluster_id": "c-d9976a9b",
     "family": "unknown",
@@ -19521,6 +19927,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x68293085a4648ba5507ecdb69e097291477b8bd0",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-06-04T02:20:03Z",
+    "last_seen": "2026-06-04T02:20:03Z",
+    "status": "dormant",
+    "code_hash": "09b8b4ac2f9d1509",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://hftplcnsns.beer",
+    "latest_value_decoded": "https://hftplcnsns.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x68af81b38fbd71f100034d1e9ca480aff7c9c904",
     "cluster_id": "c-de2f7044",
     "family": "unknown",
@@ -19543,6 +19978,35 @@
     "latest_value_raw": "0x3a1746160b4c614328351c2d4a31065f37111c05171b611e212c486150200b0f655b535441122c0a6232",
     "latest_value_decoded": null,
     "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x696c9490b0840438a2d2b6f2eebe7a59eff09e9f",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-04-19T07:48:18Z",
+    "last_seen": "2026-04-19T07:48:18Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://cloudcdnginx.beer",
+    "latest_value_decoded": "https://cloudcdnginx.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
       "config-on-chain"
     ]
   },
@@ -20354,6 +20818,33 @@
   },
   {
     "chain": "polygon",
+    "address": "0x76fa199b724bb511ba326bb0400ed89227b39aef",
+    "cluster_id": "c-caf2c54e",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-05-24T09:14:04Z",
+    "last_seen": "2026-05-24T09:14:04Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "wc1:q79uijiUnZGe5eH2x6caZQkaG4Jx2uRYO0Im1bl+nrlyXNh2flqZd/ltVwZt+A0=",
+    "latest_value_decoded": "wc1:q79uijiUnZGe5eH2x6caZQkaG4Jx2uRYO0Im1bl+nrlyXNh2flqZd/ltVwZt+A0=",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x77cee01fc01a4772d00939610062df420044fbab",
     "cluster_id": "c-652973d3",
     "family": "c2-url",
@@ -20407,6 +20898,35 @@
     "latest_value_raw": null,
     "latest_value_decoded": null,
     "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x786961bacf6eb767277695cd1ac75c76d3d66dc7",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-04-08T12:38:51Z",
+    "last_seen": "2026-04-08T12:38:51Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://nsservclod.beer",
+    "latest_value_decoded": "https://nsservclod.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
       "config-on-chain"
     ]
   },
@@ -21820,6 +22340,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0x8efadb40f99626ad58963f73f92bf3f0d8c31188",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-04-11T10:52:59Z",
+    "last_seen": "2026-04-11T10:52:59Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://vsactivens.beer",
+    "latest_value_decoded": "https://vsactivens.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x8f3053a97d850a42d4647b0b3641288cdc0c2cbb",
     "cluster_id": "c-504efa63",
     "family": "unknown",
@@ -22672,6 +23221,37 @@
     "evidence": "decoded",
     "latest_value_raw": "https://siteamnsserv.beer",
     "latest_value_decoded": "https://siteamnsserv.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x9e0f11f8220031193d7a599031f57c95562bf91d",
+    "cluster_id": "c-e10c929b",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xe10c929bb5712412ef5feedf6dbf257db85be083"
+    ],
+    "selectors": [
+      "0xb68d1809"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-11-12T21:24:54Z",
+    "last_seen": "2026-11-12T21:24:54Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": "https://example.com/build.exe",
+    "latest_value_decoded": "https://example.com/build.exe",
     "tags": [
       "c2",
       "url-rotation",
@@ -24010,6 +24590,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0xb281601e2bcb5a713362e0ab6796d7b257f0dedb",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-05-24T09:13:06Z",
+    "last_seen": "2026-05-24T09:13:06Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://exp.in",
+    "latest_value_decoded": "https://exp.in",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xb29927b7d854b232d5e58cfc201866376e68c676",
     "cluster_id": "c-d7d0b350",
     "family": "c2-url",
@@ -24205,6 +24814,37 @@
     "evidence": "decoded",
     "latest_value_raw": "https://lasthauszver.beer",
     "latest_value_decoded": "https://lasthauszver.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xb4777be2d177b357a2c5bdccfd87959732577ab6",
+    "cluster_id": "c-e10c929b",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xe10c929bb5712412ef5feedf6dbf257db85be083"
+    ],
+    "selectors": [
+      "0xb68d1809"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-11-13T13:25:31Z",
+    "last_seen": "2026-11-13T13:25:31Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "http://schneemann.cfd/",
+    "latest_value_decoded": "http://schneemann.cfd/",
     "tags": [
       "c2",
       "url-rotation",
@@ -25451,6 +26091,35 @@
     "evidence": "decoded",
     "latest_value_raw": "https://sil-api-js.click",
     "latest_value_decoded": "https://sil-api-js.click",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xc5067045dc31d0b51d1fd49a0487f1c38fa0df84",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-06-05T11:31:37Z",
+    "last_seen": "2026-06-05T11:31:37Z",
+    "status": "dormant",
+    "code_hash": "09b8b4ac2f9d1509",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://clhfgcomacdn.beer",
+    "latest_value_decoded": "https://clhfgcomacdn.beer",
     "tags": [
       "c2",
       "url-rotation",
@@ -28131,6 +28800,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0xf6944e8d88ea2c8f9a58f0448b00bc8bc5f8a3ce",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-05-13T13:20:57Z",
+    "last_seen": "2026-05-13T13:20:57Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://darndcs-js.beer",
+    "latest_value_decoded": "https://darndcs-js.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xf70730a4e5b89b6c6e02edaed582badf6465e9d9",
     "cluster_id": "c-4b3ebea0",
     "family": "c2-url",
@@ -28527,6 +29225,35 @@
   },
   {
     "chain": "polygon",
+    "address": "0xfd3cfd9281ab7f25a73a9bb418ac534aff0a2a3f",
+    "cluster_id": "c-caf2c54e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xcaf2c54e400437da717cf215181b170f65187abf"
+    ],
+    "selectors": [],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-05-11T12:06:24Z",
+    "last_seen": "2026-05-11T12:06:24Z",
+    "status": "dormant",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "https://viscdnclaud.beer",
+    "latest_value_decoded": "https://viscdnclaud.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xfd3f3789caab1ad136fbe3d3e77bfd5fa6e7c93e",
     "cluster_id": "c-b0425bf2",
     "family": "unknown",
@@ -28754,6 +29481,35 @@
     "tags": [
       "c2",
       "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xff8ccb0d3831d524d7f211cd8f1958c206ffa822",
+    "cluster_id": "c-d523497e",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0xd523497e7b5ab0b1f33b05638cf72b9ed54b2b6b"
+    ],
+    "selectors": [
+      "0x3bc5de30"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-03T19:18:42Z",
+    "last_seen": "2026-12-03T19:18:42Z",
+    "status": "active",
+    "code_hash": "48dc919d3de7b74f",
+    "discovered_at": "2026-12-27T15:42:13Z",
+    "new": true,
+    "evidence": "decoded",
+    "latest_value_raw": "Q05MXHfmpCSGZV5rrzrof/EwkXNQCBlSM487VVISOeBT95rfIdgeUDq74tx59Fe2SffpZLOm65w5qgz8B8KcagdHls5tUfOLe3/Kn1OxfUXMKWEDgSLplAZbsIUukZVbf/DTDIZwyArqAz0F66KOt3+cKAtu6//x24sTO2Rs8tdxsyQOLTjNEXXHV7XefDE8LYjoVtoKGC4vfAXq32XOn6jh+9T71lvELYs3rhoodKGAsldVfTFbu8DtA3rphbQFTyCY638NxMkTDgidx3Y1pSUvhr76K7y6SZkFQcvjl9LnzAY3dslif26Q/baEq9x+CLjFe5SQzmbbv/dj4w7hVS3tRb4buMv1peW+C9S+K6a/S0aceGJU5LjVs3Z74K0MIn5K8J06Qa0zzJRkjQvY4cj5piLjqK2Fud/iu9LqoPsaIf4CKDAzEJdygxNGBHfsdImfAAeuoxzkO/bcdy6oZWd/Zgtb9OqoW8I323aup4S9P3fIxPdyr9UMR8goTw/7dEgcXnFY6Q1XBFfZp5Xa8TnQGLHoDVacG0cnLYIKaBMAAgZxJFSJeSoAxSNQGSddHpWE9htOxEUJmKLHmVaEq0rDaQ+pzPXLzaME74wp8v15LXwp3PzYage1MHwOBJTjMNhRCsEa6xZ37fAQHr+JKK0Inc8yZKvQdZhX/5GtkIg+Hp44zaGXhItbZ/KdQvNXXr91ahG0tATQpGt3O00/1sKdHo8An6ClnKeqskoUoAFPgQ2aR07DE53tb1R4n5n87w2exeGg3rA5hmJzCLJq9uKa8WLr3GWoLFfa1lQo1T10EgRZEatz/uR/LWbZT9p8cou7R4eD50p28eWewviacpqMF3FwQxB9Q63WRSBQk7GetA==",
+    "latest_value_decoded": "Q05MXHfmpCSGZV5rrzrof/EwkXNQCBlSM487VVISOeBT95rfIdgeUDq74tx59Fe2SffpZLOm65w5qgz8B8KcagdHls5tUfOLe3/Kn1OxfUXMKWEDgSLplAZbsIUukZVbf/DTDIZwyArqAz0F66KOt3+cKAtu6//x24sTO2Rs8tdxsyQOLTjNEXXHV7XefDE8LYjoVtoKGC4vfAXq32XOn6jh+9T71lvELYs3rhoodKGAsldVfTFbu8DtA3rphbQFTyCY638NxMkTDgidx3Y1pSUvhr76K7y6SZkFQcvjl9LnzAY3dslif26Q/baEq9x+CLjFe5SQzmbbv/dj4w7hVS3tRb4buMv1peW+C9S+K6a/S0aceGJU5LjVs3Z74K0MIn5K8J06Qa0zzJRkjQvY4cj5piLjqK2Fud/iu9LqoPsaIf4CKDAzEJdygxNGBHfsdImfAAeuoxzkO/bcdy6oZWd/Zgtb9OqoW8I323aup4S9P3fIxPdyr9UMR8goTw/7dEgcXnFY6Q1XBFfZp5Xa8TnQGLHoDVacG0cnLYIKaBMAAgZxJFSJeSoAxSNQGSddHpWE9htOxEUJmKLHmVaEq0rDaQ+pzPXLzaME74wp8v15LXwp3PzYage1MHwOBJTjMNhRCsEa6xZ37fAQHr+JKK0Inc8yZKvQdZhX/5GtkIg+Hp44zaGXhItbZ/KdQvNXXr91ahG0tATQpGt3O00/1sKdHo8An6ClnKeqskoUoAFPgQ2aR07DE53tb1R4n5n87w2exeGg3rA5hmJzCLJq9uKa8WLr3GWoLFfa1lQo1T10EgRZEatz/uR/LWbZT9p8cou7R4eD50p28eWewviacpqMF3FwQxB9Q63WRSBQk7GetA==",
+    "tags": [
       "config-on-chain"
     ]
   },
