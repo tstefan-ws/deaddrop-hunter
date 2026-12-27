@@ -129,7 +129,7 @@
     "wallets": [
       "0x09813ef4ab9a7361a8d0455d57e9a81295dae5f8"
     ],
-    "ioc_count": 4,
+    "ioc_count": 2,
     "first_seen": "2026-12-26T00:00:00Z",
     "last_seen": "2026-12-26T00:00:00Z",
     "discovered_at": "2026-12-27T17:43:22Z",
@@ -2232,13 +2232,14 @@
       "bsc_testnet"
     ],
     "contracts": [
-      "0x3b16b1b32652c0c4cfc310fe49607193432b030b"
+      "0x3b16b1b32652c0c4cfc310fe49607193432b030b",
+      "0x4eb1480bf265ccd6410c3465ddba5e89221fd44e"
     ],
     "wallets": [
       "0x944c2b3a8c04f4007bd4905165bbfa5d92777289"
     ],
-    "ioc_count": 2,
-    "first_seen": "2026-12-26T00:00:00Z",
+    "ioc_count": 5,
+    "first_seen": "2026-12-21T16:18:54Z",
     "last_seen": "2026-12-26T00:00:00Z",
     "discovered_at": "2026-12-27T17:43:22Z",
     "new": true
@@ -3886,12 +3887,13 @@
       "bsc"
     ],
     "contracts": [
+      "0xd3bfd9fce3a98556740739b50dc5e3085fe56143",
       "0xec6d6f8c5ba61b3663d9160f19f4fda4d17b161c"
     ],
     "wallets": [
       "0xe60ae979d7e9ac131fec77b2be6e187c06c5b611"
     ],
-    "ioc_count": 4,
+    "ioc_count": 7,
     "first_seen": "2026-12-10T00:00:00Z",
     "last_seen": "2026-12-10T00:00:00Z",
     "discovered_at": "2026-12-27T17:43:22Z",
