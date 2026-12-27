@@ -15899,6 +15899,33 @@
   },
   {
     "chain": "polygon",
+    "address": "0x3dd879deed346f9f3e99759965e15b6551284c28",
+    "cluster_id": "c-504efa63",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x504efa6320d3c8f66840b65fbf05a930e258292d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-19T18:00:20Z",
+    "last_seen": "2026-10-19T18:00:20Z",
+    "status": "dormant",
+    "code_hash": "b5ff55f9bb2bfc52",
+    "discovered_at": "2026-12-27T12:30:28Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x3e2376ba17950edc85963e113fc369a10a1543da",
     "cluster_id": "c-de2f7044",
     "family": "unknown",
@@ -15945,6 +15972,33 @@
     "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-12-27T10:15:13Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x3ef5f460b3f6512e20dd7fce3f9a9f4948868bab",
+    "cluster_id": "c-504efa63",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x504efa6320d3c8f66840b65fbf05a930e258292d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-19T13:07:53Z",
+    "last_seen": "2026-10-19T13:07:53Z",
+    "status": "dormant",
+    "code_hash": "b5ff55f9bb2bfc52",
+    "discovered_at": "2026-12-27T12:30:28Z",
     "new": true,
     "evidence": "candidate",
     "latest_value_raw": null,
@@ -16659,6 +16713,33 @@
   },
   {
     "chain": "polygon",
+    "address": "0x51db58b86550c8b89692d408310e6797ef7c7a93",
+    "cluster_id": "c-504efa63",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x504efa6320d3c8f66840b65fbf05a930e258292d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-19T17:46:48Z",
+    "last_seen": "2026-10-19T17:46:48Z",
+    "status": "dormant",
+    "code_hash": "b5ff55f9bb2bfc52",
+    "discovered_at": "2026-12-27T12:30:28Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x51f476f2e82ae3aee1a6cb79129f1609e4a79c9c",
     "cluster_id": "c-b0425bf2",
     "family": "unknown",
@@ -17187,6 +17268,33 @@
     "tags": [
       "c2",
       "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x5b71b01f02e0f7cee0325424c0fce0d52e2850c8",
+    "cluster_id": "c-504efa63",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x504efa6320d3c8f66840b65fbf05a930e258292d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-19T17:59:51Z",
+    "last_seen": "2026-10-19T17:59:51Z",
+    "status": "dormant",
+    "code_hash": "b5ff55f9bb2bfc52",
+    "discovered_at": "2026-12-27T12:30:28Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
       "config-on-chain"
     ]
   },
@@ -18065,6 +18173,33 @@
     "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-12-27T10:15:13Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x70fc353f7ff23086aa53f5c25f7537cc83b476e7",
+    "cluster_id": "c-504efa63",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x504efa6320d3c8f66840b65fbf05a930e258292d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-19T13:11:24Z",
+    "last_seen": "2026-10-19T13:11:24Z",
+    "status": "dormant",
+    "code_hash": "b5ff55f9bb2bfc52",
+    "discovered_at": "2026-12-27T12:30:28Z",
     "new": true,
     "evidence": "candidate",
     "latest_value_raw": null,
@@ -19037,6 +19172,33 @@
   },
   {
     "chain": "polygon",
+    "address": "0x841b5fd2fef5b2860ba1d8560dec87d643ed79a4",
+    "cluster_id": "c-504efa63",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x504efa6320d3c8f66840b65fbf05a930e258292d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-19T10:56:51Z",
+    "last_seen": "2026-10-19T10:56:51Z",
+    "status": "dormant",
+    "code_hash": "b5ff55f9bb2bfc52",
+    "discovered_at": "2026-12-27T12:30:28Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x8447e392f0951c4185cee4cbc5fef6beb3fc8d1c",
     "cluster_id": "c-16c3dc3e",
     "family": "unknown",
@@ -19485,6 +19647,33 @@
     "evidence": "decoded",
     "latest_value_raw": "gelentvwagen.com/lgz/format/gdata",
     "latest_value_decoded": "gelentvwagen.com/lgz/format/gdata",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x8f3053a97d850a42d4647b0b3641288cdc0c2cbb",
+    "cluster_id": "c-504efa63",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x504efa6320d3c8f66840b65fbf05a930e258292d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-19T17:44:54Z",
+    "last_seen": "2026-10-19T17:44:54Z",
+    "status": "dormant",
+    "code_hash": "b5ff55f9bb2bfc52",
+    "discovered_at": "2026-12-27T12:30:28Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
     "tags": [
       "config-on-chain"
     ]
@@ -20461,6 +20650,33 @@
   },
   {
     "chain": "polygon",
+    "address": "0xa6d49584cc41c70022c1c638ae1d2127e7513d83",
+    "cluster_id": "c-504efa63",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x504efa6320d3c8f66840b65fbf05a930e258292d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-19T11:55:17Z",
+    "last_seen": "2026-10-19T11:55:17Z",
+    "status": "dormant",
+    "code_hash": "b5ff55f9bb2bfc52",
+    "discovered_at": "2026-12-27T12:30:28Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xa95dee69e4beb5b255dd8e25e103b3786838428c",
     "cluster_id": "c-abbc4bcd",
     "family": "unknown",
@@ -21094,7 +21310,7 @@
     "status": "active",
     "code_hash": "20a0696fa16cc1ba",
     "discovered_at": "2026-12-24T12:21:40Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "latest_value_raw": null,
     "latest_value_decoded": null,
@@ -23570,6 +23786,33 @@
     "tags": [
       "c2",
       "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xea82e4836eb6a5b53acb2a115d635ce8860c73ef",
+    "cluster_id": "c-504efa63",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x504efa6320d3c8f66840b65fbf05a930e258292d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-19T13:10:00Z",
+    "last_seen": "2026-10-19T13:10:00Z",
+    "status": "dormant",
+    "code_hash": "b5ff55f9bb2bfc52",
+    "discovered_at": "2026-12-27T12:30:28Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
       "config-on-chain"
     ]
   },
