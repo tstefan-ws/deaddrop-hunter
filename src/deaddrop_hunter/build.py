@@ -372,6 +372,8 @@ def build(
             "discovered_at": (_c_disc := discovered(prev_contracts.get((chain, addr)), info["first_seen"])),
             "new": is_new(_c_disc),
             "evidence": "decoded" if has_decoded(info) else "candidate",
+            # Who told us about it, when a public tracker did. Their licence asks for the credit.
+            "reported_by": next((e["reported_by"] for e in evs if e.get("reported_by")), None),
             "latest_value_raw": latest.get("new_raw"),
             "latest_value_decoded": latest.get("new_decoded"),
             "tags": list(fam.tags),

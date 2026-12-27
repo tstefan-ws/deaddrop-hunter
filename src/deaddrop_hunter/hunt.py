@@ -8,13 +8,21 @@ from pathlib import Path
 
 from . import known_lists
 from .build import build
-from .collectors import HuntContext, block_watch, deploy_search, event_sweep, selector_sweep, wallet_watch
+from .collectors import (
+    HuntContext,
+    block_watch,
+    deploy_search,
+    event_sweep,
+    selector_sweep,
+    tracker,
+    wallet_watch,
+)
 from .config import NONEVM_TYPES, Chain, Config
 from .providers import ProviderUnavailable
 from .providers.dune import Dune
 from .providers.etherscan_v2 import EtherscanError, EtherscanV2
 from .rpc import RpcClient, RpcError
-from .store import load_data, merge_events, now_iso, write_data
+from .store import load_data, merge_events, now_iso, parse_iso, write_data
 
 log = logging.getLogger(__name__)
 
@@ -114,7 +122,7 @@ def run_hunt(
         return c is None or c.is_evm
 
     jobs: list[tuple[str, str, object]] = [
-        (h.id, ck, h) for h in hunts if h.kind != "deploy"
+        (h.id, ck, h) for h in hunts if h.kind not in ("deploy", "tracker")
         for ck in h.chains if wanted(ck) and is_evm(ck)
     ]
     if hunt_ids is None or wallet_watch.HUNT_ID in hunt_ids:
@@ -229,6 +237,10 @@ def run_hunt(
         report.ran.append(f"{label} ({len(got)} events, blocks {ranges})")
 
     for h in hunts:
+        if h.kind == "tracker":
+            cks = [ck for ck in h.chains if wanted(ck) and is_evm(ck)]
+            new_events += _run_tracker(ctx, h, cks, data["contracts"], cursors, report, now)
+    for h in hunts:
         if h.kind == "deploy":
             for ck in h.chains:
                 if wanted(ck) and is_evm(ck):
@@ -241,6 +253,42 @@ def run_hunt(
     report.paths = write_data(data_dir, built)
     report.counts = built["meta"]["counts"]
     return report
+
+
+def _run_tracker(ctx: HuntContext, hunt, chain_keys: list[str], contracts: list[dict], cursors: dict,
+                 report: HuntReport, now: str) -> list[dict]:
+    """Import and re-read a public tracker's contracts, on the chains where that is due."""
+    due = []
+    for ck in chain_keys:
+        if ck not in ctx.config.chains:
+            report.skipped.append(f"{ck}/{hunt.id} (chain not configured)")
+            continue
+        last = parse_iso((cursors.get((ck, hunt.id)) or {}).get("updated_at"))
+        if last is None or (parse_iso(now) - last).total_seconds() >= hunt.every_hours * 3600:
+            due.append(ctx.config.chains[ck])
+    if not due:
+        return []
+    try:
+        listed = tracker.parse(ctx.fetch(hunt.url, tracker.MAX_BYTES))
+    except Exception as e:  # noqa: BLE001 - somebody else's site must never stop the hunt
+        log.warning("%s: list not available (%s)", hunt.id, e)
+        report.failed.append(f"{hunt.id} (list not available: {e})")
+        return []
+    events: list[dict] = []
+    for chain in due:
+        label = f"{chain.key}/{hunt.id}"
+        res = tracker.collect(ctx, hunt, chain, listed.get(chain.chain_id, []), contracts, now=now)
+        events += res.events
+        for ev in res.events:
+            ctx.known_contracts.setdefault(ev["chain"], set()).add(ev["contract"])
+        if res.errors:
+            report.failed.append(f"{label} ({res.errors} contracts could not be read)")
+        # A few unreadable contracts wait for tomorrow; when most fail, the next run tries again.
+        if res.errors <= res.imported:
+            cursors[(chain.key, hunt.id)] = {"chain": chain.key, "hunt_id": hunt.id, "updated_at": now}
+        report.ran.append(f"{label} ({res.imported} imported, {res.attributed} with a proven deployer, "
+                          f"{res.changed} changed)")
+    return events
 
 
 def _run_deploy(ctx: HuntContext, hunt, chain_key: str, contracts: list[dict], cursors: dict,
@@ -257,7 +305,8 @@ def _run_deploy(ctx: HuntContext, hunt, chain_key: str, contracts: list[dict], c
         return []
     seeds = deploy_search.seed_wallets(contracts, ctx.config)
     templates = frozenset(c["code_hash"] for c in contracts
-                          if c.get("code_hash") and c.get("evidence") == "decoded" and c.get("family") != "unknown")
+                          if c.get("code_hash") and c.get("evidence") == "decoded"
+                          and (c.get("family") != "unknown" or c.get("reported_by")))
     state = (cursors.get((chain_key, hunt.id)) or {}).get("wallets") or {}
     res = deploy_search.collect(ctx, hunt, chain, seeds, head, state, templates=templates, now=now)
     if seeds and res.errors >= len(seeds):

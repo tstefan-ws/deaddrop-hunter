@@ -34,7 +34,8 @@ log = logging.getLogger(__name__)
 WORKERS = 6                  # same politeness as block-watch on free public endpoints
 MAX_NONCES = 500
 MAX_LOOKUPS = 1500
-_OPAQUE = re.compile(r"[A-Za-z0-9+/=_:-]{40,}")
+_OPAQUE = re.compile(r"[A-Za-z0-9+/=_:.-]{40,}")
+_TOKEN = re.compile(r"\S{12,}")            # enough from a template already known to hold payloads
 _EVM = re.compile(r"0x[0-9a-f]{40}")
 
 
@@ -52,9 +53,14 @@ def seed_wallets(contracts: Iterable[Mapping], config: Config) -> list[str]:
 
     An operator whose only indicators are shared services (an image CDN, an IPFS gateway) is
     not confirmed by them, and expanding it would pull a legitimate project into the data.
+    A public tracker's report is a confirmation too: its contracts carry a wallet only when that
+    wallet provably deployed them.
     """
     out: set[str] = set()
     for c in contracts:
+        if c.get("reported_by"):
+            out.update(w for w in c.get("operator_wallets") or [] if _EVM.fullmatch(w))
+            continue
         family = c.get("family") or UNKNOWN.family
         if c.get("evidence") != "decoded" or family == UNKNOWN.family:
             continue
@@ -132,9 +138,11 @@ def _inspect(ctx: HuntContext, chain: Chain, wallet: str, nonce: int, address: s
             break
     if value is None:
         value = read_storage_text(ctx, chain, address) or _code_text(code)
-    if value is not None and not _is_payload(value, shape):
+    from_template = shape.code_hash in templates
+    if value is not None and not _is_payload(value, shape) and not (
+            from_template and _TOKEN.fullmatch(decode_value(value)[0] or "")):
         return None
-    if value is None and not (shape.known_family or shape.code_hash in templates):
+    if value is None and not (shape.known_family or from_template):
         return None                              # silent, and built from nothing we recognise
     # Same id scheme as `probe`: without history there is no transaction to point at.
     undated = "probe:" + hashlib.sha256((chain.key + address).encode()).hexdigest()[:16]

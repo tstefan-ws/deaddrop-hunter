@@ -267,6 +267,9 @@ Security issues in the tool itself: [SECURITY.md](SECURITY.md).
 
 - **Alex Necula** - the EtherHiding cluster research that started this project.
 - **Google Threat Intelligence Group (GTIG)** - UNC5142 / ClearFake and DPRK UNC5342 EtherHiding reporting.
+- **[Ohey](https://ohey.ca/threats/etherhiding/contracts/)** - public EtherHiding contract tracker (CC BY 4.0), read once a day for new
+  starting points. We take the contract address, kit name and date, and read the contract ourselves.
+- **Source Defense** - named the wallet behind the BaseMessage card-skimmer contracts.
 - Guardio Labs, who named EtherHiding in 2023, and Koi Security for GlassWorm.
 - Free infrastructure that makes public hunting possible: Tenderly, PublicNode, Dune, abuse.ch,
   GitHub Pages and Actions.
@@ -274,3 +277,5 @@ Security issues in the tool itself: [SECURITY.md](SECURITY.md).
 ## License
 
 Code: [MIT](LICENSE) © 2026 deaddrop-hunter contributors. Data (`data/`, feeds, API): CC0-1.0, TLP:CLEAR.
+Contracts with a `reported_by` field were first listed by that source: [Ohey](https://ohey.ca/threats/etherhiding/contracts/),
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep that credit when you reuse those entries.

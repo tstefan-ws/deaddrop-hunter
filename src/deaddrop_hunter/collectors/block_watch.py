@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import hashlib
 import logging
+import re
 from concurrent.futures import ThreadPoolExecutor
 
 from ..bytecode import (
@@ -56,6 +57,7 @@ from . import HuntContext
 log = logging.getLogger(__name__)
 
 HUNT_ID = "block-watch"
+_REFUSED = re.compile(r"\bblocked\b|\bforbidden\b", re.I)
 MIN_VALUE_LEN = 4        # shorter answers carry no indicator worth keeping
 MAX_VALUE_LEN = 64 * 1024
 # A block with its transactions is ~216 KB on Polygon and each request opens its own
@@ -82,6 +84,21 @@ NETWORK_IOCS = ("url", "domain", "ipv4", "ipv6")
 MAX_PROSE_LEN = 256
 
 
+def first_endpoint(rpc, ask):
+    """``ask(endpoints)`` on the first endpoint only, which is enough for a deterministic answer.
+
+    Some providers refuse to serve addresses they consider malicious, which are exactly the ones
+    we read. That refusal says nothing about the contract, so only then are the others asked.
+    """
+    rpcs = rpc.chain.rpcs
+    try:
+        return ask(rpcs[:1] or None)
+    except RpcError as e:
+        if len(rpcs) < 2 or not _REFUSED.search(str(e)):
+            raise
+        return ask(rpcs[1:])
+
+
 def _read_value(ctx: HuntContext, chain: Chain, address: str, sel: str) -> bytes | None:
     """Call one zero-argument selector and return the text it hands back, if any.
 
@@ -89,9 +106,9 @@ def _read_value(ctx: HuntContext, chain: Chain, address: str, sel: str) -> bytes
     only repeat it. So probing stays on one endpoint instead of walking the fallback list.
     """
     rpc = ctx.rpc(chain)
-    first = rpc.chain.rpcs[:1] or None
     try:
-        raw = rpc.call("eth_call", [{"to": address, "data": sel}, "latest"], endpoints=first)
+        raw = first_endpoint(rpc, lambda eps: rpc.call("eth_call", [{"to": address, "data": sel}, "latest"],
+                                                       endpoints=eps))
     except RpcError:
         return None                      # reverts, wrong arity, node refusal: just not it
     if not isinstance(raw, str) or len(raw) < 130:
@@ -141,10 +158,13 @@ def read_storage_text(ctx: HuntContext, chain: Chain, address: str,
     keep their length there and their bytes at a hashed location, which we follow.
     """
     rpc = ctx.rpc(chain)
-    first = rpc.chain.rpcs[:1] or None
+
+    def read(slot: int | str) -> str | None:
+        return first_endpoint(rpc, lambda eps: rpc.get_storage_at(address, slot, endpoints=eps))
+
     for slot in range(slots):
         try:
-            word = bytes.fromhex((rpc.get_storage_at(address, slot, endpoints=first) or "0x")[2:])
+            word = bytes.fromhex((read(slot) or "0x")[2:])
         except (RpcError, ValueError):
             return None                  # endpoint will not serve storage: give up quietly
         if len(word) != 32 or not any(word):
@@ -159,7 +179,7 @@ def read_storage_text(ctx: HuntContext, chain: Chain, address: str,
         out = bytearray()
         for i in range((min(length, MAX_VALUE_LEN) + 31) // 32):
             try:
-                chunk = rpc.get_storage_at(address, hex(base + i), endpoints=first)
+                chunk = read(hex(base + i))
             except RpcError:
                 break
             out += bytes.fromhex((chunk or "0x")[2:].rjust(64, "0"))

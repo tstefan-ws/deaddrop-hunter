@@ -26,8 +26,14 @@ function normContract(c) {
     tags: strs(c.tags),
     // Data written before evidence grading has no field: a decoded value is the proof itself.
     evidence: c.evidence === 'candidate' || c.evidence === 'decoded' ? c.evidence : c.latest_value_decoded ? 'decoded' : 'candidate',
-    code_hash: str(c.code_hash), new: c.new === true, discovered_at: str(c.discovered_at),
+    code_hash: str(c.code_hash), new: c.new === true, discovered_at: str(c.discovered_at), reported_by: reporter(c.reported_by),
   };
+}
+
+/** Who reported a contract first, when a public tracker did. */
+function reporter(r) {
+  r = obj(r);
+  return str(r.source) && /^https:\/\//.test(str(r.url)) ? { source: str(r.source), url: str(r.url), name: str(r.name) } : null;
 }
 
 function normWallet(w) {
@@ -166,7 +172,8 @@ export function writtenAddresses(d, events) {
   const rows = [];
   for (const e of events) {
     const ioc = addressOf(d, e);
-    if (!ioc || needsReview(ioc)) continue;
+    // Not worth a headline: probably harmless, or a well-known service that a script only uses.
+    if (!ioc || needsReview(ioc) || ioc.review_lists.length) continue;
     const contract = d.contractByKey.get(key(e.chain, e.contract));
     if (!contract || contract.evidence !== 'decoded') continue;
     const id = `${ioc.value}|${e.from || contract.cluster_id || ''}`;

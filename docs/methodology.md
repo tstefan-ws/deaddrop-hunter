@@ -203,6 +203,23 @@ chain, because one key controls the same wallet address on all of them.
 - **Known misses**: contracts created through a factory, and transactions older than the newest
   `max_nonces` of a busy wallet. The run output reports how many were skipped.
 
+## 6d. Starting points from a public tracker
+
+Teams that scan websites find contracts that no chain-side search would meet, because the address
+sits in a script on an infected page. `ohey-tracker` (`kind = "tracker"`) reads
+[Ohey's public tracker](https://ohey.ca/threats/etherhiding/contracts/) once a day.
+
+- **Only leads are taken**: address, chain, kit name and the day of the last change. What a contract
+  holds is read from the chain by us; the destinations the tracker lists are not copied.
+- **The deployer is proven, not assumed.** Owners named in storage or code, plus the `wallets` in the
+  hunt, are tested with the address formula from 6c. A wallet with more than 2,000 transactions is
+  not attributed, because it may be a shared service.
+- **A proven deployer becomes a seed** for the deployment search, which finds its other contracts.
+- **Imported contracts are read again every day**, since most are on chains no other hunt watches.
+- **Limits**: a value encrypted with a key kept on the infected site is stored as it is, without an
+  address. Two changes within one day are seen as one.
+- `reported_by` on the contract carries the credit that the tracker's CC BY 4.0 licence asks for.
+
 ## 7. Validation
 
 On-chain data proves *that* something is stored, not *what* it is. Before publishing a cluster
