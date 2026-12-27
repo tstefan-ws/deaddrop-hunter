@@ -32,6 +32,7 @@ const CHAINS = new Map([
   ['optimism', ['evm', 'https://optimistic.etherscan.io', 'Optimism']],
   ['bsc', ['evm', 'https://bscscan.com', 'BNB Chain']],
   ['bsc_testnet', ['evm', 'https://testnet.bscscan.com', 'BSC Testnet']],
+  ['ethereum_sepolia', ['evm', 'https://sepolia.etherscan.io', 'Sepolia']],
   ['base', ['evm', 'https://basescan.org', 'Base']],
   ['avalanche', ['evm', 'https://snowtrace.io', 'Avalanche']],
   ['tron', ['tron', 'https://tronscan.org/#', 'Tron']],
@@ -126,6 +127,9 @@ export function iocDisplay(ioc) {
   return ioc.port !== null && ioc.port !== undefined && ioc.type !== 'url' ? `${base}:${ioc.port}` : base;
 }
 
+/** Safe form without the scheme, for headings and short lists. */
+export const iocName = (ioc) => iocDisplay(ioc).replace(/^hxxps?:\/\//i, '');
+
 export function iocRaw(ioc) {
   const v = str(ioc.value);
   return ioc.port !== null && ioc.port !== undefined && ioc.type !== 'url' ? `${v}:${ioc.port}` : v;
@@ -145,30 +149,46 @@ export function ts(iso) {
   return Number.isFinite(t) ? t : NaN;
 }
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+/** "26 Dec 15:49" (UTC). The year appears only when it is not the current one. */
 export function fmtDate(iso, withTime = true) {
   const t = ts(iso);
   if (!Number.isFinite(t)) return '—';
-  const d = new Date(t).toISOString();
-  return withTime ? `${d.slice(0, 10)} ${d.slice(11, 16)}Z` : d.slice(0, 10);
+  const d = new Date(t);
+  const year = d.getUTCFullYear() === new Date().getUTCFullYear() ? '' : ` ${d.getUTCFullYear()}`;
+  const day = `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}${year}`;
+  return withTime ? `${day} ${d.toISOString().slice(11, 16)}` : day;
+}
+
+const plural = (n, unit) => `${n} ${unit}${n === 1 ? '' : 's'}`;
+
+/** "18 minutes", "22 hours", "3 days". */
+export function fmtSpan(ms) {
+  const min = Math.max(1, Math.round(ms / 60000));
+  if (min < 90) return plural(min, 'minute');
+  const hours = Math.round(min / 60);
+  if (hours < 48) return plural(hours, 'hour');
+  const days = Math.round(hours / 24);
+  return days < 90 ? plural(days, 'day') : plural(Math.round(days / 30.4), 'month');
 }
 
 export function relTime(iso) {
   const t = ts(iso);
   if (!Number.isFinite(t)) return '';
-  const s = Math.round((Date.now() - t) / 1000);
-  const a = Math.abs(s);
-  const f = (n, u) => (s >= 0 ? `${n}${u} ago` : `in ${n}${u}`);
-  if (a < 90) return 'just now';
-  if (a < 5400) return f(Math.round(a / 60), 'm');
-  if (a < 129600) return f(Math.round(a / 3600), 'h');
-  if (a < 86400 * 60) return f(Math.round(a / 86400), 'd');
-  return f(Math.round(a / (86400 * 30)), 'mo');
+  const ago = Date.now() - t;
+  if (Math.abs(ago) < 90000) return 'just now';
+  return ago > 0 ? `${fmtSpan(ago)} ago` : `in ${fmtSpan(-ago)}`;
 }
 
 export function timeEl(iso, withTime = true) {
-  const node = h('time', { class: 'num', title: relTime(iso) }, fmtDate(iso, withTime));
   const t = ts(iso);
-  if (Number.isFinite(t)) node.setAttribute('datetime', new Date(t).toISOString());
+  const full = Number.isFinite(t) ? new Date(t).toISOString() : '';
+  const node = h('time', null, fmtDate(iso, withTime));
+  if (full) {
+    node.setAttribute('datetime', full);
+    node.title = `${full.slice(0, 10)} ${full.slice(11, 19)} UTC, ${relTime(iso)}`;
+  }
   return node;
 }
 

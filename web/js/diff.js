@@ -49,29 +49,29 @@ const clip = (t, n = 64) => (t.length > n ? `${t.slice(0, n - 1)}…` : t);
 /** One-line summary, e.g. "pool: xmr-eu1[.]nanopool[.]org → 78[.]40[.]198[.]61 · port: 10343 → 27031". */
 export function diffSummary(diff, max = 3) {
   const el = h('div', { class: 'diff-summary' });
-  if (diff.same) { el.append('no change (identical value re-published)'); return el; }
-  if (diff.noOld) { el.append('value ', h('span', { class: 'n' }, clip(defang(diff.new)))); return el; }
+  if (diff.same) { el.append('Same value written again'); return el; }
+  if (diff.noOld) { el.append('Wrote ', h('span', { class: 'n' }, clip(defang(diff.new)))); return el; }
   if (diff.kind === 'text') {
     if (!diff.initial) el.append(h('span', { class: 'o' }, clip(defang(diff.old))), ' → ');
-    else el.append('set ');
+    else el.append('First value ');
     el.append(h('span', { class: 'n' }, clip(defang(diff.new))));
     return el;
   }
   if (diff.initial) {
-    el.append(`initial config (${diff.changes.length} keys)`);
+    el.append(`First settings (${diff.changes.length} values)`);
     const pool = diff.changes.find((c) => c.key === 'pool');
-    if (pool) el.append(' · pool ', h('span', { class: 'n' }, clip(defang(pool.new))));
+    if (pool) el.append(', pool ', h('span', { class: 'n' }, clip(defang(pool.new))));
     return el;
   }
   diff.changes.slice(0, max).forEach((c, i) => {
-    if (i) el.append(' · ');
+    if (i) el.append(', ');
     el.append(h('span', { class: 'k' }, `${defang(c.key)}: `));
     if (c.type !== 'added') el.append(h('span', { class: 'o' }, clip(defang(c.old || '""'), 40)));
     if (c.type === 'changed') el.append(' → ');
     if (c.type !== 'removed') el.append(h('span', { class: 'n' }, clip(defang(c.new || '""'), 40)));
     if (c.type === 'removed') el.append(' (removed)');
   });
-  if (diff.changes.length > max) el.append(` · +${diff.changes.length - max} more`);
+  if (diff.changes.length > max) el.append(` and ${diff.changes.length - max} more`);
   return el;
 }
 
@@ -79,11 +79,11 @@ export function diffSummary(diff, max = 3) {
 export function diffBlock(diff) {
   if (diff.noOld) {
     return h('div', null,
-      h('p', { class: 'faint diff-note' }, 'Transaction data: no previous value on this chain, showing the new value only.'),
+      h('p', { class: 'faint diff-note' }, 'This chain keeps no earlier value, so only the new one is shown.'),
       h('div', { class: 'diff-text' }, h('div', { class: 'new' }, defang(pretty(diff.new)))));
   }
   if (diff.kind === 'json') {
-    if (diff.same) return h('p', { class: 'empty' }, 'Identical value re-published (no key changed).');
+    if (diff.same) return h('p', { class: 'empty' }, 'Same value written again.');
     const rows = diff.changes.map((c) => h('tr', null,
       h('td', { class: 'key' }, defang(c.key)),
       h('td', { class: c.type === 'added' ? '' : 'old' }, c.type === 'added' ? '' : defang(c.old || '""')),
@@ -93,7 +93,7 @@ export function diffBlock(diff) {
       h('caption', { class: 'visually-hidden' }, 'Changed keys: key, old value, new value'),
       h('tbody', null, rows));
   }
-  if (diff.same) return h('p', { class: 'empty' }, 'Identical value re-published.');
+  if (diff.same) return h('p', { class: 'empty' }, 'Same value written again.');
   return h('div', { class: 'diff-text' },
     diff.initial ? null : h('div', { class: 'old' }, defang(diff.old)),
     h('div', { class: 'new' }, defang(diff.new)));

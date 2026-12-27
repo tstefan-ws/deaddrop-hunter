@@ -24,6 +24,9 @@ function normContract(c) {
     first_seen: str(c.first_seen), last_seen: str(c.last_seen), status: c.status === 'active' ? 'active' : 'dormant',
     latest_value_raw: str(c.latest_value_raw), latest_value_decoded: c.latest_value_decoded === null || c.latest_value_decoded === undefined ? null : str(c.latest_value_decoded),
     tags: strs(c.tags),
+    // Data written before evidence grading has no field: a decoded value is the proof itself.
+    evidence: c.evidence === 'candidate' || c.evidence === 'decoded' ? c.evidence : c.latest_value_decoded ? 'decoded' : 'candidate',
+    code_hash: str(c.code_hash), new: c.new === true, discovered_at: str(c.discovered_at),
   };
 }
 
@@ -57,6 +60,7 @@ function normIoc(i) {
     family: str(i.family) || 'unknown', cluster_id: i.cluster_id ? str(i.cluster_id) : null, chain: str(i.chain),
     contracts: strs(i.contracts).map(lowerHex), first_seen: str(i.first_seen), last_seen: str(i.last_seen),
     times_seen: int(i.times_seen) ?? 0, current: i.current === true, confidence: int(i.confidence), enrichment: obj(i.enrichment),
+    new: i.new === true, discovered_at: str(i.discovered_at), dual_use: i.dual_use === true,
   };
 }
 
@@ -65,7 +69,7 @@ function normCluster(c) {
   return {
     id: str(c.id), name: str(c.name), family: str(c.family) || 'unknown', chains: strs(c.chains),
     contracts: strs(c.contracts).map(lowerHex), wallets: strs(c.wallets).map(lowerHex), ioc_count: int(c.ioc_count) ?? 0,
-    first_seen: str(c.first_seen), last_seen: str(c.last_seen),
+    first_seen: str(c.first_seen), last_seen: str(c.last_seen), new: c.new === true, discovered_at: str(c.discovered_at),
   };
 }
 
@@ -75,8 +79,9 @@ function normMeta(m) {
     schema_version: int(m.schema_version), generated_at: str(m.generated_at), tool_version: str(m.tool_version),
     cursors: arr(m.cursors).map((c) => ({
       chain: str(c && c.chain), hunt_id: str(c && c.hunt_id), from_block: int(c && c.from_block),
-      to_block: int(c && c.to_block), updated_at: str(c && c.updated_at),
+      to_block: int(c && c.to_block), head_block: int(c && c.head_block), updated_at: str(c && c.updated_at),
     })),
+    new_window_hours: int(m.new_window_hours) || 24, scan_interval_minutes: int(m.scan_interval_minutes) || 60,
     counts: obj(m.counts),
   };
 }
@@ -131,17 +136,56 @@ function index(d) {
   d.iocsByContract = new Map();
   for (const i of d.iocs) for (const c of i.contracts) push(d.iocsByContract, c, i);
 
-  // Stable colour slot per cluster (by id order) for charts.
-  const ids = [...new Set([...d.clusters.map((c) => c.id), ...d.contracts.map((c) => c.cluster_id).filter(Boolean)])].sort();
-  d.clusterSlot = new Map(ids.map((id, i) => [id, i % 6]));
-
   const chains = new Set();
   [...d.contracts, ...d.wallets, ...d.meta.cursors].forEach((x) => { if (x.chain) chains.add(x.chain); });
   d.chains = [...chains].sort();
 }
 
-export function slotClass(d, clusterId, prefix = 'c') {
-  return d.clusterSlot.has(clusterId) ? `${prefix}-${d.clusterSlot.get(clusterId)}` : `${prefix}-x`;
+// Loopback, private and link-local hosts turn up in test contracts. They are never an operator's server.
+const NOT_PUBLIC = /^(?:[a-z]+:\/\/)?(?:localhost|0\.|10\.|127\.|169\.254\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)/i;
+const HOST_TYPES = new Set(['url', 'domain', 'ipv4', 'ipv6']);
+
+/** The network indicator an event wrote into its contract, or null when the value holds none. */
+export function addressOf(d, e) {
+  const text = e.new_decoded || '';
+  if (!text) return null;
+  const hits = (d.iocsByContract.get(e.contract) || [])
+    .filter((i) => HOST_TYPES.has(i.type) && !NOT_PUBLIC.test(i.value) && text.includes(i.value));
+  // The most specific form wins: a full URL over its host. Shared services only when nothing else is there.
+  hits.sort((a, b) => Number(a.dual_use) - Number(b.dual_use) || b.value.length - a.value.length);
+  return hits[0] || null;
+}
+
+/** Distinct addresses written by `events` (newest first): one row per address and wallet. */
+export function writtenAddresses(d, events) {
+  const seen = new Set();
+  const rows = [];
+  for (const e of events) {
+    const ioc = addressOf(d, e);
+    if (!ioc) continue;
+    const contract = d.contractByKey.get(key(e.chain, e.contract));
+    if (!contract || contract.evidence !== 'decoded') continue;
+    const id = `${ioc.value}|${e.from || contract.cluster_id || ''}`;
+    if (seen.has(id)) continue;
+    seen.add(id);
+    rows.push({ event: e, ioc, contract });
+  }
+  return rows;
+}
+
+/** How long each address stayed in one contract, newest first. `ms` is null while it is still stored. */
+export function addressRuns(d, events) {
+  const runs = [];
+  for (const e of events.slice().reverse()) {
+    const ioc = addressOf(d, e);
+    const last = runs[runs.length - 1];
+    if (last && last.ms === null) {
+      if (ioc && last.ioc.value === ioc.value) continue;
+      last.ms = Math.max(0, (ts(e.timestamp) || 0) - (ts(last.from) || 0));
+    }
+    if (ioc) runs.push({ ioc, from: e.timestamp, ms: null });
+  }
+  return runs.reverse();
 }
 
 /** Events relevant to a wallet: sent by it, or touching contracts it controls. */

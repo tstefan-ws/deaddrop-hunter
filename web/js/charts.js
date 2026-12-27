@@ -1,126 +1,74 @@
-// Hand-made SVG charts.
+// Hand-made SVG charts. Values are written on the bars that matter, so nothing depends on hover.
 import { h, s } from './dom.js';
-import { ts } from './fmt.js';
-import { slotClass } from './data.js';
+import { ts, fmtDate, fmtNum } from './fmt.js';
 
 const DAY = 86400000;
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const dayLabel = (t) => { const d = new Date(t); return `${MONTHS[d.getUTCMonth()]} ${String(d.getUTCDate()).padStart(2, '0')}`; };
+const WEEK = 7 * DAY;
+const weekStart = (t) => { const d = Math.floor(t / DAY); return (d - ((d + 3) % 7)) * DAY; }; // Monday, UTC
+const label = (t) => fmtDate(new Date(t).toISOString(), false);
 
-function niceMax(v) {
-  if (v <= 4) return Math.max(1, v);
-  const p = 10 ** Math.floor(Math.log10(v));
-  for (const m of [1, 2, 2.5, 5, 10]) if (m * p >= v) return m * p;
-  return v;
+/** Changes per week, oldest first. `weeks` limits the range; the end is the later of endIso and the last event. */
+export function weeklyBins(events, endIso, weeks) {
+  const times = events.map((e) => ts(e.timestamp)).filter(Number.isFinite);
+  if (!times.length) return [];
+  const end = Math.max(Number.isFinite(ts(endIso)) ? ts(endIso) : 0, ...times);
+  const last = weekStart(end);
+  let first = weekStart(Math.min(...times));
+  if (weeks) first = last - (weeks - 1) * WEEK;
+  const step = (last - first) / WEEK > 60 ? 4 * WEEK : WEEK;
+  const n = Math.floor((last - first) / step) + 1;
+  const bins = Array.from({ length: n }, (_, i) => ({ start: first + i * step, count: 0, step }));
+  for (const t of times) {
+    const i = Math.floor((t - first) / step);
+    if (i >= 0 && i < n) bins[i].count += 1;
+  }
+  return bins;
 }
 
-/**
- * Stacked bar chart of config updates per day (or week for long ranges).
- * @param d data, @param events list, @param opts {byCluster?: boolean, endIso?: string, title?: string}
- */
-export function activityChart(d, events, opts = {}) {
-  const wrap = h('figure', { class: 'chart-fig' });
-  const times = events.map((e) => ts(e.timestamp)).filter(Number.isFinite);
-  if (!times.length) {
-    wrap.append(h('p', { class: 'empty' }, 'No update events in range.'));
-    return wrap;
-  }
-  const end = Math.max(...times, Number.isFinite(ts(opts.endIso)) ? ts(opts.endIso) : 0);
-  const start = Math.min(...times);
-  const day0 = Math.floor(start / DAY) * DAY;
-  const spanDays = Math.floor(end / DAY) - Math.floor(start / DAY) + 1;
-  const bucket = spanDays > 150 ? 7 : 1;
-  const n = Math.max(Math.ceil(spanDays / bucket), opts.minBins || 1);
+/** Bar chart of changes per week (per four weeks for long histories). Returns null when there is nothing to draw. */
+export function activityChart(events, opts = {}) {
+  const bins = weeklyBins(events, opts.endIso, opts.weeks);
+  if (!bins.length) return null;
+  const n = bins.length;
+  const max = Math.max(1, ...bins.map((b) => b.count));
+  const peak = bins.findIndex((b) => b.count === max);
+  const W = 416; const top = 30; const base = 152; const H = 178;
+  const slot = Math.min(W / n, 34);
+  const left = (W - slot * n) / 2;
+  const bar = Math.max(2, Math.min(12, slot * 0.62));
+  const mid = (i) => left + (i + 0.5) * slot;
+  const y = (v) => base - (v / max) * (base - top);
+  const unit = bins[0].step === WEEK ? 'week' : 'four weeks';
 
-  const bins = Array.from({ length: n }, () => new Map());
-  const series = new Set();
-  for (const e of events) {
-    const t = ts(e.timestamp);
-    if (!Number.isFinite(t)) continue;
-    const i = Math.min(n - 1, Math.floor((t - day0) / DAY / bucket));
-    const c = d.contractByKey.get(`${e.chain}:${e.contract}`);
-    const sk = opts.byCluster ? (c && c.cluster_id) || '' : 'all';
-    series.add(sk);
-    bins[i].set(sk, (bins[i].get(sk) || 0) + 1);
-  }
-  const order = [...series].sort();
-  const totals = bins.map((b) => [...b.values()].reduce((a, x) => a + x, 0));
-  const maxV = niceMax(Math.max(...totals));
-
-  const W = 800; const H = opts.height || 190;
-  const m = { l: 30, r: 6, t: 8, b: 22 };
-  const pw = W - m.l - m.r; const ph = H - m.t - m.b;
-  const bw = pw / n;
-  const gap = bw > 4 ? Math.min(2, bw * 0.25) : 0;
-  const y = (v) => m.t + ph - (v / maxV) * ph;
-
-  const peakIdx = totals.indexOf(Math.max(...totals));
-  const total = totals.reduce((a, x) => a + x, 0);
-  const unit = bucket === 7 ? 'week' : 'day';
   const svg = s('svg', {
-    class: 'chart', viewBox: `0 0 ${W} ${H}`, role: 'img', preserveAspectRatio: 'xMidYMid meet',
-    'aria-label': `${opts.title || 'Config updates'}: ${total} events over ${spanDays} days, peak ${totals[peakIdx]} per ${unit} (${dayLabel(day0 + peakIdx * bucket * DAY)}).`,
+    class: 'chart', viewBox: `0 0 ${W} ${H}`, role: 'img',
+    'aria-label': `${opts.title || 'Changes'} per ${unit}, ${label(bins[0].start)} to ${label(bins[n - 1].start)}. The peak was ${max} from ${label(bins[peak].start)}; the latest has ${bins[n - 1].count}.`,
   });
-
-  for (const v of [0, maxV / 2, maxV]) {
-    const yy = y(v);
-    svg.append(s('line', { class: v === 0 ? 'axis' : 'grid-line', x1: m.l, x2: W - m.r, y1: yy, y2: yy }));
-    if (Number.isInteger(v)) svg.append(s('text', { x: m.l - 6, y: yy + 3, 'text-anchor': 'end' }, String(v)));
-  }
-
-  // x labels: first of each month (daily) or every ~4th bucket
-  let lastLabelX = -100;
-  for (let i = 0; i < n; i++) {
-    const t = day0 + i * bucket * DAY;
-    const dt = new Date(t);
-    const isTick = bucket === 1 ? (dt.getUTCDate() === 1 || i === 0) : i % 4 === 0;
-    const x = m.l + i * bw;
-    if (isTick && x - lastLabelX > 46) {
-      svg.append(s('line', { class: 'axis', x1: x, x2: x, y1: m.t + ph, y2: m.t + ph + 4 }));
-      svg.append(s('text', { x, y: H - 6, 'text-anchor': 'start' }, dayLabel(t)));
-      lastLabelX = x;
-    }
-  }
-
-  const readout = h('div', { class: 'chart-readout', 'aria-live': 'off' }, `${total} updates · hover a bar for detail`);
-  const nameOf = (sk) => {
-    if (!opts.byCluster) return 'updates';
-    if (!sk) return 'unclustered';
-    const c = d.clusterById.get(sk);
-    return c && c.name ? `${sk} ${c.name}` : sk;
-  };
-
   bins.forEach((b, i) => {
-    if (!totals[i]) return;
-    const x = m.l + i * bw + gap / 2;
-    const g = s('g');
-    let acc = 0;
-    const parts = [];
-    for (const sk of order) {
-      const v = b.get(sk) || 0;
-      if (!v) continue;
-      const y1 = y(acc + v); const y0 = y(acc);
-      g.append(s('rect', {
-        class: `bar ${opts.byCluster ? slotClass(d, sk) : 'acc'}`, x: x.toFixed(2), y: y1.toFixed(2),
-        width: Math.max(1, bw - gap).toFixed(2), height: Math.max(0.5, y0 - y1).toFixed(2),
-      }));
-      acc += v;
-      parts.push(`${nameOf(sk)}: ${v}`);
-    }
-    const label = `${dayLabel(day0 + i * bucket * DAY)}${bucket > 1 ? ' (week)' : ''}: ${totals[i]} update${totals[i] > 1 ? 's' : ''}${opts.byCluster ? ` (${parts.join(', ')})` : ''}`;
-    g.append(s('title', null, label));
-    g.append(s('rect', { x: m.l + i * bw, y: m.t, width: bw, height: ph, fill: 'transparent' }));
-    g.addEventListener('mouseenter', () => { readout.textContent = label; });
-    svg.append(g);
+    const height = b.count ? Math.max(3, base - y(b.count)) : 1;
+    svg.append(s('g', null,
+      s('rect', { class: i === peak || i === n - 1 ? 'bar key' : 'bar', x: (mid(i) - bar / 2).toFixed(1), y: (base - height).toFixed(1), width: bar.toFixed(1), height: height.toFixed(1), rx: Math.min(5, bar / 2, height / 2).toFixed(1) }),
+      s('title', null, `From ${label(b.start)}: ${fmtNum(b.count)}`)));
   });
-
-  wrap.append(svg, readout);
-  if (opts.byCluster) {
-    const legend = h('div', { class: 'legend' });
-    for (const sk of order) {
-      legend.append(h('span', null, h('span', { class: `swatch ${slotClass(d, sk, 'sw')}` }), nameOf(sk)));
-    }
-    wrap.append(legend);
+  const anchor = (x) => (x < 26 ? 'start' : x > W - 26 ? 'end' : 'middle');
+  const value = (i) => svg.append(s('text', { class: 'val', x: mid(i), y: y(bins[i].count) - 7, 'text-anchor': anchor(mid(i)) }, fmtNum(bins[i].count)));
+  value(peak);
+  if (n - 1 !== peak && mid(n - 1) - mid(peak) > 34) value(n - 1);
+  // Dates: both ends, plus the peak where it has room.
+  const date = (i, a) => svg.append(s('text', { class: 'tick', x: a === 'start' ? Math.max(0, mid(i) - bar / 2) : a === 'end' ? Math.min(W, mid(i) + bar / 2) : mid(i), y: H - 4, 'text-anchor': a }, label(bins[i].start)));
+  if (n === 1) date(0, 'middle');
+  else {
+    const roomy = slot * n > 130;
+    if (roomy) date(0, 'start');
+    date(n - 1, roomy ? 'end' : 'middle');
+    if (mid(peak) - mid(0) > 92 && mid(n - 1) - mid(peak) > 92) date(peak, 'middle');
   }
-  return wrap;
+  return h('figure', { class: 'chart-fig' }, svg, opts.caption ? h('figcaption', null, opts.caption) : null);
+}
+
+/** A bar whose length is relative to `max`, for one row of a list. */
+export function spanBar(value, max) {
+  const w = Math.max(5, (value / Math.max(1, max)) * 100);
+  return s('svg', { class: 'span-bar', viewBox: '0 0 100 12', preserveAspectRatio: 'none', 'aria-hidden': 'true' },
+    s('rect', { x: 0, y: 0, width: w.toFixed(1), height: 12 }));
 }
