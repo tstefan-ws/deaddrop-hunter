@@ -30,55 +30,58 @@
 }
 
 /* ---------- colours ----------
-   Mailbox blue is the brand and every action. Red means one thing: live now. */
+   We secure's black, charcoal and red (#e5174d). Red is kept for the current page, the main
+   button and whatever is live now, so it still stands out. Links and other controls are charcoal. */
 :root {
   color-scheme: light;
   --sans: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
   --mono: "Spline Sans Mono", ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace;
   --pad: clamp(20px, 4vw, 48px);
 
+  --brand: #e5174d;
+  --brand-hover: #c40f3e;
   --ground: #ffffff;
-  --side: #e8eefb;
-  --ink: #10204a;
-  --ink-2: #3b4a75;
-  --ink-3: #56648c;
-  --row: #d3dbee;
-  --control: #7486b8;
-  --link: #1d3b8f;
-  --link-hover: #0e2260;
-  --action: #1d3b8f;
+  --side: #f4f4f5;
+  --ink: #222224;
+  --ink-2: #4a4a4d;
+  --ink-3: #646468;
+  --row: #dededf;
+  --control: #818186;
+  --link: #222224;
+  --link-hover: #c40f3e;
+  --action: #323233;
   --on-action: #ffffff;
-  --live: #c70f42;
+  --live: #c40f3e;
   --warn: #fce9ee;
   --add: #0c6b4b;
-  --focus: #e0144c;
+  --focus: #2d62ff;
 
-  --rail: #1d3b8f;
-  --rail-hover: #2c4da8;
-  --rail-line: #5572c4;
-  --rail-soft: #d5dffa;
-  --hero: #2b4caa;
+  --rail: #000000;
+  --rail-hover: #2a2a2c;
+  --rail-line: #4a4a4d;
+  --rail-soft: #d2d2d6;
+  --hero: #000000;
 
-  --node-wallet: #1d3b8f;
-  --node-contract: #5a78cc;
-  --node-ioc: #7a3f9d;
+  --node-wallet: #222224;
+  --node-contract: #6b6b70;
+  --node-ioc: #5b2a86;
   --node-payout: #0c6b4b;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --ground: #0f1938; --side: #1a2750; --ink: #eaeffc; --ink-2: #bcc8ea; --ink-3: #9fadd6; --row: #2a3866; --control: #6d7fb5;
-    --link: #a9c0ff; --link-hover: #d3dfff; --action: #a9c0ff; --on-action: #0f1938; --live: #ff8aa6; --warn: #4a1a31; --add: #7fdcb6; --focus: #ff7a9a;
-    --rail: #172c6b; --rail-hover: #25408f; --rail-line: #4560ae; --hero: #23408f;
-    --node-wallet: #a9c0ff; --node-contract: #6f8fe6; --node-ioc: #d3a5ee; --node-payout: #7fdcb6;
+    --ground: #141415; --side: #202022; --ink: #f4f4f5; --ink-2: #c9c9cd; --ink-3: #a5a5ab; --row: #343437; --control: #7c7c83;
+    --link: #f4f4f5; --link-hover: #ff8fa9; --action: #f4f4f5; --on-action: #141415; --live: #ff7896; --warn: #451522; --add: #7fdcb6; --focus: #8fabff;
+    --rail: #000000; --rail-hover: #2a2a2c; --rail-line: #4a4a4d; --hero: #000000;
+    --node-wallet: #f4f4f5; --node-contract: #a5a5ab; --node-ioc: #cfa6f2; --node-payout: #7fdcb6;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --ground: #0f1938; --side: #1a2750; --ink: #eaeffc; --ink-2: #bcc8ea; --ink-3: #9fadd6; --row: #2a3866; --control: #6d7fb5;
-  --link: #a9c0ff; --link-hover: #d3dfff; --action: #a9c0ff; --on-action: #0f1938; --live: #ff8aa6; --warn: #4a1a31; --add: #7fdcb6; --focus: #ff7a9a;
-  --rail: #172c6b; --rail-hover: #25408f; --rail-line: #4560ae; --hero: #23408f;
-  --node-wallet: #a9c0ff; --node-contract: #6f8fe6; --node-ioc: #d3a5ee; --node-payout: #7fdcb6;
+  --ground: #141415; --side: #202022; --ink: #f4f4f5; --ink-2: #c9c9cd; --ink-3: #a5a5ab; --row: #343437; --control: #7c7c83;
+  --link: #f4f4f5; --link-hover: #ff8fa9; --action: #f4f4f5; --on-action: #141415; --live: #ff7896; --warn: #451522; --add: #7fdcb6; --focus: #8fabff;
+  --rail: #000000; --rail-hover: #2a2a2c; --rail-line: #4a4a4d; --hero: #000000;
+  --node-wallet: #f4f4f5; --node-contract: #a5a5ab; --node-ioc: #cfa6f2; --node-payout: #7fdcb6;
 }
 
 /* ---------- base ---------- */
@@ -126,16 +129,16 @@ time { font-variant-numeric: tabular-nums; }
 .menu-toggle { display: none; }
 .search { display: grid; gap: 6px; padding: 0 4px; }
 .search label { font-size: 14px; color: var(--rail-soft); padding: 0 10px; }
-.search input { width: 100%; min-height: 44px; padding: 0 10px; border: 0; border-radius: 6px; background: #fff; color: #10204a; }
-.search input::placeholder { color: #56648c; }
+.search input { width: 100%; min-height: 44px; padding: 0 10px; border: 0; border-radius: 6px; background: #fff; color: #222224; }
+.search input::placeholder { color: #646468; }
 .nav { display: grid; gap: 2px; }
 .nav a, .rail-link {
   display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 14px; border-radius: 6px;
   color: #fff; text-decoration: none; background: transparent; border: 0; cursor: pointer; text-align: left;
 }
 .nav a:hover, .rail-link:hover, .powered a:hover { background: var(--rail-hover); color: #fff; }
-.nav a[aria-current="page"] { background: #fff; color: #1d3b8f; font-weight: 600; }
-.badge { min-width: 24px; padding: 1px 7px; border-radius: 12px; background: #c70f42; color: #fff; font-size: 14px; font-weight: 600; text-align: center; }
+.nav a[aria-current="page"] { background: var(--brand); color: #fff; font-weight: 600; }
+.badge { min-width: 24px; padding: 1px 7px; border-radius: 12px; background: #fff; color: #c40f3e; font-size: 14px; font-weight: 600; text-align: center; }
 .rail-foot { margin-top: auto; display: grid; gap: 2px; }
 .rail-link { font-size: 15px; color: var(--rail-soft); min-height: 40px; }
 .rail-link.late { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
@@ -216,8 +219,8 @@ time { font-variant-numeric: tabular-nums; }
 .btn:disabled { opacity: 0.5; cursor: not-allowed; }
 .btn-solid, .side .btn-solid { border-color: var(--action); background: var(--action); color: var(--on-action); }
 .btn-solid:hover, .side .btn-solid:hover { background: var(--link-hover); border-color: var(--link-hover); color: var(--on-action); }
-.hero .btn-solid { border-color: #fff; background: #fff; color: #1d3b8f; }
-.hero .btn-solid:hover { background: #d5dffa; border-color: #d5dffa; color: #0e2260; }
+.hero .btn-solid { border-color: var(--brand); background: var(--brand); color: #fff; }
+.hero .btn-solid:hover { background: var(--brand-hover); border-color: var(--brand-hover); color: #fff; }
 .btn-line { border: 2px solid #fff; color: #fff; }
 .btn-line:hover { background: var(--rail-hover); color: #fff; }
 .btn-line[aria-pressed="true"] { background: var(--rail); }
@@ -274,6 +277,7 @@ td .btn-row.tight { margin-left: -10px; }
   min-height: 44px; margin: -6px 0 -6px -10px; padding: 6px 10px; border: 0; border-radius: 6px; background: none; color: var(--link);
   font: 500 15px/1.4 var(--mono); text-align: left; cursor: pointer;
 }
+.pick:not([aria-pressed="true"]) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .pick:hover { background: var(--side); }
 .pick[aria-pressed="true"] { background: var(--action); color: var(--on-action); }
 
