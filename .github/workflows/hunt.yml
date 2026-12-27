@@ -1,7 +1,7 @@
 name: hunt
 
-# Scheduled sweep: run the hunter, commit changed data/ back to the branch,
-# then rebuild and deploy the GitHub Pages dashboard (reusable deploy-pages.yml).
+# Scheduled sweep: run the hunter, commit changed data/ back to the branch and have
+# deploy-pages.yml rebuild the GitHub Pages dashboard, during the run and once at its end.
 
 on:
   schedule:
@@ -53,6 +53,7 @@ jobs:
     timeout-minutes: 350
     permissions:
       contents: write
+      actions: write   # start deploy-pages.yml while the run is still going
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
@@ -87,12 +88,16 @@ jobs:
           INPUT_HUNTS: ${{ inputs.hunts }}
           LOOP_MINUTES: ${{ inputs.loop_minutes || '330' }}
           GAP_SECONDS: ${{ inputs.gap_seconds || '300' }}
+          PAGES_TOKEN: ${{ github.token }}
+          # Same condition as the deploy job: only the default branch is published.
+          PUBLISH_SITE: ${{ github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch }}
         id: commit
         run: |
           # Drop empty variables so the CLI sees "unset" rather than "".
           for v in ETHERSCAN_API_KEY DUNE_API_KEY TRONGRID_API_KEY DDH_RPC_BSC DDH_RPC_BSC_TESTNET DDH_RPC_SOLANA VT_API_KEY; do
             if [ -z "${!v}" ]; then unset "$v"; fi
           done
+          export -n PAGES_TOKEN   # for request_deploy only; the hunter does not need it
           args=(--config config/hunts.toml --data data)
           if [ -n "$INPUT_CHAINS" ]; then args+=(--chains "$INPUT_CHAINS"); fi
           if [ -n "$INPUT_DAYS" ];   then args+=(--days "$INPUT_DAYS"); fi
@@ -120,6 +125,7 @@ jobs:
             for i in 1 2 3; do
               if git push -q origin "HEAD:${GITHUB_REF_NAME}"; then
                 committed=$((committed + 1))
+                deploy_due=1
                 echo "cycle $1: pushed"
                 return 0
               fi
@@ -127,6 +133,24 @@ jobs:
               git pull -q --rebase origin "${GITHUB_REF_NAME}" || true
             done
             echo "::warning::cycle $1: could not push"
+          }
+          # A push made with GITHUB_TOKEN starts no workflow, but a dispatch does. At most one
+          # every 15 minutes; a push inside that window, or a failed request, stays due and is
+          # retried after the next cycle. Nothing here may end the hunt.
+          deploy_due=0
+          last_deploy=-900
+          request_deploy() {
+            if [ "$PUBLISH_SITE" != true ] || [ "$deploy_due" -eq 0 ]; then return 0; fi
+            if [ $(( SECONDS - last_deploy )) -lt 900 ]; then return 0; fi
+            if GH_TOKEN="$PAGES_TOKEN" timeout 60 gh api --silent -X POST \
+              "repos/${GITHUB_REPOSITORY}/actions/workflows/deploy-pages.yml/dispatches" \
+              -f ref="${GITHUB_REF_NAME}"; then
+              deploy_due=0
+              last_deploy=$SECONDS
+              echo "cycle $1: site deploy requested"
+            else
+              echo "::warning::cycle $1: could not request a site deploy"
+            fi
           }
           deadline=$(( SECONDS + 60 * ${LOOP_MINUTES:-330} ))
           cycle=0
@@ -140,6 +164,8 @@ jobs:
             publish_data "$cycle"
             [ "${LOOP_MINUTES:-330}" -gt 0 ] || break
             [ "$SECONDS" -lt "$deadline" ] || break
+            # After the exits above: the deploy job publishes what the last cycle pushed.
+            request_deploy "$cycle"
             sleep "${GAP_SECONDS:-300}"
           done
           echo "ran $cycle cycle(s); committed $committed time(s)"

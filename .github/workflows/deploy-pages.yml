@@ -2,7 +2,7 @@ name: deploy-pages
 
 # Builds the static dashboard (web/ + data/ + exported feeds) and deploys it to
 # GitHub Pages. Runs on its own when the dashboard or site builder changes on the
-# default branch, and is called by hunt.yml after every scheduled hunt.
+# default branch. hunt.yml dispatches it after pushing data and calls it when a run ends.
 # Repository settings: Settings -> Pages -> Source = "GitHub Actions".
 
 on:
@@ -13,8 +13,8 @@ on:
       - "scripts/build_site.py"
       - "src/deaddrop_hunter/exporters/**"
       - ".github/workflows/deploy-pages.yml"
-  # A hunt run lasts hours and pushes its findings as it goes, so the site cannot wait for
-  # the run to end to be rebuilt. This publishes whatever is in the repo, once an hour.
+  # Fallback for a dispatch from hunt.yml that failed. GitHub delays or drops scheduled
+  # runs, often by hours, so this alone does not keep the site current.
   schedule:
     - cron: "41 * * * *"
   workflow_dispatch:

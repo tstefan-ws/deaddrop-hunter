@@ -95,7 +95,8 @@ scripts/watch.sh --interval 300 --push --no-site     # a cycle every 5 minutes, 
 It loads `.env`, holds a lock so cycles never overlap, survives a failed cycle, and stops
 cleanly on Ctrl-C. Pair it with the systemd unit below, or just leave it in a terminal.
 
-Changes to `web/`,
+While a run is going, `hunt.yml` starts `deploy-pages.yml` after it pushes data, at most once
+every 15 minutes. The hourly schedule of `deploy-pages.yml` is only a fallback. Changes to `web/`,
 `scripts/build_site.py` or the exporters on `main` redeploy the site via `deploy-pages.yml`.
 
 ### Troubleshooting

@@ -96,7 +96,7 @@ sequenceDiagram
     S->>H: start (concurrency group: one hunt at a time)
     H->>H: pip install and run hunt with secrets as env
     H->>G: commit data/ as github-actions[bot] data commit, only if changed
-    H->>D: needs: hunt, ref = branch tip (includes the new data commit)
+    H->>D: workflow_dispatch after a push, at most every 15 min, and a call when the run ends
     D->>D: export all formats into site/feeds
     D->>D: build_site.py into site/, feeds kept
     D->>P: upload-pages-artifact + deploy-pages
@@ -109,7 +109,7 @@ sequenceDiagram
   YARA compile (libyara + YARA-X) with a positive control, `suricata -T` on the Suricata rules,
   SID range check, and `bash -n` + shellcheck on `scripts/*.sh`.
 - Data commits made with `GITHUB_TOKEN` do not trigger other workflows; that is why `hunt.yml`
-  calls the deploy workflow directly.
+  dispatches and calls the deploy workflow itself.
 
 ## Self-hosted flow (WSL / Linux / Docker)
 
