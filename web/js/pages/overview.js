@@ -1,149 +1,117 @@
-// Latest: what operators wrote into their contracts this week, with the evidence for one address on top.
-import { h, copyText } from '../dom.js';
+// Overview: the state of everything we track on one page. Each number leads to the list behind it.
+import { h, s } from '../dom.js';
 import { fmtDate, fmtNum, iocName, chainLabel, timeEl, ts } from '../fmt.js';
-import { writtenAddresses } from '../data.js';
-import { activityChart, weeklyBins } from '../charts.js';
-import { knownOperator, FEATURED } from '../known.js';
-import { hero, section, choice, searchField, count, contractLink, walletLink, watchButton, clusterHref, operatorName } from '../ui.js';
+import { writtenAddresses, key } from '../data.js';
+import { periodChart, barList } from '../charts.js';
+import { LEVELS, severityOf, severityTag, levelRank } from '../severity.js';
+import { pageHead, choice, chainFilter, clusterPill, contractLink, count, dataAge } from '../ui.js';
 
 const DAY = 86400000;
-const WEEKS = 12;
+const PERIODS = [['7', '7 days'], ['30', '30 days'], ['90', '90 days']];
+const TYPES = [['domain', 'Domains'], ['url', 'Web addresses'], ['ipv4', 'IP addresses'], ['ipv6', 'IPv6 addresses'], ['xmr-wallet', 'Monero wallets'], ['btc-wallet', 'Bitcoin wallets']];
+let period = '30'; // kept while the page is open, so coming back shows the same view
 
-function trendCaption(bins, endIso) {
-  if (bins.length < 2) return null;
-  const [before, last] = bins.slice(-2).map((b) => b.count);
-  const running = ts(endIso) < bins[bins.length - 1].start + 7 * DAY;
-  const move = last > before ? `up from ${before}` : last < before ? `down from ${before}` : 'the same as';
-  return `Contract changes recorded per week. ${running ? 'This week has' : 'The latest week has'} ${last}${running ? ' so far' : ''}, ${move} the week before.`;
+const panel = (title, children, opts = {}) => h('section', { class: ['panel', opts.cls] },
+  h('div', { class: 'panel-head' }, h('h2', null, title), opts.link ? h('a', { href: opts.link[1] }, opts.link[0]) : null), children);
+
+function stat(label, value, note, href) {
+  return h('li', null, h('a', { href }, h('span', { class: 'stat-label' }, label), h('strong', null, fmtNum(value)), h('span', { class: 'stat-note' }, note)));
 }
 
-function detail(d, row, isNewest, chart) {
-  const { event: e, ioc, contract: c } = row;
-  const shown = iocName(ioc);
-  const known = knownOperator(c.cluster_id);
-  const siblings = d.contracts.filter((x) => x.cluster_id === c.cluster_id && x.evidence === 'decoded').length;
-  const who = known ? [h('a', { href: clusterHref(c.cluster_id) }, known.name), '. ', known.about, ' ']
-    : 'We found no public report that names this operator. ';
-  const copy = h('button', { type: 'button', class: 'btn btn-solid', onclick: () => copyText(shown, 'the address') }, 'Copy address');
-  return hero({
-    lead: `${isNewest ? 'Newest address, written' : 'Written'} ${fmtDate(e.timestamp)} UTC on ${chainLabel(e.chain)}`,
-    title: shown, long: shown.length > 24,
-    about: [who, siblings > 1 ? `The same operator controls ${count(siblings, 'confirmed contract')} in our data.` : 'This is the operator’s only confirmed contract in our data.'],
-    facts: [
-      ['Contract', contractLink(e.chain, e.contract, true)],
-      ['Wallet', e.from ? walletLink(d, e.chain, e.from, true) : 'Unknown'],
-    ],
-    actions: [copy, e.from && d.walletByKey.has(`${e.chain}:${e.from}`)
-      ? watchButton(d, 'wallet', e.chain, e.from, { cls: 'btn btn-line' })
-      : watchButton(d, 'contract', e.chain, e.contract, { cls: 'btn btn-line' })],
-    aside: chart,
-  });
-}
-
-function changesTable(d, rows, title, onSelect) {
-  const st = { q: '', chain: '' };
-  const chains = [...new Set(rows.map((r) => r.event.chain))];
-  const status = h('p', { role: 'status', class: 'sub' });
-  const body = h('tbody');
-  const none = h('p', { class: 'empty', hidden: true }, 'Nothing here matches. Clear the search or choose All chains.');
-  const wrap = h('div', { class: 'table-wrap' }, h('table', { class: 'latest' },
-    h('caption', { class: 'visually-hidden' }, title),
-    h('thead', null, h('tr', null, ['When (UTC)', 'New address', 'Known as', 'Wallet', 'Chain'].map((t) => h('th', { scope: 'col' }, t)))), body));
-  const buttons = new Map();
-
-  const trs = rows.map((r, i) => {
-    const { event: e, ioc, contract: c } = r;
-    const btn = h('button', { type: 'button', class: 'pick mono', 'aria-pressed': i === 0 ? 'true' : 'false', onclick: () => {
-      buttons.forEach((b, k) => b.setAttribute('aria-pressed', k === r ? 'true' : 'false'));
-      onSelect(r, i === 0);
-    } }, iocName(ioc));
-    buttons.set(r, btn);
-    const known = knownOperator(c.cluster_id);
-    const text = [ioc.value, iocName(ioc), known ? known.name : '', e.from || '', e.contract].join(' ').toLowerCase();
-    return { r, text, tr: h('tr', null,
-      h('td', null, timeEl(e.timestamp)),
-      h('th', { scope: 'row' }, btn),
-      h('td', null, known ? h('a', { href: clusterHref(c.cluster_id) }, known.name) : h('span', { class: 'faint' }, 'No public match')),
-      h('td', { class: 'nowrap' }, e.from ? walletLink(d, e.chain, e.from) : ''),
-      h('td', { class: 'nowrap' }, chainLabel(e.chain))) };
-  });
-  body.append(...trs.map((x) => x.tr));
-
-  const apply = () => {
-    const q = st.q.trim().toLowerCase();
-    let shown = 0;
-    for (const { r, text, tr } of trs) {
-      tr.hidden = !((!st.chain || r.event.chain === st.chain) && (!q || text.includes(q)));
-      if (!tr.hidden) shown += 1;
-    }
-    none.hidden = shown > 0;
-    wrap.hidden = shown === 0;
-    status.textContent = `${shown === rows.length ? `Showing all ${count(shown, 'address', 'addresses')}.` : `Showing ${shown} of ${count(rows.length, 'address', 'addresses')}.`} Choose one to see its evidence above.`;
-  };
-  apply();
-  return section(title, [
-    h('div', { class: 'filters' },
-      searchField('Search', 'Domain, wallet or kit', '', (v) => { st.q = v; apply(); }),
-      chains.length > 1 ? choice('Chain', [['', 'All chains'], ...chains.map((c) => [c, chainLabel(c)])], '', (v) => { st.chain = v; apply(); }) : null),
-    status, wrap, none]);
-}
-
-function featured(d) {
-  const items = FEATURED.filter((id) => d.clusterById.has(id)).map((id) => {
-    const own = d.contracts.filter((c) => c.cluster_id === id && c.evidence === 'decoded');
-    const changes = own.reduce((n, c) => n + c.update_count, 0);
-    const chains = [...new Set(own.map((c) => chainLabel(c.chain)))].join(' and ');
-    return h('li', null, h('a', { href: clusterHref(id) }, operatorName(d, id)),
-      h('span', null, `${count(own.length, 'confirmed contract')} on ${chains}, changed ${count(changes, 'time')}. ${knownOperator(id).about}`));
-  });
-  if (!items.length) return null;
-  return section('Operators to know', h('ul', { class: 'known' }, items), h('a', { href: '#/clusters' }, 'See every operator'));
-}
-
-export function useTheData(d) {
-  return h('section', { class: 'side' },
-    h('h2', null, 'Use the data'),
-    h('p', null, 'Free to use, no account needed. Shared services such as public mining pools are left out of the blocklist.'),
-    d.sample ? h('p', null, 'Downloads appear on the published site.') : [
-      h('a', { class: 'btn btn-solid', href: './feeds/txt/domains.txt', download: '' }, 'Download the domain blocklist'),
-      h('p', null, 'Also as ', h('a', { href: '#/feeds' }, 'IP list, CSV, STIX, MISP and JSON'), '.')]);
+/** One bar split by level, with the same numbers in the list under it. */
+function severityPanel(groups) {
+  const total = groups.reduce((n, g) => n + g.n, 0);
+  const bar = s('svg', { class: 'sev-bar', viewBox: '0 0 400 14', preserveAspectRatio: 'none', 'aria-hidden': 'true' });
+  let x = 0;
+  for (const g of groups) {
+    if (!g.n) continue;
+    const w = (g.n / total) * 400;
+    bar.append(s('rect', { class: `fill-${g.id}`, x: x.toFixed(1), y: 0, width: Math.max(2, w - 2).toFixed(1), height: 14 }));
+    x += w;
+  }
+  return panel('Operators by severity', [
+    total ? bar : null,
+    h('ul', { class: 'levels' }, groups.map((g) => h('li', null, h('a', { href: `#/clusters?severity=${g.id}` },
+      severityTag(g.id), h('span', { class: 'rule' }, g.rule), h('strong', null, fmtNum(g.n)))))),
+    h('p', { class: 'note' }, 'The level shows how recently an operator changed a confirmed contract. It does not measure damage.'),
+  ]);
 }
 
 export function renderOverview(ctx) {
   const { d } = ctx;
-  const end = d.meta.generated_at;
-  const recent = d.events.filter((e) => ts(e.timestamp) > ts(end) - 7 * DAY);
-  let rows = writtenAddresses(d, recent);
-  let title = 'What operators changed this week';
-  if (!rows.length) {
-    rows = writtenAddresses(d, d.events).slice(0, 10);
-    title = 'The latest changes we have';
+  const now = ts(d.meta.generated_at);
+  const contracts = d.contracts.filter(ctx.inChain);
+  const events = d.events.filter(ctx.inChain);
+  const iocs = d.iocs.filter((i) => ctx.inChain(i) && !i.type.startsWith('evm-')); // the same set the IOCs page opens with
+  const byOperator = new Map();
+  for (const c of contracts) {
+    if (!c.cluster_id) continue;
+    if (!byOperator.has(c.cluster_id)) byOperator.set(c.cluster_id, []);
+    byOperator.get(c.cluster_id).push(c);
   }
-  const chart = activityChart(d.events, { endIso: end, weeks: WEEKS, title: 'Contract changes', caption: trendCaption(weeklyBins(d.events, end, WEEKS), end) });
+  const operators = [...byOperator].map(([id, list]) => ({ id, list, level: severityOf(list, d.meta.generated_at), last: Math.max(...list.map((c) => ts(c.last_seen) || 0)) }));
+  const groups = LEVELS.map((l) => ({ ...l, n: operators.filter((o) => o.level === l.id).length }));
+  const stored = iocs.filter((i) => i.current);
+  const live = contracts.filter((c) => c.evidence === 'decoded' && c.status === 'active').length;
+  const confirmed = contracts.filter((c) => c.evidence === 'decoded').length;
 
-  const page = h('div');
-  let top = rows.length ? detail(d, rows[0], true, chart)
-    : hero({ title: 'Malware addresses hidden in public blockchains', about: 'No addresses have been recorded yet.', aside: chart });
-  const live = h('p', { role: 'status', class: 'visually-hidden' });
-  const select = (r, newest) => {
-    const next = detail(d, r, newest, chart);
-    top.replaceWith(next);
-    top = next;
-    live.textContent = `Showing the evidence for ${iocName(r.ioc)}`;
-    if (top.getBoundingClientRect().bottom < 200) top.scrollIntoView();
+  const body = h('div', { class: 'board' });
+  const draw = () => {
+    const days = Number(period);
+    const within = (e, from, to) => { const age = (now - ts(e.timestamp)) / DAY; return age >= from && age < to; };
+    const current = events.filter((e) => within(e, 0, days));
+    const before = events.filter((e) => within(e, days, days * 2)).length;
+    const diff = current.length - before;
+    const changesBy = new Map();
+    for (const e of current) {
+      const c = d.contractByKey.get(key(e.chain, e.contract));
+      if (c && c.cluster_id) changesBy.set(c.cluster_id, (changesBy.get(c.cluster_id) || 0) + 1);
+    }
+    const chains = [...new Set(events.map((e) => e.chain))].map((c) => ({ label: chainLabel(c), n: current.filter((e) => e.chain === c).length }))
+      .filter((r) => r.n).sort((a, b) => b.n - a.n);
+    const urgent = operators.filter((o) => o.level === 'critical' || o.level === 'high')
+      .sort((a, b) => levelRank(a.level) - levelRank(b.level) || (changesBy.get(b.id) || 0) - (changesBy.get(a.id) || 0) || b.last - a.last).slice(0, 8);
+    const newest = writtenAddresses(d, events.slice(0, 400)).slice(0, 6);
+    const written = new Map();
+    for (const r of writtenAddresses(d, events)) if (!written.has(r.contract.cluster_id)) written.set(r.contract.cluster_id, r.ioc);
+
+    body.replaceChildren(
+      h('ul', { class: 'stats' },
+        stat('Critical operators', groups[0].n, 'Changed in the last 7 days', '#/clusters?severity=critical'),
+        stat('Addresses stored now', stored.length, `${fmtNum(iocs.length - stored.length)} more were replaced`, '#/iocs?current=1'),
+        stat('Live contracts', live, `Of ${fmtNum(confirmed)} confirmed`, '#/contracts?status=active'),
+        stat(`Changes in ${days} days`, current.length, diff === 0 ? `Same as the ${days} days before` : `${fmtNum(Math.abs(diff))} ${diff > 0 ? 'more' : 'fewer'} than the ${days} days before`, '#/latest')),
+      h('div', { class: 'cols wide-right' },
+        severityPanel(groups),
+        panel('Contract changes', periodChart(current, d.meta.generated_at, days))),
+      panel('Operators to look at first', urgent.length ? h('div', { class: 'table-wrap' }, h('table', { class: 'urgent' },
+        h('caption', { class: 'visually-hidden' }, 'Critical and high operators, most changes first'),
+        h('thead', null, h('tr', null, ['Severity', 'Operator', 'Newest address', `Changes in ${days} days`, 'Last change'].map((t, i) => h('th', { scope: 'col', class: i === 3 ? 'num' : null }, t)))),
+        h('tbody', null, urgent.map((o) => h('tr', null,
+          h('td', null, severityTag(o.level)),
+          h('th', { scope: 'row' }, clusterPill(d, o.id)),
+          h('td', { class: 'mono addr' }, written.has(o.id) ? iocName(written.get(o.id)) : h('span', { class: 'faint' }, 'None found')),
+          h('td', { class: 'num', 'data-label': `Changes in ${days} days` }, fmtNum(changesBy.get(o.id) || 0)),
+          h('td', { 'data-label': 'Last change' }, timeEl(new Date(o.last).toISOString())))))))
+        : h('p', { class: 'empty' }, 'No operator changed a confirmed contract in the last 30 days.'), { link: ['See all operators', '#/clusters'] }),
+      h('div', { class: 'cols three' },
+        panel('Newest addresses', newest.length ? h('ul', { class: 'newest' }, newest.map((r) => h('li', null,
+          h('span', { class: 'mono' }, iocName(r.ioc)),
+          h('span', { class: 'note' }, timeEl(r.event.timestamp), ' in ', contractLink(r.event.chain, r.event.contract))))) : h('p', { class: 'empty' }, 'No address read yet.'), { link: ['See the latest', '#/latest'] }),
+        panel(`Changes by chain, ${days} days`, chains.length ? barList(chains) : h('p', { class: 'empty' }, 'No changes in this period.')),
+        panel('Addresses stored now', barList(TYPES.map(([t, label]) => ({ label, n: stored.filter((i) => i.type === t).length, href: `#/iocs?type=${t}&current=1` })).filter((r) => r.n).sort((a, b) => b.n - a.n)), { link: ['See all IOCs', '#/iocs'] })));
   };
+  draw();
 
-  const confirmed = d.contracts.filter((c) => c.evidence === 'decoded');
-  const active = confirmed.filter((c) => c.status === 'active').length;
-  const unchecked = d.contracts.length - confirmed.length;
-
-  page.append(top, live, h('div', { class: 'page' },
-    rows.length ? changesTable(d, rows, title, select) : '',
-    h('p', { class: 'statement' },
-      h('a', { class: 'live', href: '#/contracts?status=active' }, `${count(active, 'confirmed dead drop is', 'confirmed dead drops are')} live.`),
-      ` Another ${fmtNum(confirmed.length - active)} have been quiet for 30 days or more`,
-      unchecked ? [', and ', h('a', { href: '#/contracts?show=possible' }, `${fmtNum(unchecked)} possible ones`), ' still need a person to check them.'] : '.'),
-    h('div', { class: 'split' }, h('div', { class: 'stack' }, featured(d)), useTheData(d))));
-  return page;
+  const age = dataAge(d.meta);
+  return h('div', { class: 'page' },
+    pageHead({
+      title: 'Overview',
+      sub: `Malware addresses hidden in public blockchains, and the operators who change them. Data from ${fmtDate(d.meta.generated_at)} UTC${age && age.state !== 'fresh' && !d.sample ? ', which is older than it should be' : ''}.`,
+      actions: h('a', { class: 'btn btn-solid', href: '#/feeds' }, 'Get the data'),
+    }),
+    h('div', { class: 'filters' },
+      h('div', { class: 'field period' }, h('span', null, 'Period'), choice('Period', PERIODS, period, (v) => { period = v; draw(); })),
+      chainFilter(ctx), h('p', { class: 'sub filter-note' }, `${count(operators.length, 'operator')} and ${count(contracts.length, 'contract')} tracked`)),
+    body);
 }
-

@@ -257,6 +257,6 @@ export function clusterGraph(d, cluster) {
   }
   draw();
   fig.append(wrap, h('figcaption', { class: 'graph-hint' },
-    h('span', null, narrow ? 'Swipe sideways to see every column. Tap a card for its page, or a stacked card to open it. ' : 'Point at a card to follow its connections. Click a stacked card to open it, or drag cards to rearrange them. ', 'Red lines lead to addresses that are stored now.'), reset));
+    h('span', null, narrow ? 'Swipe sideways to see every column. Tap a card for its page, or a stacked card to open it. ' : 'Point at a card to follow its connections. Click a stacked card to open it, or drag cards to rearrange them. ', 'Dark lines lead to addresses that are stored now.'), reset));
   return fig;
 }

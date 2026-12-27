@@ -4,6 +4,7 @@ import { loadData } from './data.js';
 import { prefs, watchlist, onWatchChange } from './store.js';
 import { fmtDate, relTime, RE_CHAIN, sanitize, normId } from './fmt.js';
 import { renderOverview } from './pages/overview.js';
+import { renderLatest } from './pages/latest.js';
 import { renderContracts, renderContract } from './pages/contracts.js';
 import { renderWallets, renderWallet } from './pages/wallets.js';
 import { renderIocs } from './pages/iocs.js';
@@ -21,7 +22,7 @@ let data = null;
 // ---- theme ----------------------------------------------------------------
 function effectiveTheme() {
   if (root.dataset.theme === 'light' || root.dataset.theme === 'dark') return root.dataset.theme;
-  return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  return 'light'; // the design is light first; dark is the reader's choice
 }
 function applyTheme(t) {
   if (t) root.dataset.theme = t; else delete root.dataset.theme;
@@ -61,6 +62,7 @@ function route(ctx) {
   if (ctx.parts.some((p) => !SEG_OK.test(p))) return ['overview', notFound('Page', ctx.parts.join('/'))];
   switch (section || '') {
     case '': return ['overview', renderOverview(ctx)];
+    case 'latest': return ['latest', renderLatest(ctx)];
     case 'contracts':
       if (a && b) return ['contracts', RE_CHAIN.test(a) ? renderContract(ctx, a, normId(b)) : notFound('Contract', b)];
       return ['contracts', renderContracts(ctx)];

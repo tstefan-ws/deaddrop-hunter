@@ -6,8 +6,9 @@ import { sortableTable } from '../table.js';
 import { activityChart, spanBar } from '../charts.js';
 import { clusterGraph } from '../graph.js';
 import { knownOperator } from '../known.js';
+import { LEVELS, severityOf, severityTag, levelRank } from '../severity.js';
 import {
-  pageHead, hero, section, split, kv, choice, chainFilter, searchField, count, statusPill, newPill, clusterPill, operatorName,
+  pageHead, hero, section, split, kv, choice, selectFilter, chainFilter, searchField, count, newPill, clusterPill, operatorName,
   contractLink, walletLink, watchButton, roleName, notFound,
 } from '../ui.js';
 import { contractTable, iocItems, syncQuery, timeline } from './contracts.js';
@@ -18,6 +19,7 @@ function summarise(d, cl) {
   const confirmed = contracts.filter((c) => c.evidence === 'decoded');
   return {
     cl, name: operatorName(d, cl.id), known: knownOperator(cl.id), contracts, confirmed,
+    severity: severityOf(contracts, d.meta.generated_at),
     changes: contracts.reduce((n, c) => n + c.update_count, 0),
     live: confirmed.some((c) => c.status === 'active'),
   };
@@ -26,13 +28,13 @@ function summarise(d, cl) {
 export function renderClusters(ctx) {
   const { d, query } = ctx;
   const rows = d.clusters.filter((c) => !ctx.chain || c.chains.includes(ctx.chain)).map((c) => summarise(d, c));
-  const st = { q: query.get('q') || '', show: query.get('show') || '' };
+  const st = { q: query.get('q') || '', show: query.get('show') || '', severity: levelRank(query.get('severity')) >= 0 ? query.get('severity') : '' };
   const table = sortableTable({
     caption: 'Operators',
     sort: { key: 'last', dir: 'desc' },
     columns: [
       { key: 'name', label: 'Operator', cls: 'wrap', sort: (r) => r.name, render: (r) => h('span', { class: 'states' }, clusterPill(d, r.cl.id), newPill(r.cl.new, r.cl.discovered_at)) },
-      { key: 'state', label: 'State', sort: (r) => (r.live ? 0 : 1), render: (r) => (r.confirmed.length ? statusPill(r.live ? 'active' : 'dormant') : h('span', { class: 'state' }, 'Not confirmed')) },
+      { key: 'severity', label: 'Severity', sort: (r) => levelRank(r.severity), render: (r) => severityTag(r.severity) },
       { key: 'confirmed', label: 'Confirmed', num: true, sort: (r) => r.confirmed.length, render: (r) => fmtNum(r.confirmed.length) },
       { key: 'possible', label: 'Not confirmed', num: true, sort: (r) => r.contracts.length - r.confirmed.length, render: (r) => fmtNum(r.contracts.length - r.confirmed.length) },
       { key: 'changes', label: 'Changes', num: true, sort: (r) => r.changes, render: (r) => fmtNum(r.changes) },
@@ -41,22 +43,25 @@ export function renderClusters(ctx) {
     ],
   });
   const status = h('p', { role: 'status', class: 'sub' });
-  const show = st.show || 'confirmed';
+  // Operators without a confirmed contract are all "Info", so that level needs the full list.
+  const show = st.show || (st.severity === 'info' ? 'all' : 'confirmed');
   st.show = show;
   const apply = () => {
     const q = st.q.trim().toLowerCase();
     const out = rows.filter((r) => (st.show === 'all' || (st.show === 'named' ? r.known : r.confirmed.length))
+      && (!st.severity || r.severity === st.severity)
       && (!q || [r.name, r.cl.id, r.cl.name, r.cl.family, ...r.cl.wallets, ...r.cl.contracts].some((x) => x.toLowerCase().includes(q))));
     table.update(out);
     status.textContent = `Showing ${fmtNum(out.length)} of ${count(rows.length, 'operator')}.`;
-    syncQuery('#/clusters', { q: st.q, show: st.show === 'confirmed' ? '' : st.show });
+    syncQuery('#/clusters', { q: st.q, severity: st.severity, show: st.show === 'confirmed' ? '' : st.show });
   };
   apply();
   return h('div', { class: 'page' },
     pageHead({ title: 'Operators', sub: 'We group contracts by the wallet that controls them. A name appears only when a public report supports it, or when we gave a nickname and say so.' }),
     operatorTabs('clusters'),
     choice('Which operators', [['confirmed', 'With confirmed contracts'], ['named', 'With a name'], ['all', 'All']], show, (v) => { st.show = v; apply(); }),
-    h('div', { class: 'filters' }, searchField('Search', 'Name, wallet, contract', st.q, (v) => { st.q = v; apply(); }), chainFilter(ctx)),
+    h('div', { class: 'filters' }, searchField('Search', 'Name, wallet, contract', st.q, (v) => { st.q = v; apply(); }),
+      selectFilter('Severity', [['', 'All levels'], ...LEVELS.map((l) => [l.id, l.name])], st.severity, (v) => { st.severity = v; apply(); }), chainFilter(ctx)),
     status, table.el);
 }
 
@@ -83,7 +88,7 @@ export function renderCluster(ctx, id) {
   const { d } = ctx;
   const cl = d.clusterById.get(id);
   if (!cl) return notFound('Operator', id);
-  const { known, name, contracts, confirmed, changes } = summarise(d, cl);
+  const { known, name, contracts, confirmed, changes, severity } = summarise(d, cl);
   const wallets = d.wallets.filter((w) => w.cluster_id === id);
   const events = d.events.filter((e) => { const c = d.contractByKey.get(key(e.chain, e.contract)); return c && c.cluster_id === id; });
   const iocs = d.iocs.filter((i) => i.cluster_id === id && !i.type.startsWith('evm-'));
@@ -116,7 +121,7 @@ export function renderCluster(ctx, id) {
       wallets.length ? h('ul', { class: 'items' }, wallets.map((w) => h('li', null, walletLink(d, w.chain, w.address, true), h('span', null, `${roleName(w.role)} on ${chainLabel(w.chain)}`)))) : h('p', { class: 'empty' }, 'No wallet known.'),
       h('h2', null, 'Addresses'), iocItems(iocs.slice().sort((a, b) => Number(b.current) - Number(a.current)).slice(0, 3)),
       iocs.length ? h('p', null, h('a', { href: `#/iocs?cluster=${encodeURIComponent(id)}` }, `See all ${fmtNum(iocs.length)} in IOCs`)) : null,
-      kv([['Type', sanitize(cl.family)], ['Group id', h('span', { class: 'mono' }, sanitize(id))]]),
+      kv([['Severity', [severityTag(severity), ` ${LEVELS[levelRank(severity)].rule}`]], ['Type', sanitize(cl.family)], ['Group id', h('span', { class: 'mono' }, sanitize(id))]]),
     ]),
     section('How it connects', clusterGraph(d, cl)),
     section('Its contracts', table.el)));
