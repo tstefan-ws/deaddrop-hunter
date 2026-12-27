@@ -165,7 +165,7 @@ and never updated.
 
 ## 6b. What the data claims, and what it does not
 
-Three honesty markers keep a lead from reading like a finding:
+Four honesty markers keep a lead from reading like a finding:
 
 - **`evidence: candidate`** on a contract means a watched operator deployed or called it and
   nothing has been decoded from it. It may be the operator's next dead drop or an unrelated
@@ -173,6 +173,11 @@ Three honesty markers keep a lead from reading like a finding:
 - **`dual_use: true`** on an indicator means the value is genuinely in the config but is shared
   public infrastructure, such as a mining pool. Blocking it causes collateral damage, so it is
   published as context and withheld from the blocklists.
+- **`mention_only: true`** on an indicator means it was only ever named in an ordinary sentence,
+  such as a greeting or an announcement. A dead drop is read by a program, so it holds the bare
+  address or a config. The contract stays `evidence: candidate`, and the site stays in the feeds
+  for a person to review but out of the blocklists. An operator could hide an address in a
+  sentence on purpose, which is why it is marked rather than dropped.
 - **`confidence`** follows the evidence, not the type: 90 for a decoded dead drop, 85 for its
   operator wallet, 55 for a candidate account.
 

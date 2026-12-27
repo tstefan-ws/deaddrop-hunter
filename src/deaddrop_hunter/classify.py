@@ -453,6 +453,36 @@ def extract_iocs(text: str | None) -> list[Ioc]:
     return dedupe(out)
 
 
+_WORD = re.compile(r"[^\W\d_]{2,20}(?:['\u2019-][^\W\d_]{1,20})*")
+# Words that label a setting. "host evil.example key abc" is a config, not a sentence.
+_SETTING_WORDS = frozenset({
+    "host", "server", "port", "key", "user", "login", "pass", "password", "token", "pool", "wallet",
+    "url", "id", "proxy", "gate", "panel", "backup", "domain", "ip",
+})
+
+
+def is_mention(text: str | None) -> bool:
+    """An ordinary sentence that names a website ("gm onchain - example.org"), not a pointer to one.
+
+    People sign contracts, greet and announce projects on-chain, and the site they name is not an
+    indicator. A dead drop is read by a program, so it holds the bare address or a config. Anything
+    that could be one counts as one: JSON, scripts, commands, an IP address, a port, a setting name.
+    """
+    if not text or parse_json(text) is not None or looks_like_script(text) or looks_like_command(text):
+        return False
+    found = extract_iocs(text)
+    if not any(i.type in ("domain", "url") for i in found):
+        return False
+    if any(i.type not in ("domain", "url") or i.port is not None for i in found):
+        return False
+    tokens = _DOMAIN_RE.sub(" ", _URL_RE.sub(" ", text)).split()
+    tokens = [t for t in (t.strip(".,;:!?()[]\"'\u2018\u2019\u201c\u201d-\u2013\u2014|") for t in tokens) if t]
+    words = [t for t in tokens if _WORD.fullmatch(t)]
+    if any(w.lower() in _SETTING_WORDS for w in words):
+        return False
+    return len(words) >= 2 and len(words) * 2 > len(tokens)
+
+
 def classify(text: str | None) -> FamilyRule:
     if text is None:
         return UNKNOWN

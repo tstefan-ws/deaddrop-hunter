@@ -90,7 +90,7 @@ def test_csv(exported, fixture_data):
     rows = list(csv.DictReader(io.StringIO((out / "csv" / "iocs.csv").read_text(encoding="utf-8"))))
     assert list(rows[0].keys()) == [
         "type", "value", "port", "family", "cluster_id", "chain",
-        "first_seen", "last_seen", "current", "confidence", "dual_use", "contracts",
+        "first_seen", "last_seen", "current", "confidence", "dual_use", "contracts", "mention_only",
     ]
     assert len(rows) == len(fixture_data["iocs"])
     ip = next(r for r in rows if r["value"] == "78.40.198.61")

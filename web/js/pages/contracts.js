@@ -7,7 +7,7 @@ import { diffValues, diffBlock, diffSummary, pretty } from '../diff.js';
 import { watchlist } from '../store.js';
 import { knownOperator } from '../known.js';
 import {
-  pageHead, hero, section, split, kv, choice, selectFilter, chainFilter, searchField, count, statusPill, evidencePill, newPill,
+  pageHead, hero, section, split, kv, choice, selectFilter, chainFilter, searchField, count, statusPill, evidencePill, mentionPill, newPill,
   dualUsePill, currentState, clusterPill, operatorName, contractLink, contractCell, walletLink, txLink, watchButton, copyButton, iocCopy, notFound,
 } from '../ui.js';
 
@@ -27,9 +27,9 @@ function storedAddress(d, c) {
 const clip = (t, n = 60) => (t.length > n ? `${t.slice(0, n - 1)}…` : t);
 
 function storesCell(d, c) {
-  const ioc = storedAddress(d, c);
+  const ioc = c.evidence === 'candidate' ? null : storedAddress(d, c); // a sentence is shown as it was written
   if (ioc) return h('span', { class: 'mono' }, clip(iocName(ioc)));
-  if (c.evidence === 'candidate') return h('span', { class: 'faint' }, 'Nothing read yet');
+  if (c.evidence === 'candidate' && !c.latest_value_decoded) return h('span', { class: 'faint' }, 'Nothing read yet');
   return h('span', { class: 'mono' }, clip(defang(c.latest_value_decoded || '')) || h('span', { class: 'faint' }, 'Empty'));
 }
 
@@ -41,7 +41,7 @@ export function contractTable(d, caption, { operator = true, watch = true } = {}
     columns: [
       { key: 'stores', label: 'Stores now', cls: 'wrap', sort: (c) => { const i = storedAddress(d, c); return i ? i.value : ''; }, render: (c) => storesCell(d, c) },
       { key: 'addr', label: 'Contract', sort: (c) => c.address, render: (c) => contractCell(c.chain, c.address) },
-      { key: 'status', label: 'State', sort: (c) => c.status, render: (c) => h('span', { class: 'states' }, statusPill(c.status), newPill(c.new, c.discovered_at), evidencePill(c.evidence)) },
+      { key: 'status', label: 'State', sort: (c) => c.status, render: (c) => h('span', { class: 'states' }, statusPill(c.status), newPill(c.new, c.discovered_at), evidencePill(c.evidence, c.latest_value_decoded)) },
       operator ? { key: 'op', label: 'Operator', cls: 'wrap-mid', sort: (c) => operatorName(d, c.cluster_id), render: (c) => clusterPill(d, c.cluster_id) } : null,
       { key: 'updates', label: 'Changes', num: true, sort: (c) => c.update_count, render: (c) => fmtNum(c.update_count) },
       { key: 'last', label: 'Last change', sort: (c) => ts(c.last_seen) || 0, render: (c) => timeEl(c.last_seen, false) },
@@ -131,7 +131,7 @@ export function iocItems(iocs) {
   const once = iocs.filter((i) => { const n = iocName(i); if (seen.has(n)) return false; seen.add(n); return true; });
   return h('ul', { class: 'items' }, once.sort((a, b) => Number(b.current) - Number(a.current) || (ts(b.last_seen) || 0) - (ts(a.last_seen) || 0)).map((i) => h('li', null,
     h('span', { class: 'mono' }, iocName(i)),
-    h('span', { class: 'states' }, currentState(i.current), dualUsePill(i.dual_use), iocCopy(i)))));
+    h('span', { class: 'states' }, currentState(i.current), dualUsePill(i.dual_use), mentionPill(i.mention_only), iocCopy(i)))));
 }
 
 export function renderContract(ctx, chain, address) {
@@ -143,11 +143,13 @@ export function renderContract(ctx, chain, address) {
   const seenBlock = item ? item.seenBlock || 0 : undefined;
   if (item) watchlist.markSeen('contract', chain, address, maxBlock(events));
   const target = query.get('tx') || '';
-  const stored = storedAddress(d, c);
+  const stored = c.evidence === 'candidate' ? null : storedAddress(d, c);
   const known = knownOperator(c.cluster_id);
   const iocs = (d.iocsByContract.get(address) || []).filter((i) => !i.type.startsWith('evm-'));
   const kin = c.code_hash ? d.contracts.filter((x) => x.code_hash === c.code_hash && x !== c) : [];
-  const state = c.evidence === 'candidate'
+  const state = c.evidence === 'candidate' && c.latest_value_decoded
+    ? 'Needs review: this contract holds an ordinary sentence that names a website. It is probably harmless. '
+    : c.evidence === 'candidate'
     ? 'Not confirmed: a known operator created or called this contract, but we have not read an address from it. '
     : c.status === 'active' ? 'This contract is live. ' : 'This contract has been quiet for 30 days or more. ';
 
@@ -170,7 +172,7 @@ export function renderContract(ctx, chain, address) {
     ], [
       h('h2', null, 'Details'),
       kv([
-        ['State', h('span', { class: 'states' }, statusPill(c.status), newPill(c.new, c.discovered_at), evidencePill(c.evidence))],
+        ['State', h('span', { class: 'states' }, statusPill(c.status), newPill(c.new, c.discovered_at), evidencePill(c.evidence, c.latest_value_decoded))],
         ['Wallets that change it', c.operator_wallets.length ? c.operator_wallets.map((w) => h('div', null, walletLink(d, chain, w, true))) : null],
         ['First seen', timeEl(c.first_seen)],
         ['Last change', timeEl(c.last_seen)],

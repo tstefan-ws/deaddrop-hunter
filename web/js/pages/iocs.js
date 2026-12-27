@@ -2,7 +2,7 @@ import { h, downloadBlob } from '../dom.js';
 import { sanitize, timeEl, fmtNum, iocDisplay, ts, str } from '../fmt.js';
 import { sortableTable } from '../table.js';
 import {
-  pageHead, choice, selectFilter, chainFilter, searchField, count, clusterPill, operatorName, contractCell, dualUsePill, newPill, currentState, iocCopy, copyButton,
+  pageHead, choice, selectFilter, chainFilter, searchField, count, clusterPill, operatorName, contractCell, dualUsePill, mentionPill, newPill, currentState, iocCopy, copyButton,
 } from '../ui.js';
 import { syncQuery } from './contracts.js';
 
@@ -19,6 +19,12 @@ const TYPE_NAMES = {
 };
 const typeName = (t) => (Object.hasOwn(TYPE_NAMES, t) ? TYPE_NAMES[t] : sanitize(t));
 const isAccount = (i) => i.type.startsWith('evm-');
+const VIEWS = {
+  '': (i) => !isAccount(i) && !i.mention_only,
+  review: (i) => i.mention_only,
+  accounts: isAccount,
+  all: () => true,
+};
 
 const EXPORTS = [
   ['./feeds/txt/domains.txt', 'Domains', 'Text blocklist, one per line'],
@@ -48,12 +54,12 @@ export function renderIocs(ctx) {
   const st = {
     q: query.get('q') || '', type: query.get('type') || '', cluster: query.get('cluster') || '', current: query.get('current') || '', show: query.get('show') || '',
   };
-  if (!st.show && (st.q || st.type)) st.show = 'all';
+  if (!st.show && (st.q || (st.type && !st.current))) st.show = 'all';
   const table = sortableTable({
     caption: 'IOCs',
     sort: { key: 'last', dir: 'desc' },
     columns: [
-      { key: 'value', label: 'IOC', sort: (i) => i.value, cls: 'wrap', render: (i) => h('span', { class: 'states' }, h('span', { class: 'mono' }, iocDisplay(i)), newPill(i.new, i.discovered_at), dualUsePill(i.dual_use), iocCopy(i)) },
+      { key: 'value', label: 'IOC', sort: (i) => i.value, cls: 'wrap', render: (i) => h('span', { class: 'states' }, h('span', { class: 'mono' }, iocDisplay(i)), newPill(i.new, i.discovered_at), dualUsePill(i.dual_use), mentionPill(i.mention_only), iocCopy(i)) },
       { key: 'type', label: 'Type', sort: (i) => typeName(i.type), render: (i) => typeName(i.type) },
       { key: 'current', label: 'State', sort: (i) => (i.current ? 0 : 1), render: (i) => currentState(i.current) },
       { key: 'cluster', label: 'Operator', cls: 'wrap-mid', sort: (i) => operatorName(d, i.cluster_id), render: (i) => clusterPill(d, i.cluster_id) },
@@ -66,7 +72,7 @@ export function renderIocs(ctx) {
   const status = h('p', { role: 'status', class: 'sub' });
   const apply = () => {
     const q = st.q.trim().toLowerCase();
-    const out = rows.filter((i) => (st.show === 'all' || (st.show === 'accounts' ? isAccount(i) : !isAccount(i))) && (!st.type || i.type === st.type)
+    const out = rows.filter((i) => (Object.hasOwn(VIEWS, st.show) ? VIEWS[st.show] : VIEWS[''])(i) && (!st.type || i.type === st.type)
       && (!st.cluster || i.cluster_id === st.cluster) && (!st.current || i.current)
       && (!q || [i.value, iocDisplay(i), i.family, i.cluster_id || '', operatorName(d, i.cluster_id), ...i.contracts].some((x) => x.toLowerCase().includes(q))));
     table.update(out);
@@ -92,7 +98,7 @@ export function renderIocs(ctx) {
       sub: 'Indicators of compromise: the addresses and accounts found in the contracts. They are shown in a safe form with [.]. “Copy live” gives the real address for a blocklist, so handle it with care.',
       actions: [save, d.sample ? null : h('button', { type: 'button', class: 'btn', onclick: () => { const t = document.getElementById('export-title'); t.tabIndex = -1; t.focus(); t.scrollIntoView(); } }, 'Fetch from your tools')],
     }),
-    choice('Which IOCs', [['', 'Internet addresses'], ['accounts', 'Contracts and wallets'], ['all', 'All']], st.show, (v) => { st.show = v; apply(); }),
+    choice('Which IOCs', [['', 'Internet addresses'], ['accounts', 'Contracts and wallets'], ['review', 'Needs review'], ['all', 'All']], st.show, (v) => { st.show = v; apply(); }),
     h('div', { class: 'filters' },
       searchField('Search', 'Domain, IP, contract', st.q, (v) => { st.q = v; apply(); }),
       selectFilter('Type', [['', 'All types'], ...types], st.type, (v) => { st.type = v; apply(); }),

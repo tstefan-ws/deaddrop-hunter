@@ -42,7 +42,7 @@ export function renderOverview(ctx) {
   const now = ts(d.meta.generated_at);
   const contracts = d.contracts.filter(ctx.inChain);
   const events = d.events.filter(ctx.inChain);
-  const iocs = d.iocs.filter((i) => ctx.inChain(i) && !i.type.startsWith('evm-')); // the same set the IOCs page opens with
+  const iocs = d.iocs.filter((i) => ctx.inChain(i) && !i.type.startsWith('evm-') && !i.mention_only); // the same set the IOCs page opens with
   const byOperator = new Map();
   for (const c of contracts) {
     if (!c.cluster_id) continue;

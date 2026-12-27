@@ -11,6 +11,10 @@ All notable changes to this project are documented here. The format follows
   every configured EVM chain, using only free RPC calls.
 - Ethereum Sepolia as a chain, used by the deployment search.
 - IOCs page with links to the public export files and a command to fetch them.
+- Overview page with key figures, operators by severity and changes over time.
+- `mention_only` on every IOC: a website that is only named in an ordinary sentence. It is marked
+  "Needs review", stays out of the TXT blocklists, and its contract no longer counts as confirmed.
+  Adds a last column to `iocs.csv` and a `mention-only` label in STIX and MISP.
 - Scan status page, and names for operators that public reports have identified.
 
 ### Changed

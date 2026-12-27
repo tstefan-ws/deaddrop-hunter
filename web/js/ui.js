@@ -98,9 +98,17 @@ export function statusPill(status) {
     : h('span', { class: 'state', title: 'No change for 30 days or more' }, 'Quiet');
 }
 
-/** Nobody has read an address from this contract yet: a watched wallet touched it, nothing more. */
-export function evidencePill(evidence) {
+const REVIEW = 'This website is only named in an ordinary sentence, so it is probably harmless. A person should check it before anyone blocks it. We leave it out of the blocklists.';
+
+/** The site is named in a sentence, not stored as an address for malware to read. */
+export function mentionPill(on) {
+  return on ? h('span', { class: 'tag', title: REVIEW }, 'Needs review') : null;
+}
+
+/** Not confirmed: a watched wallet touched it and nothing was read, or it only holds a sentence naming a website. */
+export function evidencePill(evidence, value = null) {
   if (evidence !== 'candidate') return null;
+  if (value) return mentionPill(true);
   return h('span', { class: 'tag', title: 'A known operator created or called this contract, but we have not read an address from it. A person still needs to check it.' }, 'Not confirmed');
 }
 

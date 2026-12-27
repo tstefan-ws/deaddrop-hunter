@@ -152,6 +152,7 @@ wallet found inside a decoded config — `chain` is then e.g. `monero`).
   "new": false,
   "confidence": 70,
   "dual_use": false,
+  "mention_only": false,
   "enrichment": {}
 }
 ```
@@ -160,7 +161,9 @@ wallet found inside a decoded config — `chain` is then e.g. `monero`).
 value of at least one contract. `dual_use` = a real indicator that is also a shared
 public service (a mining pool, say): kept in the JSON, CSV, STIX and MISP feeds, where
 MISP marks it `to_ids: false`, and withheld from the plain-text blocklists because
-blocking it would hit legitimate users. `confidence` reflects the evidence: 90 for a
+blocking it would hit legitimate users. `mention_only` = every value that held it was an
+ordinary sentence naming a website ("gm onchain - example.org"), so it is probably harmless:
+kept in the feeds, `to_ids: false` in MISP, and withheld from the blocklists. `confidence` reflects the evidence: 90 for a
 contract we decoded a value from, 85 for its operator wallet, 55 for a candidate
 account seen only through a watched operator's transaction. `enrichment` is keyed by source
 (`virustotal`, `threatfox`, `urlscan`, ...) and is optional.

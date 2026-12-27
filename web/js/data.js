@@ -60,7 +60,7 @@ function normIoc(i) {
     family: str(i.family) || 'unknown', cluster_id: i.cluster_id ? str(i.cluster_id) : null, chain: str(i.chain),
     contracts: strs(i.contracts).map(lowerHex), first_seen: str(i.first_seen), last_seen: str(i.last_seen),
     times_seen: int(i.times_seen) ?? 0, current: i.current === true, confidence: int(i.confidence), enrichment: obj(i.enrichment),
-    new: i.new === true, discovered_at: str(i.discovered_at), dual_use: i.dual_use === true,
+    new: i.new === true, discovered_at: str(i.discovered_at), dual_use: i.dual_use === true, mention_only: i.mention_only === true,
   };
 }
 

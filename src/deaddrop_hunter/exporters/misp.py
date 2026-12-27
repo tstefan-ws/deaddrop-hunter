@@ -121,12 +121,16 @@ class _EventBuilder:
         dual_use = bool(ioc.get("dual_use"))
         if dual_use:
             tags.append(_tag(f'{PROJECT_NAME}:dual-use="true"'))
+        mention_only = bool(ioc.get("mention_only"))
+        if mention_only:
+            tags.append(_tag(f'{PROJECT_NAME}:mention-only="true"'))
+            comment += "; only named in a sentence on-chain, probably harmless: review before use"
         self.attributes[auuid] = {
             "uuid": auuid,
             "type": mtype,
             "category": "Network activity",
             "value": value,
-            "to_ids": not dual_use,   # shared infrastructure: context, not a detection rule
+            "to_ids": not (dual_use or mention_only),   # context, not a detection rule
             "comment": comment + ("; dual-use: shared public service, do not block blindly" if dual_use else ""),
             "timestamp": str(epoch(last, self.gen)),
             "first_seen": _misp_dt(first, self.gen),
