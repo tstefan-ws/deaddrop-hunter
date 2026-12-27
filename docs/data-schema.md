@@ -153,6 +153,7 @@ wallet found inside a decoded config — `chain` is then e.g. `monero`).
   "confidence": 70,
   "dual_use": false,
   "mention_only": false,
+  "review_lists": [],
   "enrichment": {}
 }
 ```
@@ -163,10 +164,37 @@ public service (a mining pool, say): kept in the JSON, CSV, STIX and MISP feeds,
 MISP marks it `to_ids: false`, and withheld from the plain-text blocklists because
 blocking it would hit legitimate users. `mention_only` = every value that held it was an
 ordinary sentence naming a website ("gm onchain - example.org"), so it is probably harmless:
-kept in the feeds, `to_ids: false` in MISP, and withheld from the blocklists. `confidence` reflects the evidence: 90 for a
+kept in the feeds, `to_ids: false` in MISP, and withheld from the blocklists. `review_lists` =
+the public lists of known-harmless hosts that hold this value (see below); empty when none
+does. Treated like `mention_only` in every export. `confidence` reflects the evidence: 90 for a
 contract we decoded a value from, 85 for its operator wallet, 55 for a candidate
 account seen only through a watched operator's transaction. `enrichment` is keyed by source
 (`virustotal`, `threatfox`, `urlscan`, ...) and is optional.
+
+### `review_lists`
+
+A match means "a person should look at this", not "this is safe". Nothing is deleted and no
+event changes: the entry stays in the JSON, CSV, STIX (label `review`, detection off) and MISP
+(`to_ids: false`) feeds and is withheld from the plain-text blocklists.
+
+| label | source | licence | upstream updates |
+|---|---|---|---|
+| `tranco-top-100k` | first 100,000 domains of the [Tranco](https://tranco-list.eu/) list | none stated for the combined list; its sources carry their own terms, one of them (Cloudflare Radar) CC BY-NC 4.0 | daily |
+| `misp/<list>` | selected [MISP warninglists](https://github.com/MISP/misp-warninglists), by folder name | CC0 1.0 | about weekly |
+
+- URLs are compared by host, IPs by address or network. Values are compared locally and never
+  sent, resolved or visited.
+- A subdomain matches its parent, except below shared hosting (`trycloudflare.com`,
+  `workers.dev`, `github.io`, dynamic DNS and other public suffixes), where the subdomain
+  belongs to whoever registered it. If the lists of shared hosting are unavailable, only exact
+  hosts match.
+- One page on a sharing site (`pastebin.com/raw/...`) is never cleared by the site: anyone can post
+  there. The bare site still matches, because blocking all of it would hurt.
+- Cloud and datacenter ranges and public DNS resolvers are not used: operators rent servers there.
+- Lists are cached for a day in `.cache/known-lists/`, at most 4 MB each. If a download fails,
+  the old copy is used; without one, flags already on file are kept and the hunt goes on.
+- `rebuild` only reads the cache. `settings.known_lists = false` turns the check off and
+  clears the flags.
 
 `meta.scan_interval_minutes`: how often a scan is expected. Each cursor records the chain's
 `head_block` at the moment it ran, so a reader can tell whether a scan is level with the

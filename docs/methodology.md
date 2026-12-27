@@ -178,6 +178,9 @@ Four honesty markers keep a lead from reading like a finding:
   address or a config. The contract stays `evidence: candidate`, and the site stays in the feeds
   for a person to review but out of the blocklists. An operator could hide an address in a
   sentence on purpose, which is why it is marked rather than dropped.
+- **`review_lists`** on an indicator names the public lists of harmless hosts that hold it. It may
+  have been picked up by mistake, so a person should look before anyone blocks it. It is kept in
+  the feeds and withheld from the blocklists.
 - **`confidence`** follows the evidence, not the type: 90 for a decoded dead drop, 85 for its
   operator wallet, 55 for a candidate account.
 

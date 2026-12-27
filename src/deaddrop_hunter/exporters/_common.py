@@ -235,6 +235,16 @@ def ioc_sort_key(ioc: dict) -> tuple:
     return (ioc.get("type") or "", ioc.get("value") or "", ioc.get("port") or 0)
 
 
+def needs_review(ioc: dict) -> bool:
+    """Probably picked up by mistake: named in a sentence, or on a public list of harmless hosts."""
+    return bool(ioc.get("mention_only") or ioc.get("review_lists"))
+
+
+def needs_care(ioc: dict) -> bool:
+    """Published as context only: blocking or alerting on it could hit legitimate users."""
+    return bool(ioc.get("dual_use")) or needs_review(ioc)
+
+
 def host_with_port(ioc: dict) -> str:
     value = ioc["value"]
     port = ioc.get("port")

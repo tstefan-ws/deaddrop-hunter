@@ -7,11 +7,12 @@ import io
 from pathlib import Path
 
 from ..classify import is_blockable
-from ._common import LICENSE_NOTE, PROJECT_NAME, Dataset, ioc_sort_key, write_bytes
+from ._common import LICENSE_NOTE, PROJECT_NAME, Dataset, ioc_sort_key, needs_care, write_bytes
 
 IOC_COLUMNS = [
     "type", "value", "port", "family", "cluster_id", "chain",
     "first_seen", "last_seen", "current", "confidence", "dual_use", "contracts", "mention_only",
+    "review_lists",
 ]
 CONTRACT_COLUMNS = [
     "chain", "address", "cluster_id", "family", "status", "evidence", "decoder", "update_count",
@@ -76,10 +77,10 @@ def export_txt(ds: Dataset, out_dir: Path) -> list[tuple[Path, str]]:
     for name, (ioc_type, label) in TXT_LISTS.items():
         rows = [i for i in ds.iocs if i.get("type") == ioc_type and i.get("current")]
         # Dual-use entries (public mining pools and the like) are real, but blocking them hits
-        # legitimate users. A site that is only named in a sentence is probably not an indicator.
-        # Both stay in the JSON/CSV/STIX feeds and out of the blocklists.
-        values = sorted({i["value"] for i in rows if not i.get("dual_use")
-                         and not i.get("mention_only") and is_blockable(ioc_type, i["value"])})
+        # legitimate users. A site that is only named in a sentence, or is on a public list of
+        # harmless hosts, needs a person to look first. All stay in the other feeds.
+        values = sorted({i["value"] for i in rows
+                         if not needs_care(i) and is_blockable(ioc_type, i["value"])})
         withheld = len({i["value"] for i in rows} - set(values))
         header = [
             f"# {PROJECT_NAME} blocklist: {label} currently served by on-chain dead drops",

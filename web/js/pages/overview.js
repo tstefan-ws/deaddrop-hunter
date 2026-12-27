@@ -1,7 +1,7 @@
 // Overview: the state of everything we track on one page. Each number leads to the list behind it.
 import { h, s } from '../dom.js';
 import { fmtDate, fmtNum, iocName, chainLabel, timeEl, ts } from '../fmt.js';
-import { writtenAddresses, key } from '../data.js';
+import { writtenAddresses, needsReview, key } from '../data.js';
 import { periodChart, barList } from '../charts.js';
 import { LEVELS, severityOf, severityTag, levelRank } from '../severity.js';
 import { pageHead, choice, chainFilter, clusterPill, contractLink, count, dataAge } from '../ui.js';
@@ -42,7 +42,7 @@ export function renderOverview(ctx) {
   const now = ts(d.meta.generated_at);
   const contracts = d.contracts.filter(ctx.inChain);
   const events = d.events.filter(ctx.inChain);
-  const iocs = d.iocs.filter((i) => ctx.inChain(i) && !i.type.startsWith('evm-') && !i.mention_only); // the same set the IOCs page opens with
+  const iocs = d.iocs.filter((i) => ctx.inChain(i) && !i.type.startsWith('evm-') && !needsReview(i)); // the same set the IOCs page opens with
   const byOperator = new Map();
   for (const c of contracts) {
     if (!c.cluster_id) continue;

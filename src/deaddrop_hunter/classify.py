@@ -98,7 +98,7 @@ BENIGN_DOMAINS = (
     "microsoft.com", "windows.com", "windowsupdate.com", "live.com", "office.com", "azure.com",
     "google.com", "googleapis.com", "gstatic.com", "cloudflare.com", "github.com", "githubusercontent.com",
     "apple.com", "amazon.com", "amazonaws.com", "mozilla.org", "w3.org", "schema.org", "example.com",
-    "example.org", "example.net", "localhost", "test.com", "invalid",
+    "example.org", "example.net", "localhost", "test.com", "invalid", "httpbin.org",
 )
 
 # File extensions that the domain regex would otherwise accept as TLDs.
@@ -131,6 +131,7 @@ _URL_FULL = re.compile(r"(?:https?|hxxps?|wss?|ftp|stratum\+tcp|stratum\+ssl)://
 _URL_RE = re.compile(r"(?<![\w.])(?:https?|hxxps?|wss?|ftp|stratum\+tcp|stratum\+ssl)://[^\s\"'<>,]+", re.I)
 _IPV4_RE = re.compile(r"(?<![\w.])((?:\d{1,3}\.){3}\d{1,3})(?::(\d{1,5}))?(?![\w.]*\d)")
 _IPV6_RE = re.compile(r"(?<![\w:])\[?((?:[0-9a-fA-F]{1,4}:){2,7}(?::|[0-9a-fA-F]{1,4})(?:[0-9a-fA-F:]*)?)\]?(?![\w:])")
+_PERCENT = re.compile(r"%[0-9a-f]{2}", re.I)
 _DOMAIN_RE = re.compile(
     r"(?<![\w@\\/.-])((?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+([a-z]{2,24}))(?::(\d{1,5}))?(?![\w-]|\.\w)",
     re.I,
@@ -183,7 +184,8 @@ def valid_domain(d: str) -> bool:
 DUAL_USE_DOMAINS = (
     "nanopool.org", "hashvault.pro", "herominers.com", "supportxmr.com", "moneroocean.stream",
     "minexmr.com", "2miners.com", "c3pool.com", "xmrpool.eu", "unmineable.com", "f2pool.com",
-    "poolin.com", "zergpool.com", "gntl.co.uk", "monero.hashvault.pro", "skypool.org",
+    "poolin.com", "zergpool.com", "luckypool.io", "kryptex.network", "gntl.co.uk",
+    "monero.hashvault.pro", "skypool.org",
     # Content-addressed storage gateways: NFT metadata lives here by the million, and so do
     # the occasional payload links. Reported, never blocked.
     "ipfs.io", "filebase.io", "pinata.cloud", "nftstorage.link", "arweave.net", "w3s.link",
@@ -370,7 +372,8 @@ def extract_text(text: str) -> list[Ioc]:
         if valid_public_ip(cand):
             out.append(Ioc("ipv6", str(ip), None, CONF["text-ip"]))
     # In code, `a.top` and `document.body.me` are property accesses, not hosts: only URLs count.
-    for m in () if looks_like_script(text) else _DOMAIN_RE.finditer(text):
+    # A percent code is not part of the name after it: "%20evil.example" is not "20evil.example".
+    for m in () if looks_like_script(text) else _DOMAIN_RE.finditer(_PERCENT.sub("   ", text)):
         if in_url(m.start()):
             continue
         d = m.group(1).lower()
@@ -481,6 +484,15 @@ def is_mention(text: str | None) -> bool:
     if any(w.lower() in _SETTING_WORDS for w in words):
         return False
     return len(words) >= 2 and len(words) * 2 > len(tokens)
+
+
+def is_test_value(text: str | None) -> bool:
+    """Nothing but the address of a well-known harmless site, as people store while trying things out."""
+    s = (text or "").strip()
+    if not (_URL_FULL.fullmatch(s) or _DOMAIN_RE.fullmatch(s)):
+        return False
+    host = url_host(re.split(r"[/?#\\]", s.split("://", 1)[-1], maxsplit=1)[0])
+    return is_benign_domain(host) and not extract_iocs(s)
 
 
 def classify(text: str | None) -> FamilyRule:

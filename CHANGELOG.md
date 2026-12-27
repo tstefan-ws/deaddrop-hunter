@@ -15,6 +15,11 @@ All notable changes to this project are documented here. The format follows
 - `mention_only` on every IOC: a website that is only named in an ordinary sentence. It is marked
   "Needs review", stays out of the TXT blocklists, and its contract no longer counts as confirmed.
   Adds a last column to `iocs.csv` and a `mention-only` label in STIX and MISP.
+- `review_lists` on every IOC: names the public lists of known-harmless hosts (MISP warninglists, Tranco
+  top 100,000) that hold it. Matches are marked "Needs review" on the IOCs page, stay in the feeds and
+  stay out of the TXT blocklists. A popular parent such as `workers.dev` never clears its subdomains.
+  Neither does a sharing site clear a page posted on it. Adds a last column to `iocs.csv` and a
+  `review` label in STIX and MISP. Off with `settings.known_lists = false`.
 - Scan status page, and names for operators that public reports have identified.
 
 ### Changed
@@ -31,6 +36,9 @@ All notable changes to this project are documented here. The format follows
 - Arbitrum uses the official RPC first; the previous gateway now requires a key.
 
 ### Fixed
+- MISP and OpenCTI no longer alert on shared services or on entries that need review.
+- Percent codes are no longer read as part of a domain (`%20site.org` gave `20site.org`).
+- A contract that only holds a test address such as `google.com` no longer counts as confirmed.
 - The dashboard dropped the `evidence`, `new` and `dual_use` fields when loading, so unconfirmed,
   new and shared entries were never labelled.
 

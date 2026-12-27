@@ -60,7 +60,8 @@ function normIoc(i) {
     family: str(i.family) || 'unknown', cluster_id: i.cluster_id ? str(i.cluster_id) : null, chain: str(i.chain),
     contracts: strs(i.contracts).map(lowerHex), first_seen: str(i.first_seen), last_seen: str(i.last_seen),
     times_seen: int(i.times_seen) ?? 0, current: i.current === true, confidence: int(i.confidence), enrichment: obj(i.enrichment),
-    new: i.new === true, discovered_at: str(i.discovered_at), dual_use: i.dual_use === true, mention_only: i.mention_only === true,
+    new: i.new === true, discovered_at: str(i.discovered_at), dual_use: i.dual_use === true,
+    mention_only: i.mention_only === true, review_lists: strs(i.review_lists),
   };
 }
 
@@ -156,13 +157,16 @@ export function addressOf(d, e) {
   return hits[0] || null;
 }
 
+/** Probably picked up by mistake. A shared service is real, so it keeps its own label instead. */
+export const needsReview = (i) => !i.dual_use && (i.mention_only || i.review_lists.length > 0);
+
 /** Distinct addresses written by `events` (newest first): one row per address and wallet. */
 export function writtenAddresses(d, events) {
   const seen = new Set();
   const rows = [];
   for (const e of events) {
     const ioc = addressOf(d, e);
-    if (!ioc) continue;
+    if (!ioc || needsReview(ioc)) continue;
     const contract = d.contractByKey.get(key(e.chain, e.contract));
     if (!contract || contract.evidence !== 'decoded') continue;
     const id = `${ioc.value}|${e.from || contract.cluster_id || ''}`;

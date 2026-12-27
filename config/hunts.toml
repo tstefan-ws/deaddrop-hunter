@@ -14,6 +14,10 @@ new_window_hours = 72
 # How often a scan is expected. The dashboard compares the last run against this to show
 # whether scanning is live, late or stopped; it does not drive anything.
 scan_interval_minutes = 10
+# Flag addresses that are on public lists of known-harmless hosts (MISP warninglists, Tranco).
+# The lists are downloaded once a day into .cache/ next to the data directory. Flagged entries
+# stay in the feeds and out of the text blocklists.
+known_lists = true
 # Data directory committed to git and read by the web UI.
 data_dir = "data"
 
