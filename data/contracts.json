@@ -15475,7 +15475,7 @@
     "update_count": 1,
     "first_seen": "2026-11-27T11:28:13Z",
     "last_seen": "2026-11-27T11:28:13Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "bb9f9329d940fced",
     "discovered_at": "2026-11-27T11:32:24Z",
     "new": false,
@@ -15565,6 +15565,33 @@
     "evidence": "candidate",
     "latest_value_raw": "gm onchain — ChainGreets.xyz",
     "latest_value_decoded": "gm onchain — ChainGreets.xyz",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x371ae6868d3359041f5a5ed20ac78f32d75ade13",
+    "cluster_id": "c-36f570d1",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x36f570d15d4317df2aba6b563cbb55223fe07d53"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-29T17:29:49Z",
+    "last_seen": "2026-10-29T17:29:49Z",
+    "status": "dormant",
+    "code_hash": "0b5a11a496727aba",
+    "discovered_at": "2026-12-27T11:45:00Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
     "tags": [
       "config-on-chain"
     ]
@@ -22767,6 +22794,33 @@
     "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-12-27T10:15:13Z",
+    "new": true,
+    "evidence": "candidate",
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xd9ee9e8c37e6a5bd32c7fa188a39e71be837e40b",
+    "cluster_id": "c-48792d87",
+    "family": "unknown",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x48792d876ad1d4b3ccfc98e88498ee573d3af122"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-10-15T22:01:26Z",
+    "last_seen": "2026-10-15T22:01:26Z",
+    "status": "dormant",
+    "code_hash": "7c7a4e724f8c822b",
+    "discovered_at": "2026-12-27T11:45:00Z",
     "new": true,
     "evidence": "candidate",
     "latest_value_raw": null,

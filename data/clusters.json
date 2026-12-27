@@ -838,13 +838,14 @@
       "polygon"
     ],
     "contracts": [
+      "0x371ae6868d3359041f5a5ed20ac78f32d75ade13",
       "0xb909956b9d716ddfdf6935115a8d6f6cb2e655c6"
     ],
     "wallets": [
       "0x36f570d15d4317df2aba6b563cbb55223fe07d53"
     ],
-    "ioc_count": 13,
-    "first_seen": "2026-10-29T17:30:10Z",
+    "ioc_count": 14,
+    "first_seen": "2026-10-29T17:29:49Z",
     "last_seen": "2026-12-20T11:56:11Z",
     "discovered_at": "2026-10-29T17:35:58Z",
     "new": false
@@ -1219,13 +1220,14 @@
       "0x797cb0c83944fee5e2751369c4f9aab4a3338b11",
       "0x7f59f2394db3eed6e199c88add2bcba537dcfb77",
       "0x8d57ac632225d97d0f3d1a8fcc948b52a10deb89",
-      "0xbe16834ed1de56a62e1255e623bfcb21d35e76aa"
+      "0xbe16834ed1de56a62e1255e623bfcb21d35e76aa",
+      "0xd9ee9e8c37e6a5bd32c7fa188a39e71be837e40b"
     ],
     "wallets": [
       "0x48792d876ad1d4b3ccfc98e88498ee573d3af122"
     ],
-    "ioc_count": 8,
-    "first_seen": "2026-10-20T20:51:24Z",
+    "ioc_count": 9,
+    "first_seen": "2026-10-15T22:01:26Z",
     "last_seen": "2026-10-20T20:52:42Z",
     "discovered_at": "2026-10-20T20:57:38Z",
     "new": false
