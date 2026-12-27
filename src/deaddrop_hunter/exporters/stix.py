@@ -26,6 +26,8 @@ from ._common import (
     chain_symbol,
     host_with_port,
     ioc_sort_key,
+    needs_care,
+    needs_review,
     safe_name,
     stix_ts,
     uid,
@@ -295,11 +297,12 @@ class _Builder:
             )
             labels = sorted({x for x in (family, ioc.get("chain"), PROJECT_NAME,
                                          "dual-use" if ioc.get("dual_use") else None,
-                                         "mention-only" if ioc.get("mention_only") else None) if x})
+                                         "mention-only" if ioc.get("mention_only") else None,
+                                         "review" if ioc.get("review_lists") else None) if x})
             props = {
                 "name": host_with_port(ioc),
                 "description": desc,
-                "indicator_types": ["malicious-activity"],
+                "indicator_types": ["unknown" if needs_review(ioc) else "malicious-activity"],
                 "pattern": pattern_for(sco_type, ioc["value"]),
                 "pattern_type": "stix",
                 "pattern_version": "2.1",
@@ -308,7 +311,7 @@ class _Builder:
                 "confidence": int(ioc.get("confidence") or 0),
                 "x_opencti_main_observable_type": OPENCTI_MAIN_TYPES[sco_type],
                 "x_opencti_score": int(ioc.get("confidence") or 0),
-                "x_opencti_detection": bool(ioc.get("current")),
+                "x_opencti_detection": bool(ioc.get("current")) and not needs_care(ioc),
             }
             if port:
                 props["x_deaddrop_port"] = int(port)

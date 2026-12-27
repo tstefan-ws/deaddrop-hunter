@@ -7,7 +7,7 @@ import { diffValues, diffBlock, diffSummary, pretty } from '../diff.js';
 import { watchlist } from '../store.js';
 import { knownOperator } from '../known.js';
 import {
-  pageHead, hero, section, split, kv, choice, selectFilter, chainFilter, searchField, count, statusPill, evidencePill, mentionPill, newPill,
+  pageHead, hero, section, split, kv, choice, selectFilter, chainFilter, searchField, count, statusPill, evidencePill, reviewPill, newPill,
   dualUsePill, currentState, clusterPill, operatorName, contractLink, contractCell, walletLink, txLink, watchButton, copyButton, iocCopy, notFound,
 } from '../ui.js';
 
@@ -131,7 +131,7 @@ export function iocItems(iocs) {
   const once = iocs.filter((i) => { const n = iocName(i); if (seen.has(n)) return false; seen.add(n); return true; });
   return h('ul', { class: 'items' }, once.sort((a, b) => Number(b.current) - Number(a.current) || (ts(b.last_seen) || 0) - (ts(a.last_seen) || 0)).map((i) => h('li', null,
     h('span', { class: 'mono' }, iocName(i)),
-    h('span', { class: 'states' }, currentState(i.current), dualUsePill(i.dual_use), mentionPill(i.mention_only), iocCopy(i)))));
+    h('span', { class: 'states' }, currentState(i.current), dualUsePill(i.dual_use), reviewPill(i), iocCopy(i)))));
 }
 
 export function renderContract(ctx, chain, address) {
@@ -148,7 +148,7 @@ export function renderContract(ctx, chain, address) {
   const iocs = (d.iocsByContract.get(address) || []).filter((i) => !i.type.startsWith('evm-'));
   const kin = c.code_hash ? d.contracts.filter((x) => x.code_hash === c.code_hash && x !== c) : [];
   const state = c.evidence === 'candidate' && c.latest_value_decoded
-    ? 'Needs review: this contract holds an ordinary sentence that names a website. It is probably harmless. '
+    ? 'Needs review: what we read here looks harmless, such as a sentence that names a website or a test address. '
     : c.evidence === 'candidate'
     ? 'Not confirmed: a known operator created or called this contract, but we have not read an address from it. '
     : c.status === 'active' ? 'This contract is live. ' : 'This contract has been quiet for 30 days or more. ';

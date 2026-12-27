@@ -11,9 +11,10 @@ from collections.abc import Iterable
 from datetime import timedelta
 
 from . import __version__
-from .classify import FAMILY_BY_SLUG, UNKNOWN, Ioc, classify, extract_iocs, is_dual_use, is_mention
+from .classify import FAMILY_BY_SLUG, UNKNOWN, Ioc, classify, extract_iocs, is_dual_use, is_mention, is_test_value
 from .config import Config
 from .decoders import decode_value, raw_bytes
+from .known_lists import KnownLists
 from .store import parse_iso
 
 SCHEMA_VERSION = 1
@@ -147,7 +148,9 @@ def build(
     now: str = "1970-01-01T00:00:00Z",
     existing_iocs: list[dict] | None = None,
     previous: dict | None = None,
+    known: KnownLists | None = None,
 ) -> dict:
+    """``known``: public lists to flag indicators against. None keeps the flags already on file."""
     events = [normalize_event(e) for e in events]
     now_dt = parse_iso(now)
     assert now_dt is not None
@@ -277,9 +280,9 @@ def build(
     # Contracts and operator wallets are IOCs themselves. A contract we have never decoded a
     # value from is only a candidate: a watched operator touched it, nothing more. It is still
     # reported, at a confidence that says so, so it never looks as solid as a decoded dead drop.
-    # The same goes for one that only ever held a sentence naming a website.
+    # The same goes for one that only ever held a sentence naming a website, or a test address.
     def has_decoded(info: dict) -> bool:
-        return any(e.get(side) is not None and not mention(e[side])
+        return any(e.get(side) is not None and not mention(e[side]) and not is_test_value(e[side])
                    for e in info["events"] for side in ("new_decoded", "old_decoded"))
 
     decoded_operators = {w for info in contract_info.values() if has_decoded(info)
@@ -320,6 +323,7 @@ def build(
     for key in sorted(agg):
         a = agg[key]
         ioc: Ioc = a["ioc"]
+        flags = (prev_iocs.get(key) or {}).get("review_lists") or []
         iocs_out.append({
             "type": ioc.type,
             "value": ioc.value,
@@ -337,6 +341,7 @@ def build(
             "confidence": a["conf"],
             "dual_use": is_dual_use(ioc.type, ioc.value),
             "mention_only": a["mention_only"],
+            "review_lists": known.review(ioc.type, ioc.value, flags) if known else flags,
             "enrichment": enrichment_by_key.get(key, {}),
         })
 

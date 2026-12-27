@@ -82,6 +82,8 @@ class Config:
     # How often a scan is expected to run. Nothing enforces it: it is what the dashboard
     # compares the last run against to say whether scanning is live, late or stopped.
     scan_interval_minutes: int = 60
+    # Flag indicators that are on public lists of known-harmless hosts (downloads the lists).
+    known_lists: bool = False
     chains: dict[str, Chain] = field(default_factory=dict)
     hunts: list[Hunt] = field(default_factory=list)
     watch_wallets: list[WatchWallet] = field(default_factory=list)
@@ -186,6 +188,7 @@ def parse_config(raw: dict, env: Mapping[str, str] | None = None) -> Config:
         data_dir=settings.get("data_dir", "data"),
         new_window_hours=int(settings.get("new_window_hours", 24)),
         scan_interval_minutes=int(settings.get("scan_interval_minutes", 60)),
+        known_lists=bool(settings.get("known_lists", False)),
         chains=chains,
         hunts=hunts,
         watch_wallets=wallets,

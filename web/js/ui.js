@@ -1,7 +1,7 @@
 // Shared UI pieces.
 import { h, copyText } from './dom.js';
 import { explorerLink, shortHex, sanitize, chainLabel, isTxFor, isAddrFor, iocDisplay, iocRaw, fmtNum } from './fmt.js';
-import { key, walletEvents, maxBlock } from './data.js';
+import { key, walletEvents, maxBlock, needsReview } from './data.js';
 import { watchlist } from './store.js';
 import { knownOperator } from './known.js';
 
@@ -98,17 +98,10 @@ export function statusPill(status) {
     : h('span', { class: 'state', title: 'No change for 30 days or more' }, 'Quiet');
 }
 
-const REVIEW = 'This website is only named in an ordinary sentence, so it is probably harmless. A person should check it before anyone blocks it. We leave it out of the blocklists.';
-
-/** The site is named in a sentence, not stored as an address for malware to read. */
-export function mentionPill(on) {
-  return on ? h('span', { class: 'tag', title: REVIEW }, 'Needs review') : null;
-}
-
 /** Not confirmed: a watched wallet touched it and nothing was read, or it only holds a sentence naming a website. */
 export function evidencePill(evidence, value = null) {
   if (evidence !== 'candidate') return null;
-  if (value) return mentionPill(true);
+  if (value) return h('span', { class: 'tag', title: 'What we read from this contract looks harmless: a sentence that names a website, or a test address. A person should check it.' }, 'Needs review');
   return h('span', { class: 'tag', title: 'A known operator created or called this contract, but we have not read an address from it. A person still needs to check it.' }, 'Not confirmed');
 }
 
@@ -122,6 +115,13 @@ export function newPill(isNew, discoveredAt) {
 export function dualUsePill(on) {
   if (!on) return null;
   return h('span', { class: 'tag', title: 'A public service that legitimate users need too. We leave it out of the blocklists.' }, 'Shared service');
+}
+
+/** Probably picked up by mistake: named in a sentence, or on a public list of harmless sites. A person should look first. */
+export function reviewPill(i) {
+  if (!needsReview(i)) return null;
+  const why = i.mention_only ? 'This website is only named in an ordinary sentence.' : `This is on a public list of well-known harmless sites (${i.review_lists.map(sanitize).join(', ')}).`;
+  return h('span', { class: 'tag', title: `${why} It is probably here by mistake, so check it before you block it. We leave it out of the blocklists.` }, 'Needs review');
 }
 
 export function currentState(on) {

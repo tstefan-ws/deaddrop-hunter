@@ -19,6 +19,7 @@ from ._common import (
     chain_symbol,
     epoch,
     ioc_sort_key,
+    needs_care,
     parse_ts,
     uid,
     write_bytes,
@@ -125,12 +126,15 @@ class _EventBuilder:
         if mention_only:
             tags.append(_tag(f'{PROJECT_NAME}:mention-only="true"'))
             comment += "; only named in a sentence on-chain, probably harmless: review before use"
+        if ioc.get("review_lists"):
+            tags.append(_tag(f'{PROJECT_NAME}:review="true"'))
+            comment += f"; on public lists of harmless hosts ({', '.join(ioc['review_lists'])}): review before use"
         self.attributes[auuid] = {
             "uuid": auuid,
             "type": mtype,
             "category": "Network activity",
             "value": value,
-            "to_ids": not (dual_use or mention_only),   # context, not a detection rule
+            "to_ids": not needs_care(ioc),   # context, not a detection rule
             "comment": comment + ("; dual-use: shared public service, do not block blindly" if dual_use else ""),
             "timestamp": str(epoch(last, self.gen)),
             "first_seen": _misp_dt(first, self.gen),

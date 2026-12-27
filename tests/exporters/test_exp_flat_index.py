@@ -91,6 +91,7 @@ def test_csv(exported, fixture_data):
     assert list(rows[0].keys()) == [
         "type", "value", "port", "family", "cluster_id", "chain",
         "first_seen", "last_seen", "current", "confidence", "dual_use", "contracts", "mention_only",
+        "review_lists",
     ]
     assert len(rows) == len(fixture_data["iocs"])
     ip = next(r for r in rows if r["value"] == "78.40.198.61")
@@ -196,3 +197,30 @@ def test_blocklists_never_hold_what_nobody_should_block(tmp_path, data_dir):
     lines = {line for line in text.splitlines() if not line.startswith("#")}
     assert good in lines
     assert not lines & {*bad, "127.0.0.1", "media.post.ch"}
+
+
+def test_known_harmless_entries_stay_in_the_feeds_and_out_of_the_blocklists(tmp_path, data_dir):
+    src = tmp_path / "data"
+    shutil.copytree(data_dir, src)
+    iocs = json.loads((src / "iocs.json").read_text(encoding="utf-8"))
+    sample = {**next(i for i in iocs if i["type"] == "url"), "current": True, "dual_use": False}
+    flagged = {"domain": "popular.example.dev", "url": "https://popular.example.dev/a", "ipv4": "9.9.9.9"}
+    iocs += [{**sample, "type": t, "value": v, "review_lists": ["tranco-top-100k"]} for t, v in flagged.items()]
+    iocs.append({**sample, "type": "domain", "value": "words.trycloudflare.com", "review_lists": []})
+    (src / "iocs.json").write_text(json.dumps(iocs), encoding="utf-8")
+    out = tmp_path / "out"
+    run_exports(src, out, ["txt", "csv", "stix", "api", "misp"])
+
+    text = "".join((out / "txt" / n).read_text(encoding="utf-8") for n in ("urls.txt", "ipv4.txt", "domains.txt"))
+    lines = set(text.splitlines())
+    assert not lines & set(flagged.values())
+    assert "words.trycloudflare.com" in lines
+
+    rows = {r["value"]: r for r in csv.DictReader(io.StringIO((out / "csv" / "iocs.csv").read_text(encoding="utf-8")))}
+    api = {i["value"]: i for i in json.loads((out / "api/v1/iocs.json").read_text(encoding="utf-8"))["data"]}
+    bundle = json.loads((out / "stix" / "deaddrop-hunter.bundle.json").read_text(encoding="utf-8"))
+    labels = [o["labels"] for o in bundle["objects"] if o["type"] == "indicator" and "9.9.9.9" in o["pattern"]]
+    for value in flagged.values():
+        assert rows[value]["review_lists"] == "tranco-top-100k"
+        assert api[value]["review_lists"] == ["tranco-top-100k"]
+    assert labels and all("review" in x for x in labels)

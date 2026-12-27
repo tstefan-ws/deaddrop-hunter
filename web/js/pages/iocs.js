@@ -2,9 +2,10 @@ import { h, downloadBlob } from '../dom.js';
 import { sanitize, timeEl, fmtNum, iocDisplay, ts, str } from '../fmt.js';
 import { sortableTable } from '../table.js';
 import {
-  pageHead, choice, selectFilter, chainFilter, searchField, count, clusterPill, operatorName, contractCell, dualUsePill, mentionPill, newPill, currentState, iocCopy, copyButton,
+  pageHead, choice, selectFilter, chainFilter, searchField, count, clusterPill, operatorName, contractCell, dualUsePill, reviewPill, newPill, currentState, iocCopy, copyButton,
 } from '../ui.js';
 import { syncQuery } from './contracts.js';
+import { needsReview } from '../data.js';
 
 // CSV cell: quote, and neutralise spreadsheet formula injection (values are attacker-controlled).
 function csvCell(v) {
@@ -20,8 +21,8 @@ const TYPE_NAMES = {
 const typeName = (t) => (Object.hasOwn(TYPE_NAMES, t) ? TYPE_NAMES[t] : sanitize(t));
 const isAccount = (i) => i.type.startsWith('evm-');
 const VIEWS = {
-  '': (i) => !isAccount(i) && !i.mention_only,
-  review: (i) => i.mention_only,
+  '': (i) => !isAccount(i) && !needsReview(i),
+  review: needsReview,
   accounts: isAccount,
   all: () => true,
 };
@@ -59,7 +60,7 @@ export function renderIocs(ctx) {
     caption: 'IOCs',
     sort: { key: 'last', dir: 'desc' },
     columns: [
-      { key: 'value', label: 'IOC', sort: (i) => i.value, cls: 'wrap', render: (i) => h('span', { class: 'states' }, h('span', { class: 'mono' }, iocDisplay(i)), newPill(i.new, i.discovered_at), dualUsePill(i.dual_use), mentionPill(i.mention_only), iocCopy(i)) },
+      { key: 'value', label: 'IOC', sort: (i) => i.value, cls: 'wrap', render: (i) => h('span', { class: 'states' }, h('span', { class: 'mono' }, iocDisplay(i)), newPill(i.new, i.discovered_at), dualUsePill(i.dual_use), reviewPill(i), iocCopy(i)) },
       { key: 'type', label: 'Type', sort: (i) => typeName(i.type), render: (i) => typeName(i.type) },
       { key: 'current', label: 'State', sort: (i) => (i.current ? 0 : 1), render: (i) => currentState(i.current) },
       { key: 'cluster', label: 'Operator', cls: 'wrap-mid', sort: (i) => operatorName(d, i.cluster_id), render: (i) => clusterPill(d, i.cluster_id) },

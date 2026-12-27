@@ -6,6 +6,7 @@ import logging
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from . import known_lists
 from .build import build
 from .collectors import HuntContext, block_watch, deploy_search, event_sweep, selector_sweep, wallet_watch
 from .config import NONEVM_TYPES, Chain, Config
@@ -34,6 +35,13 @@ class HuntReport:
 
 def _default_etherscan(chain: Chain) -> EtherscanV2:
     return EtherscanV2(chain.chain_id)
+
+
+def load_known_lists(config: Config, data_dir: Path, offline: bool = False) -> known_lists.KnownLists:
+    """Lists to flag indicators against, cached beside ``data_dir``. Switched off, flags are cleared."""
+    if not config.known_lists:
+        return known_lists.KnownLists()
+    return known_lists.load(data_dir.resolve().parent / ".cache" / "known-lists", offline=offline)
 
 
 def make_context(config: Config, rpc_factory=None, etherscan_factory=None, dune_factory=None) -> HuntContext:
@@ -229,7 +237,7 @@ def run_hunt(
     merged, added = merge_events(existing_events, new_events)
     report.added = added
     built = build(merged, config, list(cursors.values()), now=now, existing_iocs=data["iocs"],
-                  previous=data)
+                  previous=data, known=load_known_lists(config, data_dir))
     report.paths = write_data(data_dir, built)
     report.counts = built["meta"]["counts"]
     return report
@@ -349,7 +357,7 @@ def run_probe(config: Config, data_dir: Path, ctx: HuntContext | None = None,
         if h:
             c["code_hash"] = h
     built = build(merged, config, data["meta"].get("cursors", []), now=now,
-                  existing_iocs=data["iocs"], previous=data)
+                  existing_iocs=data["iocs"], previous=data, known=load_known_lists(config, data_dir))
     report.paths = write_data(data_dir, built)
     report.counts = built["meta"]["counts"]
     return report
@@ -358,6 +366,7 @@ def run_probe(config: Config, data_dir: Path, ctx: HuntContext | None = None,
 def run_rebuild(config: Config, data_dir: Path, now: str | None = None) -> dict:
     data = load_data(data_dir)
     built = build(data["events"], config, data["meta"].get("cursors", []), now=now or now_iso(),
-                  existing_iocs=data["iocs"], previous=data)
+                  existing_iocs=data["iocs"], previous=data,
+                  known=load_known_lists(config, data_dir, offline=True))
     write_data(data_dir, built)
     return built["meta"]["counts"]
