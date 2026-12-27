@@ -1536,6 +1536,21 @@
   },
   {
     "chain": "bsc",
+    "address": "0xe60ae979d7e9ac131fec77b2be6e187c06c5b611",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-e60ae979",
+    "contracts": [
+      "0xec6d6f8c5ba61b3663d9160f19f4fda4d17b161c"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-10T00:00:00Z",
+    "last_seen": "2026-12-10T00:00:00Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "bsc",
     "address": "0xe740b21e27766380037a3135ec06539c4e5c0762",
     "role": "operator",
     "label": "Operator (auto-detected)",
@@ -1712,6 +1727,51 @@
     "tx_count": 1,
     "first_seen": "2026-11-08T22:56:56Z",
     "last_seen": "2026-11-08T22:56:56Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "bsc_testnet",
+    "address": "0x09813ef4ab9a7361a8d0455d57e9a81295dae5f8",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-09813ef4",
+    "contracts": [
+      "0xfb448d465841c63f3bc433be61eb692b813d469d"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-26T00:00:00Z",
+    "last_seen": "2026-12-26T00:00:00Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "bsc_testnet",
+    "address": "0x25a7625b3c74bb0452333c8d7f463a2f640fa5af",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-25a7625b",
+    "contracts": [
+      "0x7fd85c090f2b35071c57a3b9feaf462aaeb0e437"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-26T00:00:00Z",
+    "last_seen": "2026-12-26T00:00:00Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "bsc_testnet",
+    "address": "0x944c2b3a8c04f4007bd4905165bbfa5d92777289",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-944c2b3a",
+    "contracts": [
+      "0x3b16b1b32652c0c4cfc310fe49607193432b030b"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-26T00:00:00Z",
+    "last_seen": "2026-12-26T00:00:00Z",
     "watched": false,
     "funded_by": []
   },
