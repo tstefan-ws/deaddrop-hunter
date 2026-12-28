@@ -6544,7 +6544,7 @@
     "update_count": 1,
     "first_seen": "2026-11-28T14:23:06Z",
     "last_seen": "2026-11-28T14:23:06Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "c4d8eca265cc003a",
     "discovered_at": "2026-11-28T14:23:00Z",
     "new": false,
