@@ -31575,7 +31575,7 @@
     "status": "active",
     "code_hash": "6d7ee53ea7abd439",
     "discovered_at": "2026-12-25T05:49:14Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": "gm onchain — ChainGreets.xyz",
@@ -32080,6 +32080,34 @@
   },
   {
     "chain": "polygon",
+    "address": "0xd9fdcc7d1977408de0fdccbe4f2e91559ba802a6",
+    "cluster_id": "c-38e700cb",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x38e700cbfe1594687c0b6eb70cdd1f9bd07ecd20"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-28T05:59:40Z",
+    "last_seen": "2026-12-28T05:59:40Z",
+    "status": "active",
+    "code_hash": "717ad39bbe27eecc",
+    "discovered_at": "2026-12-28T06:25:19Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xda1c5e3996b8d8ff090f627a6cbf4355bc65915b",
     "cluster_id": "c-de2f7044",
     "family": "unknown",
@@ -32541,6 +32569,34 @@
     "tags": [
       "c2",
       "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xdf7aa83406ed58ba5f0375eaa044e4b0bf1d715e",
+    "cluster_id": "c-e04dca32",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xe04dca323eea7a0c98be36092554450c67d43ed0"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-28T06:18:16Z",
+    "last_seen": "2026-12-28T06:18:16Z",
+    "status": "active",
+    "code_hash": "3783d7ad90cd865d",
+    "discovered_at": "2026-12-28T06:25:19Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
       "config-on-chain"
     ]
   },
