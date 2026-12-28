@@ -2263,11 +2263,12 @@
       "0x59d74ba918f227d5f3b924485ba5d5f54e5a4739",
       "0xb7c646329fd47fb76bdb452a48bbeac568adfbd4",
       "0xd13e7eb5356cf396c3d6c5717e9d964de7e59b18",
+      "0xe19c1824355250a3a85040d746b77cecd72cb2d1",
       "0xee3c2a0cd12ace3de3f3ca91a7a65742fd2ebd65"
     ],
-    "tx_count": 7,
+    "tx_count": 8,
     "first_seen": "2026-12-09T05:23:57Z",
-    "last_seen": "2026-12-27T07:21:31Z",
+    "last_seen": "2026-12-28T05:35:02Z",
     "watched": false,
     "funded_by": []
   },

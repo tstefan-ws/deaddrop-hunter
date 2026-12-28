@@ -27810,7 +27810,7 @@
     "status": "active",
     "code_hash": "413ba543a297a214",
     "discovered_at": "2026-12-25T05:34:54Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": "gm onchain — ChainGreets.xyz",
@@ -32570,6 +32570,34 @@
     "reported_by": null,
     "latest_value_raw": "gelentvwagen.com/lgz/wisecr/gdata",
     "latest_value_decoded": "gelentvwagen.com/lgz/wisecr/gdata",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xe19c1824355250a3a85040d746b77cecd72cb2d1",
+    "cluster_id": "c-37d92914",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x37d92914dc50363b203ef4fbbd2e5787d381aba2"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-28T05:35:02Z",
+    "last_seen": "2026-12-28T05:35:02Z",
+    "status": "active",
+    "code_hash": "ba69ef83f7f624c3",
+    "discovered_at": "2026-12-28T05:43:36Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
     "tags": [
       "config-on-chain"
     ]
