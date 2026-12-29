@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T18:08:02Z",
+  "generated_at": "2026-12-29T18:44:07Z",
   "new_window_hours": 72,
   "scan_interval_minutes": 10,
   "tool_version": "0.1.0",
@@ -8,7 +8,7 @@
     {
       "chain": "aptos",
       "hunt_id": "nonevm",
-      "updated_at": "2026-12-29T18:08:05Z",
+      "updated_at": "2026-12-29T18:44:10Z",
       "accounts": {
         "0xbe037400670fbf1c32364f762975908dc43eeb38759263e7dfcdabc76380811e": {
           "next_seq": 22,
@@ -43,7 +43,7 @@
     {
       "chain": "arbitrum",
       "hunt_id": "deployment-search",
-      "updated_at": "2026-12-29T18:08:02Z",
+      "updated_at": "2026-12-29T18:44:07Z",
       "wallets": {
         "0x0000021b6da7e11a206e35ab47dfa89622f00000": 0,
         "0x008d2bb2afffca3d94b1a6c5786fc70af54c847c": 0,
@@ -125,7 +125,7 @@
     {
       "chain": "avalanche",
       "hunt_id": "deployment-search",
-      "updated_at": "2026-12-29T18:08:02Z",
+      "updated_at": "2026-12-29T18:44:07Z",
       "wallets": {
         "0x0000021b6da7e11a206e35ab47dfa89622f00000": 0,
         "0x008d2bb2afffca3d94b1a6c5786fc70af54c847c": 0,
@@ -202,7 +202,7 @@
     {
       "chain": "base",
       "hunt_id": "deployment-search",
-      "updated_at": "2026-12-29T18:08:02Z",
+      "updated_at": "2026-12-29T18:44:07Z",
       "wallets": {
         "0x0000021b6da7e11a206e35ab47dfa89622f00000": 0,
         "0x008d2bb2afffca3d94b1a6c5786fc70af54c847c": 0,
@@ -276,15 +276,15 @@
     {
       "chain": "bsc",
       "hunt_id": "block-watch",
-      "from_block": 142219338,
-      "to_block": 142222019,
-      "updated_at": "2026-12-29T18:08:02Z",
-      "head_block": 142222019
+      "from_block": 142222020,
+      "to_block": 142226880,
+      "updated_at": "2026-12-29T18:44:07Z",
+      "head_block": 142226880
     },
     {
       "chain": "bsc",
       "hunt_id": "deployment-search",
-      "updated_at": "2026-12-29T18:08:02Z",
+      "updated_at": "2026-12-29T18:44:07Z",
       "wallets": {
         "0x0000021b6da7e11a206e35ab47dfa89622f00000": 8,
         "0x008d2bb2afffca3d94b1a6c5786fc70af54c847c": 0,
@@ -351,14 +351,14 @@
       "chain": "bsc",
       "hunt_id": "selector-77343408",
       "from_block": 128285009,
-      "to_block": 142222019,
-      "updated_at": "2026-12-29T18:08:02Z",
-      "head_block": 142222019
+      "to_block": 142226880,
+      "updated_at": "2026-12-29T18:44:07Z",
+      "head_block": 142226880
     },
     {
       "chain": "bsc_testnet",
       "hunt_id": "deployment-search",
-      "updated_at": "2026-12-29T18:08:02Z",
+      "updated_at": "2026-12-29T18:44:07Z",
       "wallets": {
         "0x0000021b6da7e11a206e35ab47dfa89622f00000": 0,
         "0x008d2bb2afffca3d94b1a6c5786fc70af54c847c": 0,
@@ -425,9 +425,9 @@
       "chain": "bsc_testnet",
       "hunt_id": "selector-77343408",
       "from_block": 137688454,
-      "to_block": 151347960,
-      "updated_at": "2026-12-29T18:08:02Z",
-      "head_block": 151347960
+      "to_block": 151352816,
+      "updated_at": "2026-12-29T18:44:07Z",
+      "head_block": 151352816
     },
     {
       "chain": "ethereum",
@@ -440,9 +440,9 @@
     {
       "chain": "ethereum",
       "hunt_id": "deployment-search",
-      "updated_at": "2026-12-29T18:08:02Z",
+      "updated_at": "2026-12-29T18:44:07Z",
       "wallets": {
-        "0x0000021b6da7e11a206e35ab47dfa89622f00000": 41,
+        "0x0000021b6da7e11a206e35ab47dfa89622f00000": 42,
         "0x008d2bb2afffca3d94b1a6c5786fc70af54c847c": 0,
         "0x098c19b1011ffda0a5c612ee1e3ec0062235d328": 0,
         "0x16c3dc3e5285cf13aabcf42899272c7dea5234e1": 32,
@@ -514,7 +514,7 @@
     {
       "chain": "ethereum_sepolia",
       "hunt_id": "deployment-search",
-      "updated_at": "2026-12-29T18:08:02Z",
+      "updated_at": "2026-12-29T18:44:07Z",
       "wallets": {
         "0x0000021b6da7e11a206e35ab47dfa89622f00000": 0,
         "0x008d2bb2afffca3d94b1a6c5786fc70af54c847c": 0,
@@ -662,29 +662,29 @@
     {
       "chain": "polygon",
       "hunt_id": "block-watch",
-      "from_block": 99907327,
-      "to_block": 99908119,
-      "updated_at": "2026-12-29T18:08:02Z",
-      "head_block": 99908119
+      "from_block": 99908120,
+      "to_block": 99909578,
+      "updated_at": "2026-12-29T18:44:07Z",
+      "head_block": 99909578
     },
     {
       "chain": "polygon",
       "hunt_id": "dataupdated-string-string",
       "from_block": 90884549,
-      "to_block": 99908119,
-      "updated_at": "2026-12-29T18:08:02Z",
-      "head_block": 99908119
+      "to_block": 99909578,
+      "updated_at": "2026-12-29T18:44:07Z",
+      "head_block": 99909578
     },
     {
       "chain": "polygon",
       "hunt_id": "deployment-search",
-      "updated_at": "2026-12-29T18:08:02Z",
+      "updated_at": "2026-12-29T18:44:07Z",
       "wallets": {
         "0x0000021b6da7e11a206e35ab47dfa89622f00000": 5,
         "0x008d2bb2afffca3d94b1a6c5786fc70af54c847c": 1,
         "0x098c19b1011ffda0a5c612ee1e3ec0062235d328": 15123,
         "0x16c3dc3e5285cf13aabcf42899272c7dea5234e1": 17,
-        "0x19532c0fbaf0fb8c1d0f3fac0b704bf2f4645539": 235,
+        "0x19532c0fbaf0fb8c1d0f3fac0b704bf2f4645539": 236,
         "0x1a71eb79a6dcbdc2d493f88916ce4573ca8f32c7": 5,
         "0x24d512cc549aaa8a0828f3336b88c55bad43c847": 45,
         "0x2891fe13a331121d89c569894d5b90e64c2b4dfd": 0,
@@ -745,33 +745,33 @@
       "chain": "polygon",
       "hunt_id": "selector-68446ead",
       "from_block": 90884549,
-      "to_block": 99908119,
-      "updated_at": "2026-12-29T18:08:02Z",
-      "head_block": 99908119
+      "to_block": 99909578,
+      "updated_at": "2026-12-29T18:44:07Z",
+      "head_block": 99909578
     },
     {
       "chain": "polygon",
       "hunt_id": "selector-77343408",
       "from_block": 90884549,
-      "to_block": 99908119,
-      "updated_at": "2026-12-29T18:08:02Z",
-      "head_block": 99908119
+      "to_block": 99909578,
+      "updated_at": "2026-12-29T18:44:07Z",
+      "head_block": 99909578
     },
     {
       "chain": "polygon",
       "hunt_id": "urlupdated-string-string",
       "from_block": 90884549,
-      "to_block": 99908119,
-      "updated_at": "2026-12-29T18:08:02Z",
-      "head_block": 99908119
+      "to_block": 99909578,
+      "updated_at": "2026-12-29T18:44:07Z",
+      "head_block": 99909578
     },
     {
       "chain": "polygon",
       "hunt_id": "watch-wallet",
       "from_block": 67021967,
-      "to_block": 99908119,
-      "updated_at": "2026-12-29T18:08:02Z",
-      "head_block": 99908119,
+      "to_block": 99909578,
+      "updated_at": "2026-12-29T18:44:07Z",
+      "head_block": 99909578,
       "wallets": {
         "0x34c15320d6e8f59f1b66f6c191aaa7f87b894b66": 0,
         "0x6fcaca5958193e48da350f568c28f034a9632454": 0,
@@ -785,7 +785,7 @@
     {
       "chain": "solana",
       "hunt_id": "nonevm",
-      "updated_at": "2026-12-29T18:08:38Z",
+      "updated_at": "2026-12-29T18:45:04Z",
       "accounts": {
         "28PKnu7RzizxBzFPoLp69HLXp9bJL3JFtT2s5QzHsEA2": {
           "last_signature": "3css4USgxvV2v1sHsSbkmUcaxHbva8hSsYXVvzaHRBVkYL9DsHYBB89Q8yVFgKWWeyXjuHoKSYHtjdAgmtmRgyiA",
@@ -808,7 +808,7 @@
     {
       "chain": "tron",
       "hunt_id": "nonevm",
-      "updated_at": "2026-12-29T18:08:42Z",
+      "updated_at": "2026-12-29T18:45:08Z",
       "accounts": {
         "TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP": {
           "last_timestamp": 1782182145000,
