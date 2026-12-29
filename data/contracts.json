@@ -26183,7 +26183,7 @@
     "update_count": 1,
     "first_seen": "2026-11-29T19:45:28Z",
     "last_seen": "2026-11-29T19:45:28Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": null,
     "discovered_at": "2026-11-29T19:52:58Z",
     "new": false,
