@@ -22412,6 +22412,34 @@
   },
   {
     "chain": "polygon",
+    "address": "0x4b0692c5c92ab5aac3f46234f7e35b730b7571a5",
+    "cluster_id": "c-38e700cb",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x38e700cbfe1594687c0b6eb70cdd1f9bd07ecd20"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-29T05:28:16Z",
+    "last_seen": "2026-12-29T05:28:16Z",
+    "status": "active",
+    "code_hash": "55ffc7fc3910bbc2",
+    "discovered_at": "2026-12-29T05:31:32Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x4bbee48bb282b15ab72c80249a74ef039ba3fb6b",
     "cluster_id": "c-008d2bb2",
     "family": "c2-url",
