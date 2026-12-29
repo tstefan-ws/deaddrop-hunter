@@ -1,5 +1,22 @@
 [
   {
+    "chain": "optimism",
+    "block": 0,
+    "timestamp": "2026-12-29T01:00:06Z",
+    "tx_hash": "probe:b06de84855cfb83d",
+    "contract": "0x5fee482ee2356faf24297ddd81193d2113e70ec5",
+    "from": null,
+    "selector": "0x43000821",
+    "hunt_id": "ohey-tracker",
+    "old_raw": "VAi+5UAzV4XOgF/zVn0odzZECIDLu18eurk4v3piIoXhFkt9KuWy43LKWMH8txbZxdlNObnJHdNKLmcfKgs8VigiIzunlIrPfnV3dBtpYg4iBYqAAncNWhbDgw7gqoEjsygHHSE1joAw3qMUZGWSQt1JL8r9wqZ7UUB9xPIQVJiHjV/+RaB/qWTnVpcnoU94rTLi0qwl/w+nDoQbYnk09RUadCn6/yE/Q8KHeMM4sbnww/lUhx7G6lE85uXw3usA44bxE4AFJLy+HaT4HzYnOWlpEAzxVNADYbkUlbuU71kLQIp1vhFTanfRW+RO/MnNVHtrO54Yc5a/pXvlSOmUPg==",
+    "new_raw": "OYM0B6buTCNirDTtOPc2hIILaMEFt0briCtGO7L3Bholgm91HyFTCsJ78sppVygqgZ/BHkurVA/bH2d4xux/xlkciNrqiOFuf/sV4cgetGoK8zDLE1TntmpIgmHMETfvhkEhHENWiZoPm6C+XmYekBMaCIO3U5ORCyzJhbjocEVzQ0wh04l8Gd2b+2U29dfgKR7SEQQp5xw5cPC3dLcKRcKOmwJH14UPG/zL03san+4Rx2jIWfpP6IQIirLoPPpWNo3iMgeASR1q43qdE0I1OPXLVyT4zHTAUMPVub0FuL5mrxGvIar1+9cZ1oFTpi1uSc/2R6HBD8MknXHQDUFBcw==",
+    "old_decoded": "VAi+5UAzV4XOgF/zVn0odzZECIDLu18eurk4v3piIoXhFkt9KuWy43LKWMH8txbZxdlNObnJHdNKLmcfKgs8VigiIzunlIrPfnV3dBtpYg4iBYqAAncNWhbDgw7gqoEjsygHHSE1joAw3qMUZGWSQt1JL8r9wqZ7UUB9xPIQVJiHjV/+RaB/qWTnVpcnoU94rTLi0qwl/w+nDoQbYnk09RUadCn6/yE/Q8KHeMM4sbnww/lUhx7G6lE85uXw3usA44bxE4AFJLy+HaT4HzYnOWlpEAzxVNADYbkUlbuU71kLQIp1vhFTanfRW+RO/MnNVHtrO54Yc5a/pXvlSOmUPg==",
+    "new_decoded": "OYM0B6buTCNirDTtOPc2hIILaMEFt0briCtGO7L3Bholgm91HyFTCsJ78sppVygqgZ/BHkurVA/bH2d4xux/xlkciNrqiOFuf/sV4cgetGoK8zDLE1TntmpIgmHMETfvhkEhHENWiZoPm6C+XmYekBMaCIO3U5ORCyzJhbjocEVzQ0wh04l8Gd2b+2U29dfgKR7SEQQp5xw5cPC3dLcKRcKOmwJH14UPG/zL03san+4Rx2jIWfpP6IQIirLoPPpWNo3iMgeASR1q43qdE0I1OPXLVyT4zHTAUMPVub0FuL5mrxGvIar1+9cZ1oFTpi1uSc/2R6HBD8MknXHQDUFBcw==",
+    "decoder": "plain",
+    "code_hash": "bffb47e855706783",
+    "read_at": "2026-12-29T01:00:06Z"
+  },
+  {
     "chain": "bsc_testnet",
     "block": 0,
     "timestamp": "2026-12-28T17:58:28Z",
