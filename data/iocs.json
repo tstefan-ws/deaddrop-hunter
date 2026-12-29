@@ -29175,7 +29175,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-12-26T09:20:50Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "mention_only": false,

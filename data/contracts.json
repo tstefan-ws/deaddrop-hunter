@@ -29400,7 +29400,7 @@
     "status": "active",
     "code_hash": "555f6ab0acff7e9e",
     "discovered_at": "2026-12-26T09:20:50Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": null,
