@@ -20359,6 +20359,34 @@
   },
   {
     "chain": "polygon",
+    "address": "0x2396dfe7a550c0e6b2b7565c6dba610bd98a621e",
+    "cluster_id": "c-38e700cb",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x38e700cbfe1594687c0b6eb70cdd1f9bd07ecd20"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-30T09:26:21Z",
+    "last_seen": "2026-12-30T09:26:21Z",
+    "status": "active",
+    "code_hash": "cd8b55e0b9203ebd",
+    "discovered_at": "2026-12-30T09:54:06Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x241955be0d5235da1f6aea14ee949553e01c1afa",
     "cluster_id": "c-720a9e69",
     "family": "c2-url",
@@ -25612,7 +25640,7 @@
     "update_count": 1,
     "first_seen": "2026-11-30T09:27:36Z",
     "last_seen": "2026-11-30T09:27:36Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "20a0696fa16cc1ba",
     "discovered_at": "2026-11-30T09:36:39Z",
     "new": false,
@@ -29650,6 +29678,34 @@
     "tags": [
       "c2",
       "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xae35208cbb5b3f8f25e282c18062f459426acbc4",
+    "cluster_id": "c-e04dca32",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xe04dca323eea7a0c98be36092554450c67d43ed0"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-30T09:50:51Z",
+    "last_seen": "2026-12-30T09:50:51Z",
+    "status": "active",
+    "code_hash": "b5392f95f54d4544",
+    "discovered_at": "2026-12-30T09:54:06Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
       "config-on-chain"
     ]
   },
