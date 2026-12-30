@@ -2766,9 +2766,9 @@
       "0x7f9dc5e5dbcbf29af34f821da937f4bffe155607",
       "0xba19ac581b7960b46462660eb3444092d22e5926"
     ],
-    "tx_count": 6,
+    "tx_count": 10,
     "first_seen": "2026-06-22T13:06:07Z",
-    "last_seen": "2026-12-06T18:15:11Z",
+    "last_seen": "2026-12-30T20:55:21Z",
     "watched": false,
     "funded_by": []
   },
