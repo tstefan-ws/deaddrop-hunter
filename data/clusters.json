@@ -3336,9 +3336,9 @@
     "wallets": [
       "0xcaf2c54e400437da717cf215181b170f65187abf"
     ],
-    "ioc_count": 332,
+    "ioc_count": 336,
     "first_seen": "2025-10-16T10:08:11Z",
-    "last_seen": "2026-11-28T02:39:16Z",
+    "last_seen": "2026-12-30T01:28:18Z",
     "discovered_at": "2026-10-21T00:33:37Z",
     "new": false
   },
