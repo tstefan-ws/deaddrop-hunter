@@ -2827,13 +2827,14 @@
       "0x1ed1bcaac32142ac6bbee164e6bc10125a332c89",
       "0x2db192d384ec80ee8b3419736f6b875a80182c78",
       "0x859bfe502f6f1ace79e077df3c1b39bbb66c4831",
+      "0xa204b4b1c476131e66ab287a1510d47ea94d7eeb",
       "0xaf6a43fe171d534e91d05acb3ba7dc42a7b328d4",
       "0xc9ed3a8ca37399247315a6c2ef4ac156d7ecfafa",
       "0xfc425c6a5aa0566726fe9bd52f60e90c2bce0867"
     ],
-    "tx_count": 7,
+    "tx_count": 8,
     "first_seen": "2026-12-18T15:51:48Z",
-    "last_seen": "2026-12-28T06:49:50Z",
+    "last_seen": "2026-12-30T11:05:31Z",
     "watched": false,
     "funded_by": []
   },

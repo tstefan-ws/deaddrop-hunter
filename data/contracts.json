@@ -21529,7 +21529,7 @@
     "status": "dormant",
     "code_hash": "20a0696fa16cc1ba",
     "discovered_at": "2026-12-27T11:11:41Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": null,
@@ -27044,7 +27044,7 @@
     "status": "dormant",
     "code_hash": "20a0696fa16cc1ba",
     "discovered_at": "2026-12-27T11:11:41Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": null,
@@ -28793,6 +28793,34 @@
     "code_hash": null,
     "discovered_at": "2026-12-27T10:15:13Z",
     "new": false,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xa204b4b1c476131e66ab287a1510d47ea94d7eeb",
+    "cluster_id": "c-870a0010",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x870a0010c4c6b2f06bdee2956bdd789d9686491d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-30T11:05:31Z",
+    "last_seen": "2026-12-30T11:05:31Z",
+    "status": "active",
+    "code_hash": "c0100ca0dda3078b",
+    "discovered_at": "2026-12-30T11:13:52Z",
+    "new": true,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": null,
@@ -34069,7 +34097,7 @@
     "status": "active",
     "code_hash": "20a0696fa16cc1ba",
     "discovered_at": "2026-12-27T11:11:41Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": null,
