@@ -1994,6 +1994,21 @@
   },
   {
     "chain": "polygon",
+    "address": "0x0737e8e41a9f4f1c5c24f305733eecc40b00bbd8",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-0737e8e4",
+    "contracts": [
+      "0x9d6460ad8ce945b00711d9d743a761d591f9cc4d"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-30T06:03:37Z",
+    "last_seen": "2026-12-30T06:03:37Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "polygon",
     "address": "0x098c19b1011ffda0a5c612ee1e3ec0062235d328",
     "role": "operator",
     "label": "Operator (auto-detected)",
