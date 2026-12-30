@@ -23852,7 +23852,7 @@
     "update_count": 1,
     "first_seen": "2026-11-30T22:22:59Z",
     "last_seen": "2026-11-30T22:22:59Z",
-    "status": "active",
+    "status": "dormant",
     "code_hash": "51726b6c0c75efe2",
     "discovered_at": "2026-11-30T22:24:07Z",
     "new": false,
@@ -26581,6 +26581,34 @@
     "tags": [
       "c2",
       "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x7bdcbc53cc4b282bac102b0848251798410f3b0a",
+    "cluster_id": "c-b9cbef34",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xb9cbef341ac5088223473e03b4d668c6b4d1d6b8"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-30T22:37:19Z",
+    "last_seen": "2026-12-30T22:37:19Z",
+    "status": "active",
+    "code_hash": "ee45974696a7c076",
+    "discovered_at": "2026-12-30T22:42:36Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
       "config-on-chain"
     ]
   },
