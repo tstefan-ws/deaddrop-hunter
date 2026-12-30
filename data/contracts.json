@@ -23776,6 +23776,38 @@
   },
   {
     "chain": "polygon",
+    "address": "0x54e19a74378cb2ec641b3840586c774c232ed992",
+    "cluster_id": "c-16c3dc3e",
+    "family": "c2-url",
+    "hunt_ids": [
+      "deployment-search"
+    ],
+    "operator_wallets": [
+      "0x16c3dc3e5285cf13aabcf42899272c7dea5234e1"
+    ],
+    "selectors": [
+      "0xb68d1809"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2026-12-30T20:03:15Z",
+    "last_seen": "2026-12-30T20:03:15Z",
+    "status": "active",
+    "code_hash": "20a0696fa16cc1ba",
+    "discovered_at": "2026-12-30T20:44:58Z",
+    "new": true,
+    "evidence": "decoded",
+    "reported_by": null,
+    "latest_value_raw": "https://skywhy.beer",
+    "latest_value_decoded": "https://skywhy.beer",
+    "tags": [
+      "c2",
+      "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x55b4f951d5ac035c21b170c73c0a930a641b718c",
     "cluster_id": "c-caf2c54e",
     "family": "unknown",
