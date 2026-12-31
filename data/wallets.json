@@ -3740,6 +3740,7 @@
     "label": "Operator (auto-detected)",
     "cluster_id": "c-e04dca32",
     "contracts": [
+      "0x12e6c5b05180b12d49aa0e30c6e3c319c77eef09",
       "0x2d45ecbf95b7ad4adf3f1cbeff7e96c212a16d95",
       "0x466f1b6d2b73cf45ab2c130e7be1bdb2a11d92c6",
       "0x72b700519fee36ef019477b69a27bff010627446",
@@ -3752,9 +3753,9 @@
       "0xd7d6c13809feb23a9c32fe54edf542c86dcdfd3a",
       "0xdf7aa83406ed58ba5f0375eaa044e4b0bf1d715e"
     ],
-    "tx_count": 11,
+    "tx_count": 12,
     "first_seen": "2026-12-17T16:09:01Z",
-    "last_seen": "2026-12-30T09:50:51Z",
+    "last_seen": "2026-12-31T06:46:37Z",
     "watched": false,
     "funded_by": []
   },

@@ -18899,6 +18899,34 @@
   },
   {
     "chain": "polygon",
+    "address": "0x12e6c5b05180b12d49aa0e30c6e3c319c77eef09",
+    "cluster_id": "c-e04dca32",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xe04dca323eea7a0c98be36092554450c67d43ed0"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-31T06:46:37Z",
+    "last_seen": "2026-12-31T06:46:37Z",
+    "status": "active",
+    "code_hash": "76986d88e6e0bfc0",
+    "discovered_at": "2026-12-31T07:06:58Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x13298565ba9a85f972250a954e31aba7a13af6da",
     "cluster_id": "c-abbc4bcd",
     "family": "unknown",
