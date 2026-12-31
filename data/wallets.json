@@ -92,6 +92,21 @@
   },
   {
     "chain": "base",
+    "address": "0xbcfdc670d7b945e004fde1bfc3b467fb8f4b00ba",
+    "role": "operator",
+    "label": "Operator (auto-detected)",
+    "cluster_id": "c-bcfdc670",
+    "contracts": [
+      "0xb1ba7affc363e5fcc59dad3dd184ebce097d4d47"
+    ],
+    "tx_count": 1,
+    "first_seen": "2026-12-31T00:00:00Z",
+    "last_seen": "2026-12-31T00:00:00Z",
+    "watched": false,
+    "funded_by": []
+  },
+  {
+    "chain": "base",
     "address": "0xdaddf4804caceafbaa371e8a3304ebd47e759ddd",
     "role": "operator",
     "label": "Operator (auto-detected)",
