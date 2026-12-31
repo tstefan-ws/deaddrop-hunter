@@ -6281,7 +6281,7 @@
     "status": "dormant",
     "code_hash": "6d0a1420b7c134a0",
     "discovered_at": "2026-12-28T13:27:54Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": "0xb6d9ca9fb9c495917f582400bbdacb98e486c3c43c4d2b19f0ddd69fb696ceca63447846f1c1d189a39bcdcb64193a10a482df9fbad0dfc6764b2a1daaddcdd5e5d1d6d1755e271eabda9097b38495da7f5b6c19b6dd",
@@ -20151,6 +20151,34 @@
     "tags": [
       "xmrig",
       "cryptominer",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0x1e614b1f1b09a7dfe3b2394291dee38b9e7dbd0c",
+    "cluster_id": "c-870a0010",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x870a0010c4c6b2f06bdee2956bdd789d9686491d"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-31T13:43:58Z",
+    "last_seen": "2026-12-31T13:43:58Z",
+    "status": "active",
+    "code_hash": "c64a7c4d54998c69",
+    "discovered_at": "2026-12-31T14:05:13Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
       "config-on-chain"
     ]
   },
