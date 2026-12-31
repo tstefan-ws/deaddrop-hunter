@@ -33654,7 +33654,7 @@
     "status": "active",
     "code_hash": "ba69ef83f7f624c3",
     "discovered_at": "2026-12-28T05:43:36Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": null,
