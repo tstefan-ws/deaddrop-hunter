@@ -2205,7 +2205,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-28T17:58:28Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": {
       "source": "Ohey",
@@ -17439,7 +17439,7 @@
     "status": "active",
     "code_hash": "2b4ec5fbc81a5320",
     "discovered_at": "2026-12-28T17:58:28Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": {
       "source": "Ohey",
@@ -17499,7 +17499,7 @@
     "status": "active",
     "code_hash": "2b4ec5fbc81a5320",
     "discovered_at": "2026-12-28T17:58:28Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": {
       "source": "Ohey",
@@ -19693,7 +19693,7 @@
     "status": "active",
     "code_hash": "9e18cf605a6ec420",
     "discovered_at": "2026-12-28T17:58:28Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": {
       "source": "Ohey",
