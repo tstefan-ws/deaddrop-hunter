@@ -16638,7 +16638,7 @@
     "times_seen": 1,
     "current": true,
     "discovered_at": "2026-12-28T07:07:41Z",
-    "new": true,
+    "new": false,
     "confidence": 55,
     "dual_use": false,
     "mention_only": false,
