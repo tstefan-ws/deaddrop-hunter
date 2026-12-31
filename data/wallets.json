@@ -2309,14 +2309,15 @@
       "0x217a4cc81781372ef51a6eafc7d197412afb44a2",
       "0x41ca783b159618ae23461f6a2727e3ed139f65ea",
       "0x59d74ba918f227d5f3b924485ba5d5f54e5a4739",
+      "0xad7391328a0746d8baf85238658750bee7f9f4e8",
       "0xb7c646329fd47fb76bdb452a48bbeac568adfbd4",
       "0xd13e7eb5356cf396c3d6c5717e9d964de7e59b18",
       "0xe19c1824355250a3a85040d746b77cecd72cb2d1",
       "0xee3c2a0cd12ace3de3f3ca91a7a65742fd2ebd65"
     ],
-    "tx_count": 8,
+    "tx_count": 9,
     "first_seen": "2026-12-09T05:23:57Z",
-    "last_seen": "2026-12-28T05:35:02Z",
+    "last_seen": "2026-12-31T05:59:19Z",
     "watched": false,
     "funded_by": []
   },
@@ -2335,11 +2336,12 @@
       "0x521a20d16b6a4e275270e429ba49d27c5554d9c3",
       "0x7f672be9b5bb765521a42a8d31576f8a1698871e",
       "0xd9fdcc7d1977408de0fdccbe4f2e91559ba802a6",
-      "0xdec03f06f7c27ae8a6a3ecd9881f86c9c5afc3b7"
+      "0xdec03f06f7c27ae8a6a3ecd9881f86c9c5afc3b7",
+      "0xf927fb586aba014e12ff6684980911af59fa808d"
     ],
-    "tx_count": 9,
+    "tx_count": 10,
     "first_seen": "2026-12-18T15:20:31Z",
-    "last_seen": "2026-12-30T09:26:21Z",
+    "last_seen": "2026-12-31T06:25:15Z",
     "watched": false,
     "funded_by": []
   },

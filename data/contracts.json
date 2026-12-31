@@ -29916,6 +29916,34 @@
   },
   {
     "chain": "polygon",
+    "address": "0xad7391328a0746d8baf85238658750bee7f9f4e8",
+    "cluster_id": "c-37d92914",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x37d92914dc50363b203ef4fbbd2e5787d381aba2"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-31T05:59:19Z",
+    "last_seen": "2026-12-31T05:59:19Z",
+    "status": "active",
+    "code_hash": "f5d6a99722d13f08",
+    "discovered_at": "2026-12-31T06:26:40Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0xadb6188aab268c5be8bdc8982ffdd1e0a7c4c8fd",
     "cluster_id": "c-b0425bf2",
     "family": "c2-url",
@@ -33102,7 +33130,7 @@
     "status": "active",
     "code_hash": "717ad39bbe27eecc",
     "discovered_at": "2026-12-28T06:25:19Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": null,
@@ -33596,7 +33624,7 @@
     "status": "active",
     "code_hash": "3783d7ad90cd865d",
     "discovered_at": "2026-12-28T06:25:19Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": null,
@@ -34940,6 +34968,34 @@
     "tags": [
       "c2",
       "url-rotation",
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
+    "address": "0xf927fb586aba014e12ff6684980911af59fa808d",
+    "cluster_id": "c-38e700cb",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0x38e700cbfe1594687c0b6eb70cdd1f9bd07ecd20"
+    ],
+    "selectors": [],
+    "decoder": "undecoded",
+    "update_count": 1,
+    "first_seen": "2026-12-31T06:25:15Z",
+    "last_seen": "2026-12-31T06:25:15Z",
+    "status": "active",
+    "code_hash": "22c0b095a5428c61",
+    "discovered_at": "2026-12-31T06:26:40Z",
+    "new": true,
+    "evidence": "candidate",
+    "reported_by": null,
+    "latest_value_raw": null,
+    "latest_value_decoded": null,
+    "tags": [
       "config-on-chain"
     ]
   },
