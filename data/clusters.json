@@ -3671,6 +3671,25 @@
     "new": false
   },
   {
+    "id": "c-daddf480",
+    "name": "Unclassified dead-drop cluster (c-daddf480)",
+    "family": "unknown",
+    "chains": [
+      "base"
+    ],
+    "contracts": [
+      "0x5f01f2854a651089c5887110475dd9a662abb6c3"
+    ],
+    "wallets": [
+      "0xdaddf4804caceafbaa371e8a3304ebd47e759ddd"
+    ],
+    "ioc_count": 3,
+    "first_seen": "2026-12-30T22:06:35Z",
+    "last_seen": "2026-12-30T22:37:00Z",
+    "discovered_at": "2026-12-31T02:35:21Z",
+    "new": true
+  },
+  {
     "id": "c-de275ad3",
     "name": "C2 URL rotation cluster (c-de275ad3)",
     "family": "c2-url",

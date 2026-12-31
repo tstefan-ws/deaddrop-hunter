@@ -1227,6 +1227,37 @@
   },
   {
     "chain": "base",
+    "address": "0x5f01f2854a651089c5887110475dd9a662abb6c3",
+    "cluster_id": "c-daddf480",
+    "family": "unknown",
+    "hunt_ids": [
+      "dataupdated-string-string"
+    ],
+    "operator_wallets": [
+      "0xdaddf4804caceafbaa371e8a3304ebd47e759ddd"
+    ],
+    "selectors": [
+      "0x47064d6a",
+      "0xcef6d209"
+    ],
+    "decoder": "plain",
+    "update_count": 2,
+    "first_seen": "2026-12-30T22:06:35Z",
+    "last_seen": "2026-12-30T22:37:00Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2026-12-31T02:35:21Z",
+    "new": true,
+    "evidence": "decoded",
+    "reported_by": null,
+    "latest_value_raw": "84.243.185.102",
+    "latest_value_decoded": "84.243.185.102",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "base",
     "address": "0x60d937c7dd63b95a7c5a0024ae224f97df9ad029",
     "cluster_id": null,
     "family": "unknown",

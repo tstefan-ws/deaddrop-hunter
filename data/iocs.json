@@ -21709,6 +21709,28 @@
   },
   {
     "type": "evm-contract",
+    "value": "0x5f01f2854a651089c5887110475dd9a662abb6c3",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-daddf480",
+    "chain": "base",
+    "contracts": [
+      "0x5f01f2854a651089c5887110475dd9a662abb6c3"
+    ],
+    "first_seen": "2026-12-30T22:06:35Z",
+    "last_seen": "2026-12-30T22:37:00Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-12-31T02:35:21Z",
+    "new": true,
+    "confidence": 90,
+    "dual_use": false,
+    "mention_only": false,
+    "review_lists": [],
+    "enrichment": {}
+  },
+  {
+    "type": "evm-contract",
     "value": "0x5f3347efc3fa4280c1da08a4ca2483856f5e6a35",
     "port": null,
     "family": "unknown",
@@ -42169,6 +42191,28 @@
   },
   {
     "type": "evm-wallet",
+    "value": "0xdaddf4804caceafbaa371e8a3304ebd47e759ddd",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-daddf480",
+    "chain": "base",
+    "contracts": [
+      "0x5f01f2854a651089c5887110475dd9a662abb6c3"
+    ],
+    "first_seen": "2026-12-30T22:06:35Z",
+    "last_seen": "2026-12-30T22:37:00Z",
+    "times_seen": 2,
+    "current": true,
+    "discovered_at": "2026-12-31T02:35:21Z",
+    "new": true,
+    "confidence": 85,
+    "dual_use": false,
+    "mention_only": false,
+    "review_lists": [],
+    "enrichment": {}
+  },
+  {
+    "type": "evm-wallet",
     "value": "0xde275ad38c3352a7cb6b0d3efcbf45900c9716f2",
     "port": null,
     "family": "c2-url",
@@ -44844,6 +44888,28 @@
     "discovered_at": "2025-12-11T19:24:17Z",
     "new": false,
     "confidence": 85,
+    "dual_use": false,
+    "mention_only": false,
+    "review_lists": [],
+    "enrichment": {}
+  },
+  {
+    "type": "ipv4",
+    "value": "84.243.185.102",
+    "port": null,
+    "family": "unknown",
+    "cluster_id": "c-daddf480",
+    "chain": "base",
+    "contracts": [
+      "0x5f01f2854a651089c5887110475dd9a662abb6c3"
+    ],
+    "first_seen": "2026-12-30T22:37:00Z",
+    "last_seen": "2026-12-30T22:37:00Z",
+    "times_seen": 1,
+    "current": true,
+    "discovered_at": "2026-12-31T02:35:21Z",
+    "new": true,
+    "confidence": 60,
     "dual_use": false,
     "mention_only": false,
     "review_lists": [],
