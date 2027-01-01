@@ -312,7 +312,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -438,7 +438,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -500,7 +500,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -1270,7 +1270,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -1452,7 +1452,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -1880,7 +1880,7 @@
     "status": "active",
     "code_hash": "83cc320fe1ee960d",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": {
       "source": "Ohey",
@@ -2124,7 +2124,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -3333,7 +3333,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -3819,7 +3819,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -4221,7 +4221,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -5339,7 +5339,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-29T18:08:02Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -30013,19 +30013,21 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:15:08Z",
-    "last_seen": "2026-11-23T10:15:08Z",
-    "status": "dormant",
+    "last_seen": "2027-01-01T18:39:58Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:15:17Z",
     "new": false,
     "evidence": "decoded",
     "reported_by": null,
-    "latest_value_raw": "https://yeezytiger.com|10b78d0f210c6911",
-    "latest_value_decoded": "https://yeezytiger.com|10b78d0f210c6911",
+    "latest_value_raw": "https://gigarareflop.com|10b78d0f210c6911",
+    "latest_value_decoded": "https://gigarareflop.com|10b78d0f210c6911",
     "tags": [
       "c2",
       "url-rotation",
@@ -31097,19 +31099,21 @@
     "operator_wallets": [
       "0xde2f7044c3998da85ea68c5a5d508047641189d5"
     ],
-    "selectors": [],
+    "selectors": [
+      "0x17fae8f1"
+    ],
     "decoder": "plain",
-    "update_count": 1,
+    "update_count": 2,
     "first_seen": "2026-11-23T10:15:32Z",
-    "last_seen": "2026-11-23T10:15:32Z",
-    "status": "dormant",
+    "last_seen": "2027-01-01T18:40:16Z",
+    "status": "active",
     "code_hash": "d0d72f7988d83182",
     "discovered_at": "2026-11-23T10:26:47Z",
     "new": false,
     "evidence": "decoded",
     "reported_by": null,
-    "latest_value_raw": "https://yeezytiger.com/ps|2e37158448300f49",
-    "latest_value_decoded": "https://yeezytiger.com/ps|2e37158448300f49",
+    "latest_value_raw": "https://gigarareflop.com/ps|2e37158448300f49",
+    "latest_value_decoded": "https://gigarareflop.com/ps|2e37158448300f49",
     "tags": [
       "c2",
       "url-rotation",
