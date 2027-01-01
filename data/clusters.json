@@ -2617,6 +2617,7 @@
       "0x3420ab775d928e9cef08be733ab5498c28484090",
       "0x37f58dd04d6357f7ffd898a7adf49fd3fa447b57",
       "0x3f31661ca97fa651eae2e656975b2db202de0fa1",
+      "0x4bb118602c41cf26c540520e1587e0d3ebd38dab",
       "0x5861ab2241eed88733d311389b4186b2862f4926",
       "0x5e57fe0a4f8b2f02147bc6faaa45bbf3b5575ad1",
       "0x60657fc425eb2144fe02844c98b77174a10aad6a",
@@ -2653,9 +2654,9 @@
     "wallets": [
       "0xa07f7cab3d79c52fb317b3f1d4918e2e9720c053"
     ],
-    "ioc_count": 46,
+    "ioc_count": 47,
     "first_seen": "2026-10-20T00:08:39Z",
-    "last_seen": "2026-12-31T00:00:58Z",
+    "last_seen": "2027-01-01T00:01:00Z",
     "discovered_at": "2026-10-20T00:13:20Z",
     "new": false
   },
