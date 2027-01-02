@@ -31919,7 +31919,7 @@
     "status": "active",
     "code_hash": "b40d00d1ecd444c9",
     "discovered_at": "2026-12-30T06:25:20Z",
-    "new": true,
+    "new": false,
     "evidence": "candidate",
     "reported_by": null,
     "latest_value_raw": "gm onchain — ChainGreets.xyz",
