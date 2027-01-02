@@ -27339,6 +27339,36 @@
   },
   {
     "chain": "polygon",
+    "address": "0x5883c1a2d5d0a9ce9b9cdee4aa87832a53d9c32e",
+    "cluster_id": "c-a81dbfb3",
+    "family": "unknown",
+    "hunt_ids": [
+      "block-watch"
+    ],
+    "operator_wallets": [
+      "0xa81dbfb369d132a912e4f1ed179d89b2e0796ef4"
+    ],
+    "selectors": [
+      "0xfc0dfe00"
+    ],
+    "decoder": "plain",
+    "update_count": 1,
+    "first_seen": "2027-01-02T07:52:59Z",
+    "last_seen": "2027-01-02T07:52:59Z",
+    "status": "active",
+    "code_hash": null,
+    "discovered_at": "2027-01-02T08:06:39Z",
+    "new": true,
+    "evidence": "decoded",
+    "reported_by": null,
+    "latest_value_raw": "{\"source\":\"https://mx-server.moitr.ren/api/v3/links/all\",\"data\":[{\"id\":\"169070679252013056\",\"name\":\"天仙子\",\"url\":\"https://www.tianxianzi.me/\",\"avatar\":\"https://oss.moitr.ren/media/links/www.tianxianzi.me.png\",\"description\":\"自動手記人形\",\"type\":0,\"state\":0,\"email\":null,\"hide\":false,\"created_at\":\"2026-08-11T13:06:31.116Z\"}]}",
+    "latest_value_decoded": "{\"source\":\"https://mx-server.moitr.ren/api/v3/links/all\",\"data\":[{\"id\":\"169070679252013056\",\"name\":\"天仙子\",\"url\":\"https://www.tianxianzi.me/\",\"avatar\":\"https://oss.moitr.ren/media/links/www.tianxianzi.me.png\",\"description\":\"自動手記人形\",\"type\":0,\"state\":0,\"email\":null,\"hide\":false,\"created_at\":\"2026-08-11T13:06:31.116Z\"}]}",
+    "tags": [
+      "config-on-chain"
+    ]
+  },
+  {
+    "chain": "polygon",
     "address": "0x59d74ba918f227d5f3b924485ba5d5f54e5a4739",
     "cluster_id": "c-37d92914",
     "family": "unknown",
