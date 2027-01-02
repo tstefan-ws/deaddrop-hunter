@@ -688,7 +688,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-30T18:44:54Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -2092,7 +2092,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-30T18:44:54Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
@@ -5493,7 +5493,7 @@
     "status": "active",
     "code_hash": "870993d313ff8055",
     "discovered_at": "2026-12-30T18:44:54Z",
-    "new": true,
+    "new": false,
     "evidence": "decoded",
     "reported_by": {
       "source": "Ohey",
